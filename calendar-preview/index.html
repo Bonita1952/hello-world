@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Make My Calendar — Colour Palettes</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Helvetica Neue', Arial, sans-serif; background: #f0f0f0; padding: 24px; }
+
+  h1 { font-size: 18px; font-weight: 300; text-align: center; margin-bottom: 4px; color: #333; letter-spacing: 0.12em; text-transform: uppercase; }
+  .subtitle { text-align: center; font-size: 11px; color: #999; margin-bottom: 24px; letter-spacing: 0.05em; }
+
+  .palette-selector { display: flex; gap: 10px; justify-content: center; margin-bottom: 20px; flex-wrap: wrap; }
+
+  .palette-btn {
+    display: flex; flex-direction: column; align-items: center; gap: 6px;
+    cursor: pointer; padding: 10px 12px; border-radius: 10px; border: 2px solid transparent;
+    background: white; transition: all 0.15s; min-width: 100px;
+  }
+  .palette-btn:hover { border-color: #bbb; }
+  .palette-btn.active { border-color: #222; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+  .palette-btn-name { font-size: 10px; font-weight: 700; color: #333; text-transform: uppercase; letter-spacing: 0.08em; }
+  .palette-btn-desc { font-size: 9px; color: #999; text-align: center; max-width: 90px; line-height: 1.3; }
+
+  .swatches { display: grid; grid-template-columns: repeat(6, 12px); gap: 2px; }
+  .swatch { width: 12px; height: 12px; border-radius: 2px; }
+
+  .palette-name-display {
+    text-align: center; font-size: 11px; color: #666;
+    margin-bottom: 14px; font-style: italic; letter-spacing: 0.05em;
+  }
+
+  .calendar-wrapper {
+    max-width: 560px; margin: 0 auto;
+    background: white; padding: 28px 28px 20px 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12); border-radius: 4px;
+  }
+
+  .calendar-inner { display: flex; gap: 12px; align-items: flex-start; }
+
+  .year-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    line-height: 1;
+    user-select: none;
+  }
+  .year-digit {
+    font-size: 40px;
+    font-weight: 900;
+    color: #1a1a1a;
+    line-height: 0.95;
+    letter-spacing: -1px;
+    display: block;
+  }
+
+  .grid-area { flex: 1; min-width: 0; }
+
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(14, 1fr);
+    gap: 1px;
+    background: #ddd;
+    border: 1px solid #ddd;
+  }
+
+  .cell {
+    background: #fff;
+    position: relative;
+    padding-bottom: 72%;
+    overflow: hidden;
+  }
+
+  .cell-inner {
+    position: absolute;
+    inset: 0;
+    padding: 2px 2px 1px 2px;
+  }
+
+  .cell-date {
+    font-size: 7px;
+    font-weight: 600;
+    color: #222;
+    line-height: 1;
+  }
+
+  .cell-date--weekend {
+    font-weight: 900;
+  }
+
+  .cell-month-label {
+    position: absolute;
+    bottom: 1px;
+    right: 1px;
+    font-size: 8px;
+    font-weight: 800;
+    color: rgba(255,255,255,0.55);
+    line-height: 1;
+    letter-spacing: 0.02em;
+    user-select: none;
+  }
+
+  .cell.empty { background: #f8f8f8; }
+
+  .branding {
+    text-align: right;
+    font-size: 7px;
+    color: #bbb;
+    margin-top: 6px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+</style>
+</head>
+<body>
+
+<h1>Make My Calendar</h1>
+<p class="subtitle">Click a palette to preview — one colour per month, full year 2026</p>
+
+<div class="palette-selector" id="paletteSelector"></div>
+<div class="palette-name-display" id="paletteNameDisplay"></div>
+
+<div class="calendar-wrapper">
+  <div class="calendar-inner">
+    <div class="year-label">
+      <span class="year-digit">2</span>
+      <span class="year-digit">0</span>
+      <span class="year-digit">2</span>
+      <span class="year-digit">6</span>
+    </div>
+    <div class="grid-area">
+      <div class="calendar-grid" id="calendarGrid"></div>
+      <div class="branding">Make My Calendar&#8482;</div>
+    </div>
+  </div>
+</div>
+
+<script>
+const MONTHS = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+const DAYS_IN_MONTH = [31,28,31,30,31,30,31,31,30,31,30,31];
+
+const PALETTES = {
+  'Rainbow I': {
+    colors: ['#F0C8CA','#F0DBC8','#F0ECC8','#D0F0C8','#C8E4F0','#D8C8F0','#F0D4C8','#C8F0EC','#E4C8F0','#F0E8C8','#C8F0D4','#F0C8E4'],
+    desc: 'All 12 hues at equal vibrancy'
+  },
+  'Candy Soft': {
+    colors: ['#FFC4D4','#FFCCB8','#FFEDAD','#B0F0D4','#B0D4FF','#D4B0FF','#FFC0D8','#B0EEE8','#CBB0FF','#FFD8B0','#B8ECA8','#FFB0E0'],
+    desc: 'Fun & vibrant but softened'
+  },
+  'Neutral Spice': {
+    colors: ['#F2E6D4','#EBDBBF','#F4EDE0','#E6D4BC','#F0E4D8','#E8D8C4','#F2ECD8','#DECAB0','#EEDDD0','#E8D6C0','#F0EAD4','#EAD8CC'],
+    desc: 'Richer tans, caramels & warm sands'
+  },
+  'Lilac Haze': {
+    colors: ['#FAE8FC','#E0B4F8','#CCAAF0','#C0C4F4','#D6C8FC','#BAA8EC','#EAC8F8','#D0A8EC','#F4E4FC','#D8BCF0','#E8D4FC','#C6A4E8'],
+    desc: '12 shades of lilac & lavender'
+  },
+  'Petal Pink': {
+    colors: ['#FFD6DF','#FFC4D4','#FFB8CC','#F9A8C4','#F4B0D0','#F0BCD8','#F4C8DC','#F0D0E0','#EEC0D4','#E8B4CC','#F4D8E4','#EAC4D8'],
+    desc: '12 shades of blush & rose'
+  }
+};
+
+let selected = 'Rainbow I';
+
+const selector = document.getElementById('paletteSelector');
+Object.entries(PALETTES).forEach(([name, data]) => {
+  const btn = document.createElement('div');
+  btn.className = 'palette-btn' + (name === selected ? ' active' : '');
+  btn.dataset.name = name;
+
+  const grid = document.createElement('div');
+  grid.className = 'swatches';
+  data.colors.forEach(c => {
+    const s = document.createElement('div');
+    s.className = 'swatch';
+    s.style.background = c;
+    grid.appendChild(s);
+  });
+
+  const label = document.createElement('div');
+  label.className = 'palette-btn-name';
+  label.textContent = name;
+
+  const desc = document.createElement('div');
+  desc.className = 'palette-btn-desc';
+  desc.textContent = data.desc;
+
+  btn.appendChild(grid);
+  btn.appendChild(label);
+  btn.appendChild(desc);
+
+  btn.addEventListener('click', () => {
+    selected = name;
+    document.querySelectorAll('.palette-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderCalendar();
+  });
+
+  selector.appendChild(btn);
+});
+
+// Jan 1 2026 = Thursday; Mon=0 so offset=3 (Mon/Tue/Wed empty before Jan 1)
+const START_DOW_OFFSET = 3;
+
+function generateDays() {
+  const days = [];
+  for (let i = 0; i < START_DOW_OFFSET; i++) days.push(null);
+  for (let m = 0; m < 12; m++) {
+    for (let d = 1; d <= DAYS_IN_MONTH[m]; d++) {
+      days.push({ month: m, date: d });
+    }
+  }
+  while (days.length % 14 !== 0) days.push(null);
+  return days;
+}
+
+function renderCalendar() {
+  const grid = document.getElementById('calendarGrid');
+  const display = document.getElementById('paletteNameDisplay');
+  grid.innerHTML = '';
+
+  const palette = PALETTES[selected];
+  display.textContent = `"${selected}" — ${palette.desc}`;
+
+  const days = generateDays();
+  const colors = palette.colors;
+
+  const monthFirstIdx = {};
+  MONTHS.forEach((_, m) => {
+    for (let i = 0; i < days.length; i++) {
+      if (days[i] && days[i].month === m) { monthFirstIdx[m] = i; break; }
+    }
+  });
+
+  days.forEach((day, i) => {
+    const cell = document.createElement('div');
+    cell.className = 'cell' + (day ? '' : ' empty');
+
+    const inner = document.createElement('div');
+    inner.className = 'cell-inner';
+
+    if (day) {
+      cell.style.background = colors[day.month];
+
+      const col = i % 14;
+      const isWeekend = col === 5 || col === 6 || col === 12 || col === 13;
+
+      const dateEl = document.createElement('div');
+      dateEl.className = 'cell-date' + (isWeekend ? ' cell-date--weekend' : '');
+      dateEl.textContent = day.date;
+      inner.appendChild(dateEl);
+
+      if (monthFirstIdx[day.month] === i) {
+        const label = document.createElement('div');
+        label.className = 'cell-month-label';
+        label.textContent = MONTHS[day.month];
+        inner.appendChild(label);
+      }
+    }
+
+    cell.appendChild(inner);
+    grid.appendChild(cell);
+  });
+}
+
+renderCalendar();
+</script>
+</body>
+</html>
