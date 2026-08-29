@@ -1,0 +1,56 @@
+---
+// Sponsors shown site-wide (logos to be added). Supplied by Cathy.
+const sponsors = ["Optimist International", "Jackpot Time", "UNIFOR Local 914"];
+const year = new Date().getFullYear();
+---
+
+<footer class="mt-20 border-t border-navy/10 bg-navy text-cream">
+  <div class="mx-auto max-w-content px-5 py-12">
+    <!-- Sponsor strip -->
+    <div class="border-b border-white/10 pb-8">
+      <p class="text-center text-xs font-semibold uppercase tracking-widest text-mustard">
+        With thanks to our sponsors
+      </p>
+      <div class="mt-5 flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
+        {
+          sponsors.map((name) => (
+            <span class="text-sm font-medium text-cream/80">{name}</span>
+          ))
+        }
+      </div>
+    </div>
+
+    <!-- Info row -->
+    <div class="grid gap-8 py-8 sm:grid-cols-2 lg:grid-cols-3">
+      <div>
+        <p class="font-display text-lg font-semibold">Harmony for Youth</p>
+        <p class="mt-2 max-w-xs text-sm text-cream/70">
+          Music and arts programs for kids and teens in Sarnia–Lambton.
+        </p>
+      </div>
+      <div class="text-sm text-cream/80">
+        <p class="font-semibold text-cream">Contact</p>
+        <p class="mt-2">Sarnia, Ontario</p>
+        <p>
+          <a href="mailto:admin@harmony4youth.ca" class="hover:text-mustard">admin@harmony4youth.ca</a>
+        </p>
+      </div>
+      <div class="text-sm text-cream/80">
+        <p class="font-semibold text-cream">Follow along</p>
+        <p class="mt-2">
+          <a href="#" class="hover:text-mustard">Facebook</a>
+        </p>
+        <a
+          href="/how-to-help#donate"
+          class="mt-4 inline-block rounded-full bg-mustard px-5 py-2 text-sm font-semibold text-navy-deep hover:bg-mustard-deep hover:text-white"
+        >
+          Donate
+        </a>
+      </div>
+    </div>
+
+    <p class="border-t border-white/10 pt-6 text-xs text-cream/50">
+      © {year} Harmony for Youth. A registered Canadian charity. All rights reserved.
+    </p>
+  </div>
+</footer>

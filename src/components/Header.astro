@@ -1,0 +1,64 @@
+---
+// Primary navigation — mirrors the sitemap Cathy provided.
+// Pages are not built yet (scaffold stage); links are placeholders.
+const nav = [
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about" },
+  { label: "Programs", href: "/programs" },
+  { label: "Events", href: "/events" },
+  { label: "How to Help", href: "/how-to-help" },
+  { label: "Fright Night", href: "/fright-night" },
+];
+---
+
+<header class="sticky top-0 z-40 border-b border-navy/10 bg-cream/95 backdrop-blur">
+  <div class="mx-auto flex max-w-content items-center justify-between gap-4 px-5 py-3">
+    <!-- Logo / wordmark placeholder -->
+    <a href="/" class="flex items-center gap-2.5">
+      <span
+        class="grid h-9 w-9 place-items-center rounded-full bg-navy font-display text-lg font-semibold text-mustard"
+        aria-hidden="true">H</span
+      >
+      <span class="font-display text-xl font-semibold leading-none text-navy">
+        Harmony <span class="text-mustard-deep">for Youth</span>
+      </span>
+    </a>
+
+    <!-- Desktop nav -->
+    <nav aria-label="Primary" class="hidden items-center gap-1 lg:flex">
+      {
+        nav.map((item) => (
+          <a
+            href={item.href}
+            class="rounded-md px-3 py-2 text-sm font-medium text-navy/80 transition-colors hover:bg-navy/5 hover:text-navy"
+          >
+            {item.label}
+          </a>
+        ))
+      }
+      <a
+        href="/how-to-help#donate"
+        class="ml-2 rounded-full bg-mustard px-5 py-2 text-sm font-semibold text-navy-deep shadow-sm transition-colors hover:bg-mustard-deep hover:text-white"
+      >
+        Donate
+      </a>
+    </nav>
+
+    <!-- Mobile: donate + menu affordance -->
+    <div class="flex items-center gap-2 lg:hidden">
+      <a
+        href="/how-to-help#donate"
+        class="rounded-full bg-mustard px-4 py-1.5 text-sm font-semibold text-navy-deep"
+      >
+        Donate
+      </a>
+      <a
+        href="#menu"
+        class="rounded-md border border-navy/15 px-3 py-1.5 text-sm font-medium text-navy"
+        aria-label="Open menu"
+      >
+        Menu
+      </a>
+    </div>
+  </div>
+</header>

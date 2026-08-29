@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout>
+  <section class="mx-auto max-w-content px-5 py-20 sm:py-28">
+    <p class="text-xs font-semibold uppercase tracking-widest text-mustard-deep">
+      Sarnia–Lambton
+    </p>
+    <h1 class="mt-3 max-w-3xl font-display text-4xl font-semibold leading-tight text-navy sm:text-5xl">
+      Where kids and teens find their voice — in music and the arts.
+    </h1>
+    <p class="mt-5 max-w-xl text-lg text-navy/70">
+      Harmony for Youth offers welcoming, affordable classes and a community that
+      believes every young person deserves a chance to create.
+    </p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a
+        href="/programs"
+        class="rounded-full bg-navy px-6 py-3 text-sm font-semibold text-cream hover:bg-navy-soft"
+      >
+        See our programs
+      </a>
+      <a
+        href="/how-to-help#donate"
+        class="rounded-full bg-mustard px-6 py-3 text-sm font-semibold text-navy-deep hover:bg-mustard-deep hover:text-white"
+      >
+        Donate
+      </a>
+    </div>
+
+    <!-- Scaffold notice — remove once real pages are built -->
+    <div class="mt-16 rounded-2xl border border-dashed border-navy/25 bg-white/60 p-6 text-sm text-navy/70">
+      <p class="font-semibold text-navy">🚧 Scaffold ready</p>
+      <p class="mt-1">
+        This is the project shell — brand colours, fonts, navigation, and footer
+        are wired up. The real pages (Home, About, Programs, Events, How to Help,
+        Fright Night) come next. See <code class="rounded bg-navy/5 px-1">PROJECT.md</code>
+        for the full brief.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
