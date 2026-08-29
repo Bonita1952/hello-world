@@ -19,24 +19,25 @@ build an owned static site on a free host, not a vendor-locked platform like Wix
 
 ---
 
-## Scope — the final (revised) proposal
+## Scope — FINAL: Essentials, $2,147 (confirmed)
 
-Authoritative scope = the **revised proposal Kate emailed Cathy on Aug 18, 2026**
-(`Harmony_Website_Proposal_Revised_Aug2026.pdf`), which trims the April version to
-essentials to reduce cost. Total **$2,147 incl. HST**.
+Accepted deal = the **Essentials proposal** (`Harmony_Website_Proposal_Essentials_Aug2026`,
+described in Kate's Aug 18 email). **One phase. Total $2,147 incl. HST.**
+The two-phase "Revised" PDF dated Aug 11 ($3,164, with Google Business + board pages) is
+**superseded — not the accepted version.**
 
 **In scope:** the website (pages per sitemap), the three forms (fill + sign online),
-one business email address, online donations (Zeffy), full ownership setup, Loom
+**one** business email address, online donations (Zeffy), full ownership setup, Loom
 training, and the Fright Night microsite (goodwill gift, free).
 
-**Deliberately excluded to keep cost down** (were in the April proposal): Google Business
-Profile listing, Google Analytics, and "some additional pages."
+**Deliberately excluded to keep cost down** (per the Essentials proposal): Google Business
+Profile listing, Google Analytics, and extra pages (a dedicated events page, individual
+board bios).
 
-> ⚠️ **Scope to confirm with Cathy:** her later "Website menus" email (Aug 27) asks for an
-> **Events** section and an **Our Board** page — the kind of "additional pages" the revised
-> proposal excluded. Decide whether a simple Events section + a plain board list are
-> included, or whether individual event pages / board bios are a paid add-on. The sitemap
-> below currently includes them; adjust once confirmed.
+> **How this squares with Cathy's menu:** her menus email asks for Events and Our Board.
+> The anchor model keeps both **lean and in-scope** — Events as a single list page, Our
+> Board as a section with a simple list. Full **individual event pages** or **individual
+> board bios** would be the excluded "extra pages," i.e. a paid add-on if Cathy wants them.
 
 Source documents reviewed: revised/essentials proposal (Aug 2026), April 2026 proposal,
 and Cathy's emails — menus, class descriptions, Vocal Pro, form updates, sponsors, Zeffy,
@@ -214,15 +215,17 @@ location, hours, theme, sponsors, link back to the main site. SEO for terms like
 
 ## Open items / still needed from Cathy
 
-- [ ] Confirm scope: are Events + Our Board included, or paid add-ons? (see Scope note).
 - [ ] Zeffy donation form link (once bank account is linked).
 - [ ] Board member names, roles, and the "The Beginning" founding story.
-- [ ] Get `Harmony_Forms_Printable.pdf` into Drive so exact form fields can be extracted
-      and reconciled against Cathy's edits (Forms section above).
 - [ ] Sponsor logo image files.
+- [ ] (Optional) Screenshot(s) of the Big Sisters site for design reference — the live
+      site can't be reached from this environment (egress blocked).
+- [x] Proposal confirmed: Essentials, $2,147 (one phase).
+- [x] Scope of Events/Our Board: lean versions in-scope (see Scope note).
+- [x] Form fields extracted from `Harmony_Forms_Printable.pdf` + Cathy's edits captured.
 - [x] Full Vocal Pro class description — received (see Programs).
-- [x] Cathy's detailed form edits — captured (see Forms).
 - [x] Domain confirmed: harmony4youth.ca.
+- [x] Persistent bold Donate button (frozen in the sticky header).
 
 ---
 
