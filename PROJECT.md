@@ -19,6 +19,33 @@ build an owned static site on a free host, not a vendor-locked platform like Wix
 
 ---
 
+## Scope — the final (revised) proposal
+
+Authoritative scope = the **revised proposal Kate emailed Cathy on Aug 18, 2026**
+(`Harmony_Website_Proposal_Revised_Aug2026.pdf`), which trims the April version to
+essentials to reduce cost. Total **$2,147 incl. HST**.
+
+**In scope:** the website (pages per sitemap), the three forms (fill + sign online),
+one business email address, online donations (Zeffy), full ownership setup, Loom
+training, and the Fright Night microsite (goodwill gift, free).
+
+**Deliberately excluded to keep cost down** (were in the April proposal): Google Business
+Profile listing, Google Analytics, and "some additional pages."
+
+> ⚠️ **Scope to confirm with Cathy:** her later "Website menus" email (Aug 27) asks for an
+> **Events** section and an **Our Board** page — the kind of "additional pages" the revised
+> proposal excluded. Decide whether a simple Events section + a plain board list are
+> included, or whether individual event pages / board bios are a paid add-on. The sitemap
+> below currently includes them; adjust once confirmed.
+
+Source documents reviewed: revised/essentials proposal (Aug 2026), April 2026 proposal,
+and Cathy's emails — menus, class descriptions, Vocal Pro, form updates, sponsors, Zeffy,
+colours. *(Two Aug 18 email attachments — the revised proposal PDF and the printable forms
+PDF — exist only in email; scope was confirmed from the email body + the matching Drive
+copy. Get `Harmony_Forms_Printable.pdf` into Drive to extract exact form fields.)*
+
+---
+
 ## Tech stack
 
 - **Framework:** Astro 4 + Tailwind CSS 3 (fast, static, mobile-first).
@@ -75,8 +102,9 @@ Class descriptions (from Cathy):
   charts and tabs, playing a first song.
 - **Keyboarding** — keyboard layout, posture, finger numbering, basic theory, hand
   coordination, black-key landmarks, first melodies/chords; pick your own song.
-- **Vocal Pro** — healthy technique, breath control, posture/body awareness,
-  performance quality. *(Get the full paragraph from Cathy.)*
+- **Vocal Pro** — "Our Vocal lessons are focused on building healthy technique,
+  improving breath control, posture/body awareness, performance quality and applying
+  those skills to specific songs."
 
 ---
 
@@ -86,10 +114,43 @@ All signable online (no printing required); print-ready PDF versions also provid
 Each submission → emailed to Cathy **and** appended to one Google Sheet **and**
 optionally saved to a Google Drive folder. Paper forms can be added to the same sheet.
 
-1. **Registration** — updates requested: longer answer fields (email, address, etc.);
-   updated class list (above).
-2. **Anti-Bullying Pledge**
-3. **Pay It Forward**
+> Kate created `Harmony_Forms_Printable.pdf` (emailed to Cathy Aug 18) — the print-ready
+> versions. Use it as the base layout; apply Cathy's edits below on top of it.
+
+### 1. Registration — Cathy's requested edits (from her "Form updates" email)
+
+- Longer answer lines/fields (email, address, etc.).
+- **Remove** classes: choir, harmonica, STOMP.
+- **Add** classes: Vocal Pro, cooking/baking, sewing, drawing, watercolour painting,
+  games drop-in program, and an **"Other ____"** write-in.
+- Lay the class list out in **two columns** so it isn't too long.
+- **Add these questions:**
+  - Please list any musical instrument or related experience and education.
+  - Does your student have any allergies that program staff should know about?
+  - Are you aware of any learning disabilities that we need to be aware of?
+  - Please state any concerns you might have that Harmony may assist with (e.g. bullying,
+    social/peer pressures, etc.).
+  - As a parent/guardian would you like to volunteer with Harmony?
+  - **Privacy consent checkbox:** "By checking this box, you read, agreed to and
+    understand our privacy policy, in accordance with The Personal Information Protection
+    and Electronic Documents Act and agree to be contacted by email and/or phone for the
+    purpose of which information has been provided."
+- **Add** an "Additional Parent/Guardian information (optional)" section — same questions
+  as the primary parent/guardian info.
+- **Add** a "Date Signed" field.
+
+### 2. Anti-Bullying Pledge — Cathy's requested edits
+
+- **Remove** the line "Parent/guardian acknowledgement (optional):".
+
+### 3. Pay It Forward agreement — Cathy's requested edits
+
+- Reword the opening so it isn't music-specific (classes vary). She suggested:
+  "Because someone took the time to teach me…" (replacing "Because someone helped make my
+  music possible…").
+- **Remove** the current second point; **add to the top of the list:** "For every hour I
+  receive in Harmony I will give back 1 hour of community service."
+- **Remove** the part asking them how they plan to pay it forward.
 
 ---
 
@@ -123,9 +184,10 @@ location, hours, theme, sponsors, link back to the main site. SEO for terms like
 - **Website domain:** `harmony4youth.ca` (confirmed with Kate; register in Harmony's
   name). Also grab `harmony4youth.com` to redirect. *(Note: the formal proposal had
   written `harmony4youthsarnia.com`; `harmony4youth.ca` is the agreed choice.)*
-- **Email:** `admin@harmony4youth.ca` on Google Workspace (~$8.40 CAD/address/mo,
-  billed directly to Harmony). Proposal allows up to 3 addresses (e.g. info@, cathy@,
-  registration@).
+- **Email:** the final (revised Aug 18) proposal scope includes **one** business email
+  address — `admin@harmony4youth.ca` — on Google Workspace (~$8.40 CAD/mo, billed directly
+  to Harmony). More addresses (e.g. info@, cathy@, registration@) can be added at the same
+  per-address rate if Harmony wants them.
 - **Old, locked-out assets:** `harmonyforyouth.ca` / `admin@harmonyforyouth.ca`. If
   ever recovered, set up email forwarding + a 301 redirect to the new site.
 
@@ -133,12 +195,15 @@ location, hours, theme, sponsors, link back to the main site. SEO for terms like
 
 ## Open items / still needed from Cathy
 
+- [ ] Confirm scope: are Events + Our Board included, or paid add-ons? (see Scope note).
 - [ ] Zeffy donation form link (once bank account is linked).
 - [ ] Board member names, roles, and the "The Beginning" founding story.
-- [ ] Full Vocal Pro class description.
-- [ ] Current PDFs of the three existing forms (so rebuilds miss nothing).
+- [ ] Get `Harmony_Forms_Printable.pdf` into Drive so exact form fields can be extracted
+      and reconciled against Cathy's edits (Forms section above).
 - [ ] Sponsor logo image files.
-- [ ] Confirm which email addresses to create.
+- [x] Full Vocal Pro class description — received (see Programs).
+- [x] Cathy's detailed form edits — captured (see Forms).
+- [x] Domain confirmed: harmony4youth.ca.
 
 ---
 
