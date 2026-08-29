@@ -36,5 +36,35 @@ const {
       <slot />
     </main>
     <Footer />
+
+    <style is:global>
+      /* Anchor navigation: smooth scroll + offset for the sticky header + a brief
+         highlight on the section you land on. */
+      html {
+        scroll-behavior: smooth;
+      }
+      :where(section[id], [data-section]) {
+        scroll-margin-top: 88px;
+      }
+      :target {
+        animation: section-arrive 1.8s ease-out;
+      }
+      @keyframes section-arrive {
+        0% {
+          background-color: rgba(224, 165, 38, 0.16);
+        }
+        100% {
+          background-color: transparent;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        :target {
+          animation: none;
+        }
+      }
+    </style>
   </body>
 </html>

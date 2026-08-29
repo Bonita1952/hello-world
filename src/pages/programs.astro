@@ -1,0 +1,54 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Section from "../components/Section.astro";
+
+const current = [
+  { name: "Ukulele", when: "Mondays 6:30–7:30pm", open: true },
+  { name: "Guitar", when: "Schedule TBC", open: true },
+  { name: "Keyboarding", when: "Schedule TBC", open: false },
+  { name: "Vocal Pro", when: "Schedule TBC", open: true },
+];
+---
+
+<BaseLayout title="Programs — Harmony for Youth">
+  <div class="border-b border-navy/10 bg-navy text-cream">
+    <div class="mx-auto max-w-content px-5 py-14">
+      <p class="text-xs font-semibold uppercase tracking-widest text-mustard">Programs</p>
+      <h1 class="mt-2 font-display text-4xl font-semibold">Classes &amp; lessons</h1>
+      <p class="mt-3 max-w-xl text-cream/75">Music and arts for kids and teens.</p>
+    </div>
+  </div>
+
+  <Section id="current" eyebrow="Sign up now" title="Current Classes">
+    <p>[Placeholder] Each class shows its sponsor and a "Register" button when spots are
+    open. Full descriptions from Cathy go here.</p>
+    <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+      {
+        current.map((c) => (
+          <li class="flex items-center justify-between rounded-xl border border-navy/12 bg-white px-4 py-3">
+            <span>
+              <span class="font-semibold text-navy">{c.name}</span>
+              <span class="block text-sm text-navy/60">{c.when}</span>
+            </span>
+            {c.open ? (
+              <a href="/register" class="rounded-full bg-mustard px-4 py-1.5 text-sm font-semibold text-navy-deep hover:bg-mustard-deep hover:text-white">
+                Register
+              </a>
+            ) : (
+              <span class="rounded-full bg-navy/5 px-4 py-1.5 text-sm font-medium text-navy/50">Full</span>
+            )}
+          </li>
+        ))
+      }
+    </ul>
+  </Section>
+
+  <Section id="past" eyebrow="Our range" title="Classes We've Offered">
+    <p>[Placeholder] A list of classes Harmony has run before — cooking/baking, sewing,
+    drawing, watercolour painting, games drop-in, and more.</p>
+  </Section>
+
+  <Section id="calendar" eyebrow="What's on" title="Calendar of Programs">
+    <p>[Placeholder] A simple calendar / schedule of program dates and times.</p>
+  </Section>
+</BaseLayout>

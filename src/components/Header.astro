@@ -1,12 +1,41 @@
 ---
-// Primary navigation — mirrors the sitemap Cathy provided.
-// Pages are not built yet (scaffold stage); links are placeholders.
+// Primary navigation — anchor model.
+// Top-level items are pages; children are jump-links to sections of that page
+// (e.g. /how-to-help#volunteer). Clicking from any page navigates there and
+// smooth-scrolls to the section.
 const nav = [
   { label: "Home", href: "/" },
-  { label: "About Us", href: "/about" },
-  { label: "Programs", href: "/programs" },
+  {
+    label: "About Us",
+    href: "/about",
+    children: [
+      { label: "The Beginning", hash: "#beginning" },
+      { label: "Mission", hash: "#mission" },
+      { label: "Our Board", hash: "#board" },
+      { label: "Our Sponsors", hash: "#sponsors" },
+      { label: "Contact Us", hash: "#contact" },
+    ],
+  },
+  {
+    label: "Programs",
+    href: "/programs",
+    children: [
+      { label: "Current Classes", hash: "#current" },
+      { label: "Classes We've Offered", hash: "#past" },
+      { label: "Calendar", hash: "#calendar" },
+    ],
+  },
   { label: "Events", href: "/events" },
-  { label: "How to Help", href: "/how-to-help" },
+  {
+    label: "How to Help",
+    href: "/how-to-help",
+    children: [
+      { label: "Donate", hash: "#donate" },
+      { label: "Volunteer", hash: "#volunteer" },
+      { label: "Sponsor a Programme", hash: "#sponsor-programme" },
+      { label: "Sponsor an Event", hash: "#sponsor-event" },
+    ],
+  },
   { label: "Fright Night", href: "/fright-night" },
 ];
 ---
@@ -25,16 +54,40 @@ const nav = [
     </a>
 
     <!-- Desktop nav -->
-    <nav aria-label="Primary" class="hidden items-center gap-1 lg:flex">
+    <nav aria-label="Primary" class="hidden items-center gap-0.5 lg:flex">
       {
-        nav.map((item) => (
-          <a
-            href={item.href}
-            class="rounded-md px-3 py-2 text-sm font-medium text-navy/80 transition-colors hover:bg-navy/5 hover:text-navy"
-          >
-            {item.label}
-          </a>
-        ))
+        nav.map((item) =>
+          item.children ? (
+            <div class="group relative">
+              <a
+                href={item.href}
+                class="flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium text-navy/80 transition-colors hover:bg-navy/5 hover:text-navy"
+              >
+                {item.label}
+                <svg class="h-3 w-3 opacity-60" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M3 4.5 6 7.5 9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <div class="invisible absolute left-0 top-full w-56 translate-y-1 rounded-xl border border-navy/10 bg-white p-1.5 opacity-0 shadow-lg transition-all duration-150 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+                {item.children.map((child) => (
+                  <a
+                    href={`${item.href}${child.hash}`}
+                    class="block rounded-lg px-3 py-2 text-sm text-navy/75 transition-colors hover:bg-cream hover:text-navy"
+                  >
+                    {child.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <a
+              href={item.href}
+              class="rounded-md px-3 py-2 text-sm font-medium text-navy/80 transition-colors hover:bg-navy/5 hover:text-navy"
+            >
+              {item.label}
+            </a>
+          )
+        )
       }
       <a
         href="/how-to-help#donate"
@@ -44,21 +97,40 @@ const nav = [
       </a>
     </nav>
 
-    <!-- Mobile: donate + menu affordance -->
-    <div class="flex items-center gap-2 lg:hidden">
-      <a
-        href="/how-to-help#donate"
-        class="rounded-full bg-mustard px-4 py-1.5 text-sm font-semibold text-navy-deep"
-      >
-        Donate
-      </a>
-      <a
-        href="#menu"
-        class="rounded-md border border-navy/15 px-3 py-1.5 text-sm font-medium text-navy"
-        aria-label="Open menu"
-      >
+    <!-- Mobile: donate + disclosure menu (no JS) -->
+    <details class="relative lg:hidden">
+      <summary class="flex cursor-pointer list-none items-center gap-2 rounded-md border border-navy/15 px-3 py-1.5 text-sm font-medium text-navy [&::-webkit-details-marker]:hidden">
         Menu
-      </a>
-    </div>
+      </summary>
+      <div class="absolute right-0 top-full mt-2 w-64 rounded-xl border border-navy/10 bg-white p-2 shadow-xl">
+        {
+          nav.map((item) => (
+            <div class="py-0.5">
+              <a href={item.href} class="block rounded-lg px-3 py-2 text-sm font-semibold text-navy hover:bg-cream">
+                {item.label}
+              </a>
+              {item.children && (
+                <div class="ml-2 border-l border-navy/10 pl-2">
+                  {item.children.map((child) => (
+                    <a
+                      href={`${item.href}${child.hash}`}
+                      class="block rounded-lg px-3 py-1.5 text-sm text-navy/70 hover:bg-cream hover:text-navy"
+                    >
+                      {child.label}
+                    </a>
+                  ))}
+                </div>
+              )}
+            </div>
+          ))
+        }
+        <a
+          href="/how-to-help#donate"
+          class="mt-2 block rounded-full bg-mustard px-4 py-2 text-center text-sm font-semibold text-navy-deep"
+        >
+          Donate
+        </a>
+      </div>
+    </details>
   </div>
 </header>

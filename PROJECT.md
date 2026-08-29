@@ -73,18 +73,37 @@ Local dev: `npm install` then `npm run dev`. Build: `npm run build` → `dist/`.
 
 ---
 
-## Sitemap / navigation (exactly as Cathy asked)
+## Sitemap / navigation — anchor model (keeps page count down)
 
-- **Home** — rotating hero photos, mission line, quick links to Programs / Donate /
-  Volunteer, sponsor strip.
-- **About Us** — The Beginning · Mission · Our Board · Our Sponsors · Contact Us
-- **Programs** — current classes (with sponsor + a "Register" button beside any
-  class that isn't full) · classes we've offered before · calendar of programs
-- **Events** — each event / fundraiser gets its own clickable page with details.
-- **How to Help** — Donate · Volunteer · Sponsor a Program or Event
+Cathy's menu implied ~13 pages. To keep the build within the quoted scope, related
+sub-pages are **combined into a single page with anchor sections**. Each dropdown item
+is a jump-link to a section of its parent page; clicking it from anywhere navigates to
+that page and smooth-scrolls to (and briefly highlights) the section. This gives Cathy
+the full menu she wants over ~5 pages instead of 13.
+
+- **Home** (`/`) — rotating hero, mission line, quick links, sponsor strip.
+- **About Us** (`/about`) — one page, sections:
+  `#beginning` The Beginning · `#mission` Mission · `#board` Our Board ·
+  `#sponsors` Our Sponsors · `#contact` Contact (with contact form)
+- **Programs** (`/programs`) — one page, sections:
+  `#current` Current Classes (each with sponsor + a "Register" button if not full) ·
+  `#past` Classes We've Offered · `#calendar` Calendar of Programs
+- **How to Help** (`/how-to-help`) — one page, sections in this order:
+  `#donate` Donate (top) · `#volunteer` Volunteer · `#sponsor-programme` Sponsor a
+  Programme · `#sponsor-event` Sponsor an Event
+- **Events** (`/events`) — list of events/fundraisers on one page.
 - **Fright Night** — links out to the standalone Fright Night microsite.
+- **Registration** (`/register`) — holds the three forms; reached via the "Register"
+  buttons on Programs.
 
-A sitewide **Donate** button appears in the header and footer on every page.
+**Contact:** lives at the bottom of the About page (`#contact`, fillable form) **and** the
+contact details appear in the footer of every page, with a "Contact us" link that jumps
+to that section.
+
+A sitewide **Donate** button (header + footer) links to `/how-to-help#donate`.
+
+Nav mechanics: `html { scroll-behavior: smooth }`, `scroll-margin-top` on section targets
+so the sticky header doesn't cover them, and a brief `:target` highlight on arrival.
 
 ---
 

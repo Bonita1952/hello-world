@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Section from "../components/Section.astro";
+---
+
+<BaseLayout title="Register — Harmony for Youth">
+  <div class="border-b border-navy/10 bg-navy text-cream">
+    <div class="mx-auto max-w-content px-5 py-14">
+      <p class="text-xs font-semibold uppercase tracking-widest text-mustard">Registration</p>
+      <h1 class="mt-2 font-display text-4xl font-semibold">Register &amp; forms</h1>
+      <p class="mt-3 max-w-xl text-cream/75">
+        Fill out and sign online — no printing required.
+      </p>
+    </div>
+  </div>
+
+  <Section id="registration" eyebrow="Form 1" title="Student Registration">
+    <p>[Placeholder] The registration form with Cathy's requested updates (new class list,
+    added questions, privacy consent, additional guardian info, date signed). See
+    PROJECT.md for the full field list.</p>
+  </Section>
+
+  <Section id="anti-bullying" eyebrow="Form 2" title="Anti-Bullying Pledge">
+    <p>[Placeholder] The Anti-Bullying Pledge, signable online.</p>
+  </Section>
+
+  <Section id="pay-it-forward" eyebrow="Form 3" title="Pay It Forward Agreement">
+    <p>[Placeholder] The Pay It Forward agreement with Cathy's reworded copy.</p>
+  </Section>
+</BaseLayout>

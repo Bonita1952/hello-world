@@ -1,0 +1,49 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Section from "../components/Section.astro";
+---
+
+<BaseLayout title="About Us — Harmony for Youth">
+  <div class="border-b border-navy/10 bg-navy text-cream">
+    <div class="mx-auto max-w-content px-5 py-14">
+      <p class="text-xs font-semibold uppercase tracking-widest text-mustard">About Us</p>
+      <h1 class="mt-2 font-display text-4xl font-semibold">Who we are</h1>
+      <p class="mt-3 max-w-xl text-cream/75">
+        Jump to any part of our story using the menu — or scroll through.
+      </p>
+    </div>
+  </div>
+
+  <Section id="beginning" eyebrow="Our story" title="The Beginning">
+    <p>[Placeholder] Harmony for Youth's founding story — refreshed from Facebook and
+    confirmed with Cathy. How and why Harmony started serving Sarnia–Lambton youth.</p>
+  </Section>
+
+  <Section id="mission" eyebrow="Why we exist" title="Our Mission">
+    <p>[Placeholder] Harmony's mission statement — giving every young person the chance
+    to learn music and the arts, regardless of ability to pay.</p>
+  </Section>
+
+  <Section id="board" eyebrow="Who leads us" title="Our Board">
+    <p>[Placeholder] Board member names and short blurbs (pending confirmation from
+    Cathy). Photos optional.</p>
+  </Section>
+
+  <Section id="sponsors" eyebrow="Our supporters" title="Our Sponsors">
+    <p>[Placeholder] Optimist International, Jackpot Time, and UNIFOR Local 914 — with
+    logos. Also shown in the footer of every page.</p>
+  </Section>
+
+  <Section id="contact" eyebrow="Get in touch" title="Contact Us">
+    <p>[Placeholder] A short contact form lives here (name, email, message) — this is the
+    section the "Contact Us" menu item and the footer link both jump to.</p>
+    <form class="mt-6 grid max-w-lg gap-4" onsubmit="return false;">
+      <input type="text" placeholder="Your name" class="rounded-lg border border-navy/20 px-4 py-2.5" />
+      <input type="email" placeholder="Your email" class="rounded-lg border border-navy/20 px-4 py-2.5" />
+      <textarea placeholder="How can we help?" rows="4" class="rounded-lg border border-navy/20 px-4 py-2.5"></textarea>
+      <button class="justify-self-start rounded-full bg-navy px-6 py-2.5 text-sm font-semibold text-cream hover:bg-navy-soft">
+        Send message
+      </button>
+    </form>
+  </Section>
+</BaseLayout>
