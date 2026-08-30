@@ -1,44 +1,135 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+
+// PLACEHOLDER content — swap for Harmony's real stories/news + photos.
+// Circular "stories" (mirrors what Cathy liked, in Harmony's identity).
+const stories = [
+  { title: "First chords, big smiles", grad: "linear-gradient(135deg,#1b2a4a,#2c3e63)" },
+  { title: "A stage of their own", grad: "linear-gradient(135deg,#2c3e63,#c88f16)" },
+  { title: "Where friendships grow", grad: "linear-gradient(135deg,#1b2a4a,#e0a526)" },
+  { title: "Giving back through music", grad: "linear-gradient(135deg,#141f38,#2c3e63)" },
+];
+
+// News cards.
+const news = [
+  { title: "Fall registration is now open", date: "Sep 2, 2026", tag: "News", grad: "linear-gradient(135deg,#1b2a4a,#2c3e63)" },
+  { title: "Meet our new Vocal Pro class", date: "Aug 20, 2026", tag: "Programs", grad: "linear-gradient(135deg,#2c3e63,#c88f16)" },
+  { title: "Fright Night is coming this October", date: "Aug 10, 2026", tag: "Events", grad: "linear-gradient(135deg,#141f38,#e0a526)" },
+];
 ---
 
 <BaseLayout>
-  <section class="mx-auto max-w-content px-5 py-20 sm:py-28">
-    <p class="text-xs font-semibold uppercase tracking-widest text-mustard-deep">
-      Sarnia–Lambton
-    </p>
-    <h1 class="mt-3 max-w-3xl font-display text-4xl font-semibold leading-tight text-navy sm:text-5xl">
-      Where kids and teens find their voice — in music and the arts.
-    </h1>
-    <p class="mt-5 max-w-xl text-lg text-navy/70">
-      Harmony for Youth offers welcoming, affordable classes and a community that
-      believes every young person deserves a chance to create.
-    </p>
-    <div class="mt-8 flex flex-wrap gap-3">
-      <a
-        href="/programs"
-        class="rounded-full bg-navy px-6 py-3 text-sm font-semibold text-cream hover:bg-navy-soft"
-      >
-        See our programs
-      </a>
-      <a
-        href="/how-to-help#donate"
-        class="rounded-full bg-mustard px-6 py-3 text-sm font-semibold text-navy-deep hover:bg-mustard-deep hover:text-white"
-      >
-        Donate
-      </a>
-    </div>
+  <Hero />
 
-    <!-- Scaffold notice — remove once real pages are built -->
-    <div class="mt-16 rounded-2xl border border-dashed border-navy/25 bg-white/60 p-6 text-sm text-navy/70">
-      <p class="font-semibold text-navy">🚧 Scaffold ready — navigation is live</p>
-      <p class="mt-1">
-        Brand, fonts, header/footer, and the <strong>anchor navigation</strong> are wired up.
-        Try the dropdowns: <a class="text-mustard-deep underline" href="/how-to-help#volunteer">How to Help → Volunteer</a>
-        or <a class="text-mustard-deep underline" href="/about#contact">About Us → Contact</a>
-        — each jumps to its section. Page content is still placeholder; see
-        <code class="rounded bg-navy/5 px-1">PROJECT.md</code> for the full brief.
+  <!-- Welcome / mission -->
+  <section class="border-b border-navy/10">
+    <div class="mx-auto max-w-content px-5 py-16 text-center">
+      <p class="text-xs font-semibold uppercase tracking-widest text-mustard-deep">Welcome</p>
+      <h2 class="mx-auto mt-3 max-w-3xl font-display text-3xl font-semibold leading-tight text-navy sm:text-4xl">
+        Harmony for Youth helps Sarnia–Lambton kids and teens learn music and the arts —
+        in a place where everyone belongs.
+      </h2>
+      <p class="mx-auto mt-4 max-w-2xl text-navy/70">
+        [Placeholder copy] Through affordable classes, caring volunteers, and community
+        support, we give every young person the chance to create, perform, and grow.
       </p>
+      <div class="mt-7 flex flex-wrap justify-center gap-3">
+        <a href="/programs" class="rounded-full bg-navy px-6 py-3 text-sm font-semibold text-cream hover:bg-navy-soft">Explore programs</a>
+        <a href="/about#beginning" class="rounded-full border border-navy/20 px-6 py-3 text-sm font-semibold text-navy hover:bg-navy/5">Our story</a>
+      </div>
     </div>
   </section>
+
+  <!-- Stories from Harmony (circular cards) -->
+  <section class="border-b border-navy/10 bg-white/50">
+    <div class="mx-auto max-w-content px-5 py-16">
+      <div class="text-center">
+        <h2 class="font-display text-3xl font-semibold text-navy">Stories from Harmony</h2>
+        <div class="mx-auto mt-3 h-1 w-24 rounded-full bg-mustard"></div>
+      </div>
+      <ul class="mt-10 grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-4">
+        {
+          stories.map((s) => (
+            <li class="flex flex-col items-center text-center">
+              <div
+                class="aspect-square w-full max-w-[180px] rounded-full ring-4 ring-mustard/70 shadow-md"
+                style={`background:${s.grad}`}
+                role="img"
+                aria-label="Placeholder story photo"
+              />
+              <p class="mt-4 font-display text-lg font-semibold text-navy">{s.title}</p>
+            </li>
+          ))
+        }
+      </ul>
+      <div class="mt-10 text-center">
+        <a href="/about#beginning" class="inline-block rounded-full bg-mustard px-7 py-3 text-sm font-bold uppercase tracking-wide text-navy-deep shadow-md hover:bg-mustard-deep hover:text-white">
+          Changing young lives
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest news -->
+  <section class="border-b border-navy/10">
+    <div class="mx-auto max-w-content px-5 py-16">
+      <div class="text-center">
+        <h2 class="font-display text-3xl font-semibold text-navy">Latest News</h2>
+        <div class="mx-auto mt-3 h-1 w-24 rounded-full bg-mustard"></div>
+      </div>
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          news.map((n) => (
+            <article class="overflow-hidden rounded-2xl border border-navy/10 bg-white shadow-sm transition-shadow hover:shadow-md">
+              <div class="relative h-44" style={`background:${n.grad}`}>
+                <span class="absolute left-3 top-3 rounded-full bg-mustard px-3 py-1 text-xs font-bold uppercase tracking-wide text-navy-deep">
+                  {n.tag}
+                </span>
+              </div>
+              <div class="p-5">
+                <p class="text-xs font-medium uppercase tracking-wide text-navy/50">{n.date}</p>
+                <h3 class="mt-1 font-display text-xl font-semibold leading-snug text-navy">{n.title}</h3>
+                <p class="mt-3 text-sm font-semibold text-mustard-deep">Read more →</p>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+      <div class="mt-10 text-center">
+        <a href="#" class="inline-block rounded-full border border-navy/20 px-7 py-3 text-sm font-bold uppercase tracking-wide text-navy hover:bg-navy/5">
+          See more news
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ways to get involved -->
+  <section class="bg-navy text-cream">
+    <div class="mx-auto max-w-content px-5 py-16">
+      <h2 class="text-center font-display text-3xl font-semibold">Get involved</h2>
+      <div class="mt-10 grid gap-6 sm:grid-cols-3">
+        {
+          [
+            { t: "Donate", d: "Keep classes affordable and welcoming for every family.", href: "/how-to-help#donate", cta: "Give now" },
+            { t: "Volunteer", d: "Share your time and skills with local youth.", href: "/how-to-help#volunteer", cta: "Join us" },
+            { t: "Sponsor", d: "Back a class or event as a community partner.", href: "/how-to-help#sponsor-programme", cta: "Learn how" },
+          ].map((c) => (
+            <div class="rounded-2xl bg-white/5 p-6 ring-1 ring-white/10">
+              <h3 class="font-display text-xl font-semibold text-mustard">{c.t}</h3>
+              <p class="mt-2 text-sm text-cream/75">{c.d}</p>
+              <a href={c.href} class="mt-4 inline-block text-sm font-bold uppercase tracking-wide text-cream hover:text-mustard">
+                {c.cta} →
+              </a>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Placeholder note (remove before launch) -->
+  <div class="mx-auto max-w-content px-5 py-6 text-center text-xs text-navy/45">
+    Photos, stories, and news above are placeholders — swap in Harmony's own once confirmed with Cathy.
+  </div>
 </BaseLayout>

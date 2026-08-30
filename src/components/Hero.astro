@@ -1,0 +1,156 @@
+---
+// Rotating hero — full-width photo slideshow at the very top (3 slides),
+// inspired by the structure Cathy liked on the Big Brothers Big Sisters site,
+// in Harmony's own navy/mustard identity.
+//
+// TO USE REAL PHOTOS: replace each slide's `bg` with a photo, e.g.
+//   bg: "url('/hero/ukulele.jpg') center/cover"
+// Drop the files in /public/hero/. The gradients below are placeholders.
+const slides = [
+  {
+    bg: "linear-gradient(120deg,#141f38 0%,#1b2a4a 45%,#2c3e63 80%,#c88f16 150%)",
+    titleA: "Every young person deserves",
+    titleB: "the chance to create.",
+    sub: "Music and arts programs for kids and teens across Sarnia–Lambton.",
+  },
+  {
+    bg: "linear-gradient(120deg,#1b2a4a 0%,#26365a 55%,#e0a526 165%)",
+    titleA: "Find your voice —",
+    titleB: "and your people.",
+    sub: "Ukulele, guitar, keyboarding, Vocal Pro, and more.",
+  },
+  {
+    bg: "linear-gradient(125deg,#2c3e63 0%,#1b2a4a 55%,#c88f16 160%)",
+    titleA: "Powered by",
+    titleB: "our community.",
+    sub: "Every donation helps keep classes welcoming and affordable.",
+  },
+];
+---
+
+<section class="relative w-full overflow-hidden bg-navy" aria-label="Welcome" data-hero>
+  <div class="relative h-[64vh] min-h-[440px] max-h-[700px]">
+    {
+      slides.map((s, i) => (
+        <div
+          class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-[900ms] ease-out"
+          data-slide={i}
+          style={`background:${s.bg}`}
+        >
+          <div class="absolute inset-0 bg-gradient-to-t from-navy-deep/70 via-navy/20 to-transparent" />
+          <div class="relative mx-auto flex h-full max-w-content items-end px-5 pb-16">
+            <div class="max-w-2xl rounded-2xl bg-navy/65 p-6 shadow-xl backdrop-blur-sm sm:p-8">
+              <h1 class="font-display text-3xl font-semibold leading-tight text-cream sm:text-5xl">
+                {s.titleA} <span class="text-mustard">{s.titleB}</span>
+              </h1>
+              <p class="mt-3 max-w-lg text-cream/85 sm:text-lg">{s.sub}</p>
+              <div class="mt-6 flex flex-wrap gap-3">
+                <a
+                  href="/programs"
+                  class="rounded-full bg-mustard px-6 py-3 text-sm font-bold uppercase tracking-wide text-navy-deep shadow-md hover:bg-mustard-deep hover:text-white"
+                >
+                  See our programs
+                </a>
+                <a
+                  href="/how-to-help#volunteer"
+                  class="rounded-full bg-cream/95 px-6 py-3 text-sm font-bold uppercase tracking-wide text-navy hover:bg-white"
+                >
+                  Volunteer
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      ))
+    }
+
+    <!-- Prev / next arrows -->
+    <button
+      type="button"
+      data-prev
+      aria-label="Previous slide"
+      class="absolute left-3 top-1/2 z-10 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-mustard text-navy-deep shadow-lg transition-colors hover:bg-mustard-deep hover:text-white sm:left-5"
+    >
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+    <button
+      type="button"
+      data-next
+      aria-label="Next slide"
+      class="absolute right-3 top-1/2 z-10 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-mustard text-navy-deep shadow-lg transition-colors hover:bg-mustard-deep hover:text-white sm:right-5"
+    >
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+
+    <!-- Dots -->
+    <div class="absolute bottom-4 left-1/2 z-10 flex -translate-x-1/2 gap-2.5" data-dots>
+      {
+        slides.map((_, i) => (
+          <button
+            type="button"
+            data-dot={i}
+            aria-label={`Go to slide ${i + 1}`}
+            class="h-2.5 w-2.5 rounded-full bg-cream/50 transition-all hover:bg-cream/80"
+          />
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<script>
+  (() => {
+    const hero = document.querySelector("[data-hero]");
+    if (!hero) return;
+    const slides = Array.from(hero.querySelectorAll(".hero-slide"));
+    const dots = Array.from(hero.querySelectorAll("[data-dot]"));
+    if (!slides.length) return;
+
+    let current = 0;
+    let timer = null;
+    const DELAY = 6000;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    function show(n) {
+      current = (n + slides.length) % slides.length;
+      slides.forEach((s, i) => {
+        const active = i === current;
+        s.style.opacity = active ? "1" : "0";
+        s.style.pointerEvents = active ? "auto" : "none";
+      });
+      dots.forEach((d, i) => {
+        const active = i === current;
+        d.style.width = active ? "1.5rem" : "0.625rem";
+        d.style.backgroundColor = active ? "#e0a526" : "rgba(247,244,236,0.5)";
+      });
+    }
+
+    function next() { show(current + 1); }
+    function prev() { show(current - 1); }
+
+    function start() {
+      if (reduce || timer) return;
+      timer = window.setInterval(next, DELAY);
+    }
+    function stop() {
+      if (timer) { clearInterval(timer); timer = null; }
+    }
+    function restart() { stop(); start(); }
+
+    hero.querySelector("[data-next]")?.addEventListener("click", () => { next(); restart(); });
+    hero.querySelector("[data-prev]")?.addEventListener("click", () => { prev(); restart(); });
+    dots.forEach((d, i) => d.addEventListener("click", () => { show(i); restart(); }));
+
+    hero.addEventListener("mouseenter", stop);
+    hero.addEventListener("mouseleave", start);
+    hero.addEventListener("focusin", stop);
+    hero.addEventListener("focusout", start);
+
+    show(0);
+    start();
+  })();
+</script>
