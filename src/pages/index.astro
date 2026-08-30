@@ -5,17 +5,17 @@ import Hero from "../components/Hero.astro";
 // PLACEHOLDER content — swap for Harmony's real stories/news + photos.
 // Circular "stories" (mirrors what Cathy liked, in Harmony's identity).
 const stories = [
-  { title: "First chords, big smiles", grad: "linear-gradient(135deg,#1b2a4a,#2c3e63)" },
-  { title: "A stage of their own", grad: "linear-gradient(135deg,#2c3e63,#c88f16)" },
-  { title: "Where friendships grow", grad: "linear-gradient(135deg,#1b2a4a,#e0a526)" },
-  { title: "Giving back through music", grad: "linear-gradient(135deg,#141f38,#2c3e63)" },
+  { title: "First chords, big smiles", img: "/img/story-1.svg" },
+  { title: "A stage of their own", img: "/img/story-2.svg" },
+  { title: "Where friendships grow", img: "/img/story-3.svg" },
+  { title: "Giving back through music", img: "/img/story-4.svg" },
 ];
 
 // News cards.
 const news = [
-  { title: "Fall registration is now open", date: "Sep 2, 2026", tag: "News", grad: "linear-gradient(135deg,#1b2a4a,#2c3e63)" },
-  { title: "Meet our new Vocal Pro class", date: "Aug 20, 2026", tag: "Programs", grad: "linear-gradient(135deg,#2c3e63,#c88f16)" },
-  { title: "Fright Night is coming this October", date: "Aug 10, 2026", tag: "Events", grad: "linear-gradient(135deg,#141f38,#e0a526)" },
+  { title: "Fall registration is now open", date: "Sep 2, 2026", tag: "News", img: "/img/news-1.svg" },
+  { title: "Meet our new Vocal Pro class", date: "Aug 20, 2026", tag: "Programs", img: "/img/news-2.svg" },
+  { title: "Fright Night is coming this October", date: "Aug 10, 2026", tag: "Events", img: "/img/news-3.svg" },
 ];
 ---
 
@@ -54,7 +54,7 @@ const news = [
             <li class="flex flex-col items-center text-center">
               <div
                 class="aspect-square w-full max-w-[180px] rounded-full ring-4 ring-mustard/70 shadow-md"
-                style={`background:${s.grad}`}
+                style={`background:url('${s.img}') center/cover`}
                 role="img"
                 aria-label="Placeholder story photo"
               />
@@ -82,7 +82,7 @@ const news = [
         {
           news.map((n) => (
             <article class="overflow-hidden rounded-2xl border border-navy/10 bg-white shadow-sm transition-shadow hover:shadow-md">
-              <div class="relative h-44" style={`background:${n.grad}`}>
+              <div class="relative h-44 bg-cover bg-center" style={`background-image:url('${n.img}')`}>
                 <span class="absolute left-3 top-3 rounded-full bg-mustard px-3 py-1 text-xs font-bold uppercase tracking-wide text-navy-deep">
                   {n.tag}
                 </span>
