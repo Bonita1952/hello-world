@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap');
+    body { margin: 0; font-family: 'Nunito', system-ui, sans-serif; }
+    a { color: #E5442A; } a:hover { color: #b23016; }
+  </style>
+</helmet>
+
+<div style="width: 1080px; height: 1350px; position: relative; overflow: hidden; background: #EAF4FF; box-sizing: border-box; border: 12px solid #1A1A1A;">
+
+  <!-- top checkered stripe -->
+  <div style="height: 34px; background: repeating-conic-gradient(#1A1A1A 0 25%, #FFFFFF 0 50%) 0 0 / 44px 44px;"></div>
+
+  <!-- HEADER -->
+  <div style="padding: 42px 56px 20px; text-align: center;">
+    <div style="display: inline-block; background: #2E6FDB; color: #FFFFFF; font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; font-size: 24px; letter-spacing: 4px; padding: 10px 26px; border-radius: 999px;">YOU'RE INVITED</div>
+
+    <div style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #1A1A1A; font-size: 130px; line-height: 0.9; margin-top: 18px; text-transform: uppercase; letter-spacing: 2px;">Austin</div>
+
+    <div style="display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 8px;">
+      <span style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 600; color: #1A1A1A; font-size: 44px; text-transform: uppercase;">is turning</span>
+      <span style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #E5442A; font-size: 100px; line-height: 1; -webkit-text-stroke: 5px #1A1A1A; paint-order: stroke;">3</span>
+    </div>
+
+    <div style="margin-top: 16px; display: inline-flex; align-items: center; gap: 14px;">
+      <span style="height: 5px; width: 40px; background: #E5442A; border-radius: 4px;"></span>
+      <span style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #2E6FDB; font-size: 36px; letter-spacing: 2px; text-transform: uppercase;">Ready, Set, Go!</span>
+      <span style="height: 5px; width: 40px; background: #E5442A; border-radius: 4px;"></span>
+    </div>
+    <div style="margin-top: 8px; font-family: 'Nunito',sans-serif; font-weight: 800; color: #445; font-size: 25px;">Rev your engines for a race-day birthday party</div>
+  </div>
+
+  <!-- SCENE -->
+  <svg viewBox="0 0 1080 340" width="100%" style="display: block;">
+    <!-- clouds -->
+    <g fill="#FFFFFF">
+      <ellipse cx="170" cy="50" rx="66" ry="26"/><ellipse cx="222" cy="58" rx="42" ry="20"/>
+      <ellipse cx="915" cy="44" rx="72" ry="28"/><ellipse cx="862" cy="52" rx="40" ry="18"/>
+    </g>
+
+    <!-- road -->
+    <path d="M0 250 L1080 250 L1080 340 L0 340 Z" fill="#4A4E57"/>
+    <path d="M0 250 L1080 250 L1080 262 L0 262 Z" fill="#2E323A"/>
+    <!-- dashed centre line -->
+    <g fill="#FFD23F">
+      <rect x="40" y="298" width="70" height="12" rx="6"/><rect x="200" y="298" width="70" height="12" rx="6"/>
+      <rect x="360" y="298" width="70" height="12" rx="6"/><rect x="520" y="298" width="70" height="12" rx="6"/>
+      <rect x="680" y="298" width="70" height="12" rx="6"/><rect x="840" y="298" width="70" height="12" rx="6"/>
+      <rect x="1000" y="298" width="70" height="12" rx="6"/>
+    </g>
+
+    <!-- checkered finish flag (right) -->
+    <g transform="translate(902 92)">
+      <rect x="0" y="0" width="7" height="176" rx="3" fill="#1A1A1A"/>
+      <g transform="translate(7 6)">
+        <rect x="0" y="0" width="96" height="64" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="4"/>
+        <g fill="#1A1A1A">
+          <rect x="0" y="0" width="16" height="16"/><rect x="32" y="0" width="16" height="16"/><rect x="64" y="0" width="16" height="16"/>
+          <rect x="16" y="16" width="16" height="16"/><rect x="48" y="16" width="16" height="16"/><rect x="80" y="16" width="16" height="16"/>
+          <rect x="0" y="32" width="16" height="16"/><rect x="32" y="32" width="16" height="16"/><rect x="64" y="32" width="16" height="16"/>
+          <rect x="16" y="48" width="16" height="16"/><rect x="48" y="48" width="16" height="16"/><rect x="80" y="48" width="16" height="16"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- traffic cone (left) -->
+    <g transform="translate(120 196)">
+      <ellipse cx="28" cy="86" rx="42" ry="10" fill="#2E323A"/>
+      <path d="M28 4 L54 86 L2 86 Z" fill="#FF6A28" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M16 54 L40 54 L44 68 L12 68 Z" fill="#FFF3DA"/>
+      <rect x="-2" y="80" width="60" height="13" rx="5" fill="#FF6A28" stroke="#1A1A1A" stroke-width="5"/>
+    </g>
+
+    <!-- RACE CAR (hero, center) -->
+    <g transform="translate(300 78)">
+      <!-- wheels -->
+      <g>
+        <circle cx="100" cy="196" r="52" fill="#1A1A1A"/>
+        <circle cx="100" cy="196" r="27" fill="#E9EDF4" stroke="#1A1A1A" stroke-width="6"/>
+        <circle cx="100" cy="196" r="9" fill="#1A1A1A"/>
+      </g>
+      <g>
+        <circle cx="352" cy="196" r="52" fill="#1A1A1A"/>
+        <circle cx="352" cy="196" r="27" fill="#E9EDF4" stroke="#1A1A1A" stroke-width="6"/>
+        <circle cx="352" cy="196" r="9" fill="#1A1A1A"/>
+      </g>
+
+      <!-- rear spoiler -->
+      <rect x="8" y="112" width="70" height="12" rx="6" fill="#1A1A1A"/>
+      <rect x="14" y="112" width="10" height="40" rx="4" fill="#1A1A1A"/>
+      <rect x="60" y="112" width="10" height="40" rx="4" fill="#1A1A1A"/>
+
+      <!-- body -->
+      <path d="M28 176 Q20 150 40 146 L150 142 Q176 108 224 106 L300 106 Q356 106 384 146 L440 154 Q462 158 460 176 Q460 190 440 190 L48 190 Q28 190 28 176 Z" fill="#E5442A" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+      <!-- windshield / cabin -->
+      <path d="M176 138 Q198 116 232 116 L286 116 Q322 118 340 142 Z" fill="#BFE3FF" stroke="#1A1A1A" stroke-width="6" stroke-linejoin="round"/>
+      <!-- side stripe -->
+      <rect x="70" y="168" width="360" height="10" rx="5" fill="#FFD23F"/>
+      <!-- number roundel -->
+      <circle cx="235" cy="166" r="26" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="6"/>
+      <text x="235" y="180" text-anchor="middle" font-family="'Fredoka','Arial Black',sans-serif" font-weight="700" font-size="38" fill="#1A1A1A">3</text>
+      <!-- headlight -->
+      <circle cx="446" cy="168" r="9" fill="#FFF7DE" stroke="#1A1A1A" stroke-width="4"/>
+    </g>
+  </svg>
+
+  <!-- DETAILS -->
+  <div style="background: #EAF4FF; padding: 34px 60px 22px;">
+    <div style="text-align: center; font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #1A1A1A; font-size: 40px; text-transform: uppercase; letter-spacing: 1px;">Birthday Party</div>
+
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 22px;">
+      <div style="background: #FFFFFF; border: 5px solid #1A1A1A; border-radius: 22px; padding: 24px 26px; box-shadow: 8px 8px 0 #2E6FDB;">
+        <div style="display: inline-block; background: #FFD23F; border: 3px solid #1A1A1A; border-radius: 999px; font-family: 'Fredoka',sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 2px; padding: 4px 16px; color: #1A1A1A;">WHEN</div>
+        <div style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #1A1A1A; font-size: 33px; margin-top: 14px; line-height: 1.05;">Saturday</div>
+        <div style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #E5442A; font-size: 33px; line-height: 1.05;">September 19</div>
+        <div style="font-family: 'Nunito',sans-serif; font-weight: 800; color: #1A1A1A; font-size: 26px; margin-top: 8px;">1:00 – 4:00 PM</div>
+      </div>
+      <div style="background: #FFFFFF; border: 5px solid #1A1A1A; border-radius: 22px; padding: 24px 26px; box-shadow: 8px 8px 0 #2E6FDB;">
+        <div style="display: inline-block; background: #FFD23F; border: 3px solid #1A1A1A; border-radius: 999px; font-family: 'Fredoka',sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 2px; padding: 4px 16px; color: #1A1A1A;">WHERE</div>
+        <div style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #1A1A1A; font-size: 29px; margin-top: 14px; line-height: 1.1;">Our House</div>
+        <div style="font-family: 'Nunito',sans-serif; font-weight: 800; color: #1A1A1A; font-size: 25px; margin-top: 6px; line-height: 1.25;">87 New Castle Drive<br>Sarnia</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RSVP bar -->
+  <div style="background: #1A1A1A; padding: 22px 60px; display: flex; align-items: center; justify-content: center; gap: 16px; text-align: center; flex-wrap: wrap;">
+    <span style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #FFD23F; font-size: 30px; letter-spacing: 1px;">RSVP TO KATE</span>
+    <span style="width: 10px; height: 10px; border-radius: 999px; background: #E5442A; display: inline-block;"></span>
+    <span style="font-family: 'Nunito',sans-serif; font-weight: 900; color: #FFFFFF; font-size: 30px;">780-625-1704</span>
+  </div>
+
+  <!-- bottom checkered stripe -->
+  <div style="position: absolute; bottom: 0; left: 0; right: 0; height: 34px; background: repeating-conic-gradient(#1A1A1A 0 25%, #FFFFFF 0 50%) 0 0 / 44px 44px;"></div>
+
+</div>
+</x-dc>
+</body>
+</html>

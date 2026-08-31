@@ -1,0 +1,11 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html", "x": 0, "y": 0, "w": 1080, "h": 1350, "title": "Construction Zone", "print": "fixed" },
+    { "file": "DirectionB.dc.html", "x": 1200, "y": 0, "w": 1080, "h": 1350, "title": "Race Day", "print": "fixed" }
+  ],
+  "annotations": [
+    { "id": "note-main", "x": 0, "y": -96, "w": 520, "text": "Option A — bright construction zone with a friendly monster truck. Bold, cheerful, very easy to read." },
+    { "id": "note-b", "x": 1200, "y": -96, "w": 520, "text": "Option B — race-day theme with a cute race car and checkered flags. Different from last year." }
+  ],
+  "launch": { "view": "canvas" }
+}

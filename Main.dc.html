@@ -1,0 +1,145 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap');
+    body { margin: 0; font-family: 'Nunito', system-ui, sans-serif; }
+    a { color: #E5442A; } a:hover { color: #b23016; }
+  </style>
+</helmet>
+
+<div style="width: 1080px; height: 1350px; position: relative; overflow: hidden; background: #FFF3DA; box-sizing: border-box; border: 12px solid #1A1A1A;">
+
+  <!-- top hazard stripe -->
+  <div style="height: 30px; background: repeating-linear-gradient(45deg, #FFC21A 0 30px, #1A1A1A 30px 60px);"></div>
+
+  <!-- HEADER -->
+  <div style="background: #FFC21A; padding: 40px 56px 32px; text-align: center; position: relative;">
+    <div style="display: inline-flex; align-items: center; gap: 10px; background: #1A1A1A; color: #FFC21A; font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; font-size: 24px; letter-spacing: 3px; padding: 10px 24px; border-radius: 999px;">
+      <span>YOU'RE INVITED</span>
+    </div>
+
+    <div style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #1A1A1A; font-size: 128px; line-height: 0.92; margin-top: 18px; text-transform: uppercase; letter-spacing: 1px;">Austin</div>
+
+    <div style="display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 6px;">
+      <span style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 600; color: #1A1A1A; font-size: 46px; text-transform: uppercase;">is turning</span>
+      <span style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #E5442A; font-size: 96px; line-height: 1; -webkit-text-stroke: 5px #1A1A1A; paint-order: stroke;">3</span>
+    </div>
+
+    <div style="margin-top: 14px; font-family: 'Nunito',sans-serif; font-weight: 800; color: #1A1A1A; font-size: 27px;">Rev up for a construction &amp; monster truck bash!</div>
+  </div>
+
+  <!-- SCENE -->
+  <div style="background: #FFC21A; padding: 0;">
+    <svg viewBox="0 0 1080 360" width="100%" style="display: block;">
+      <!-- sky already yellow; clouds -->
+      <g fill="#FFF3DA">
+        <ellipse cx="150" cy="70" rx="70" ry="30"/>
+        <ellipse cx="205" cy="78" rx="48" ry="24"/>
+        <ellipse cx="910" cy="58" rx="80" ry="32"/>
+        <ellipse cx="852" cy="66" rx="46" ry="22"/>
+      </g>
+
+      <!-- dirt mounds -->
+      <path d="M0 300 Q170 232 360 292 T760 288 Q940 250 1080 300 L1080 360 L0 360 Z" fill="#B5793E"/>
+      <path d="M0 322 Q220 288 470 320 T900 320 Q1000 306 1080 326 L1080 360 L0 360 Z" fill="#8C5A2B"/>
+      <!-- dirt speckles -->
+      <g fill="#6E4620">
+        <circle cx="120" cy="336" r="5"/><circle cx="300" cy="344" r="4"/><circle cx="520" cy="338" r="5"/>
+        <circle cx="720" cy="346" r="4"/><circle cx="890" cy="338" r="5"/><circle cx="980" cy="346" r="4"/>
+      </g>
+
+      <!-- traffic cone (right) -->
+      <g transform="translate(910 214)">
+        <ellipse cx="30" cy="96" rx="46" ry="12" fill="#6E4620"/>
+        <path d="M30 4 L58 96 L2 96 Z" fill="#FF6A28" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M18 62 L42 62 L46 76 L14 76 Z" fill="#FFF3DA"/>
+        <rect x="-2" y="88" width="64" height="14" rx="5" fill="#FF6A28" stroke="#1A1A1A" stroke-width="5"/>
+      </g>
+
+      <!-- MONSTER TRUCK (hero, center-left) -->
+      <g transform="translate(150 96)">
+        <!-- tire tracks -->
+        <g fill="#6E4620" opacity="0.5">
+          <rect x="-150" y="236" width="26" height="14" rx="4"/>
+          <rect x="-112" y="236" width="26" height="14" rx="4"/>
+          <rect x="-74" y="236" width="26" height="14" rx="4"/>
+        </g>
+
+        <!-- wheels -->
+        <g>
+          <circle cx="70" cy="196" r="60" fill="#1A1A1A"/>
+          <circle cx="70" cy="196" r="33" fill="#FFC21A" stroke="#1A1A1A" stroke-width="6"/>
+          <circle cx="70" cy="196" r="11" fill="#1A1A1A"/>
+          <g stroke="#1A1A1A" stroke-width="7" stroke-linecap="round">
+            <line x1="70" y1="140" x2="70" y2="152"/><line x1="70" y1="240" x2="70" y2="252"/>
+            <line x1="14" y1="196" x2="26" y2="196"/><line x1="114" y1="196" x2="126" y2="196"/>
+          </g>
+        </g>
+        <g>
+          <circle cx="320" cy="196" r="60" fill="#1A1A1A"/>
+          <circle cx="320" cy="196" r="33" fill="#FFC21A" stroke="#1A1A1A" stroke-width="6"/>
+          <circle cx="320" cy="196" r="11" fill="#1A1A1A"/>
+          <g stroke="#1A1A1A" stroke-width="7" stroke-linecap="round">
+            <line x1="320" y1="140" x2="320" y2="152"/><line x1="320" y1="240" x2="320" y2="252"/>
+            <line x1="264" y1="196" x2="276" y2="196"/><line x1="364" y1="196" x2="376" y2="196"/>
+          </g>
+        </g>
+
+        <!-- axle -->
+        <rect x="60" y="150" width="270" height="14" rx="7" fill="#3a3a3a"/>
+
+        <!-- body -->
+        <path d="M8 150 Q8 118 44 118 L214 118 L250 66 Q258 52 276 52 L338 52 Q360 52 366 78 L378 128 Q382 150 356 150 Z" fill="#E5442A" stroke="#1A1A1A" stroke-width="7" stroke-linejoin="round"/>
+        <!-- window -->
+        <path d="M258 74 Q262 64 274 64 L326 64 Q338 64 342 82 L348 112 L250 112 Z" fill="#BFE3FF" stroke="#1A1A1A" stroke-width="6" stroke-linejoin="round"/>
+        <!-- door number -->
+        <circle cx="150" cy="132" r="30" fill="#FFC21A" stroke="#1A1A1A" stroke-width="6"/>
+        <text x="150" y="146" text-anchor="middle" font-family="'Fredoka','Arial Black',sans-serif" font-weight="700" font-size="42" fill="#1A1A1A">3</text>
+        <!-- headlight -->
+        <circle cx="372" cy="126" r="9" fill="#FFF3DA" stroke="#1A1A1A" stroke-width="4"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- DETAILS -->
+  <div style="background: #FFF3DA; padding: 40px 60px 26px;">
+    <div style="text-align: center; font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #1A1A1A; font-size: 40px; text-transform: uppercase; letter-spacing: 1px;">Birthday Party</div>
+
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 24px;">
+      <!-- WHEN -->
+      <div style="background: #FFFFFF; border: 5px solid #1A1A1A; border-radius: 22px; padding: 24px 26px; box-shadow: 8px 8px 0 #1A1A1A;">
+        <div style="display: inline-block; background: #FFC21A; border: 3px solid #1A1A1A; border-radius: 999px; font-family: 'Fredoka',sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 2px; padding: 4px 16px; color: #1A1A1A;">WHEN</div>
+        <div style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #1A1A1A; font-size: 33px; margin-top: 14px; line-height: 1.05;">Saturday</div>
+        <div style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #E5442A; font-size: 33px; line-height: 1.05;">September 19</div>
+        <div style="font-family: 'Nunito',sans-serif; font-weight: 800; color: #1A1A1A; font-size: 26px; margin-top: 8px;">1:00 – 4:00 PM</div>
+      </div>
+      <!-- WHERE -->
+      <div style="background: #FFFFFF; border: 5px solid #1A1A1A; border-radius: 22px; padding: 24px 26px; box-shadow: 8px 8px 0 #1A1A1A;">
+        <div style="display: inline-block; background: #FFC21A; border: 3px solid #1A1A1A; border-radius: 999px; font-family: 'Fredoka',sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 2px; padding: 4px 16px; color: #1A1A1A;">WHERE</div>
+        <div style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #1A1A1A; font-size: 29px; margin-top: 14px; line-height: 1.1;">Our House</div>
+        <div style="font-family: 'Nunito',sans-serif; font-weight: 800; color: #1A1A1A; font-size: 25px; margin-top: 6px; line-height: 1.25;">87 New Castle Drive<br>Sarnia</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RSVP bar -->
+  <div style="background: #1A1A1A; padding: 22px 60px; display: flex; align-items: center; justify-content: center; gap: 16px; text-align: center; flex-wrap: wrap;">
+    <span style="font-family: 'Fredoka','Arial Black',sans-serif; font-weight: 700; color: #FFC21A; font-size: 30px; letter-spacing: 1px;">RSVP TO KATE</span>
+    <span style="width: 10px; height: 10px; border-radius: 999px; background: #E5442A; display: inline-block;"></span>
+    <span style="font-family: 'Nunito',sans-serif; font-weight: 900; color: #FFFFFF; font-size: 30px;">780-625-1704</span>
+  </div>
+
+  <!-- bottom hazard stripe -->
+  <div style="height: 30px; background: repeating-linear-gradient(45deg, #FFC21A 0 30px, #1A1A1A 30px 60px);"></div>
+
+</div>
+</x-dc>
+</body>
+</html>
