@@ -7,14 +7,14 @@ const input =
 const label = "block text-sm font-semibold text-navy";
 
 const sponsors = [
-  { name: "Optimist International", img: "/img/sponsors/optimist-international.jpg" },
-  { name: "Jackpot Time", img: "/img/sponsors/jackpot-time.jpg" },
-  { name: "UNIFOR Local 914", img: "/img/sponsors/unifor.jpg" },
+  { name: "Optimist International", img: "/img/sponsors/optimist-international.png" },
+  { name: "Jackpot Time", img: "/img/sponsors/jackpot-time.png" },
+  { name: "UNIFOR Local 914", img: "/img/sponsors/unifor.png" },
 ];
 ---
 
 <BaseLayout
-  title="About Us — Harmony for Youth"
+  title="About Us | Harmony for Youth"
   description="Harmony for Youth is a registered Canadian charity bringing music and arts to kids and teens in Sarnia–Lambton."
 >
   <div class="border-b border-navy/10 bg-navy text-cream">
@@ -22,7 +22,7 @@ const sponsors = [
       <p class="text-xs font-semibold uppercase tracking-widest text-mustard">About Us</p>
       <h1 class="mt-2 font-display text-4xl font-semibold">Who we are</h1>
       <p class="mt-3 max-w-xl text-cream/75">
-        Jump to any part of our story using the menu — or scroll through.
+        Jump to any part of our story using the menu, or scroll through.
       </p>
     </div>
   </div>
@@ -35,15 +35,15 @@ const sponsors = [
     <p class="mt-4">
       Harmony for Youth began with a simple belief: every young person in Sarnia–Lambton
       deserves the chance to learn music and the arts, no matter their family's means. What
-      started as a handful of classes has grown into a registered Canadian charity —
-      <span class="text-navy/70">"Harmony and Music Education for Youth in Sarnia/Lambton Inc."</span>
-      — powered by volunteers, sponsors, and a community that shows up for its kids.
+      started as a handful of classes has grown into a registered Canadian charity,
+      <span class="text-navy/70">"Harmony and Music Education for Youth in Sarnia/Lambton Inc."</span>,
+      powered by volunteers, sponsors, and a community that shows up for its kids.
     </p>
   </Section>
 
   <Section id="mission" eyebrow="Why we exist" title="Our Mission">
     <p>
-      We give every young person the chance to create, perform, and grow — offering
+      We give every young person the chance to create, perform, and grow, offering
       affordable, welcoming music and arts programs regardless of a family's ability to
       pay. Through caring volunteers and community support, Harmony is a place where kids
       and teens build skills, confidence, and friendships that last.
@@ -61,7 +61,7 @@ const sponsors = [
           <li class="rounded-2xl border border-navy/12 bg-white p-5">
             <div class="h-14 w-14 rounded-full bg-navy/10" aria-hidden="true" />
             <p class="mt-3 font-display text-lg font-semibold text-navy">Board Member {n}</p>
-            <p class="text-sm text-navy/55">Role — to be confirmed</p>
+            <p class="text-sm text-navy/55">Role to be confirmed</p>
           </li>
         ))
       }
@@ -73,11 +73,11 @@ const sponsors = [
       Harmony's programs are made possible by generous community partners. Their support
       keeps our classes running and our doors open.
     </p>
-    <ul class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3">
+    <ul class="mt-8 grid grid-cols-1 items-center gap-x-8 gap-y-10 sm:grid-cols-3">
       {
         sponsors.map((s) => (
-          <li class="flex h-28 items-center justify-center rounded-2xl border border-navy/12 bg-white p-5">
-            <img src={s.img} alt={s.name} class="max-h-full max-w-full object-contain" loading="lazy" />
+          <li class="flex items-center justify-center">
+            <img src={s.img} alt={s.name} class="h-40 w-auto max-w-full object-contain sm:h-44" loading="lazy" />
           </li>
         ))
       }

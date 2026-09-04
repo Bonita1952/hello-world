@@ -276,6 +276,11 @@ location, hours, theme, sponsors, link back to the main site. SEO for terms like
 - [ ] **Official sponsor logos** — Cathy to request press-ready files from Optimist
       International, Jackpot Time, and UNIFOR Local 914 (specs in the Sponsors section
       above). Phone-photo placeholders are live in the meantime.
+- [ ] **Class pricing wording** — confirm how to describe cost on the site. Harmony's
+      materials say classes are "free or at low cost" and the charity profile says "no
+      financial fees" with free services for those in financial need. Which should the
+      site say: **classes are free**, **free thanks to donors/sponsors**, or
+      **free/low-cost, need-based**? (The site currently states no price.)
 - [ ] (Optional) Screenshot(s) of the Big Sisters site for design reference — the live
       site can't be reached from this environment (egress blocked).
 - [x] Proposal confirmed: Essentials, $2,147 (one phase).

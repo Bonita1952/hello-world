@@ -1,10 +1,10 @@
 ---
-// Sponsors shown site-wide. Logos supplied by Cathy (phone photos — placeholders
+// Sponsors shown site-wide. Logos supplied by Cathy (phone photos, placeholders
 // until official press-ready files arrive; see PROJECT.md open items).
 const sponsors = [
-  { name: "Optimist International", img: "/img/sponsors/optimist-international.jpg" },
-  { name: "Jackpot Time", img: "/img/sponsors/jackpot-time.jpg" },
-  { name: "UNIFOR Local 914", img: "/img/sponsors/unifor.jpg" },
+  { name: "Optimist International", img: "/img/sponsors/optimist-international.png" },
+  { name: "Jackpot Time", img: "/img/sponsors/jackpot-time.png" },
+  { name: "UNIFOR Local 914", img: "/img/sponsors/unifor.png" },
 ];
 const year = new Date().getFullYear();
 ---
@@ -16,12 +16,15 @@ const year = new Date().getFullYear();
       <p class="text-center text-xs font-semibold uppercase tracking-widest text-mustard">
         With thanks to our sponsors
       </p>
-      <div class="mt-5 flex flex-wrap items-center justify-center gap-4">
+      <div class="mt-7 flex flex-wrap items-center justify-center gap-x-12 gap-y-8">
         {
           sponsors.map((s) => (
-            <span class="flex h-16 w-40 items-center justify-center rounded-lg bg-white px-4 py-2 shadow-sm">
-              <img src={s.img} alt={s.name} class="max-h-full max-w-full object-contain" loading="lazy" />
-            </span>
+            <img
+              src={s.img}
+              alt={s.name}
+              class="h-32 w-auto max-w-full object-contain sm:h-40"
+              loading="lazy"
+            />
           ))
         }
       </div>
