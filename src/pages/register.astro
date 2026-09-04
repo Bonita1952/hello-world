@@ -9,8 +9,8 @@ const label = "block text-sm font-semibold text-navy";
 const help = "mt-1 text-xs text-navy/55";
 const legend = "font-display text-xl font-semibold text-navy";
 
-// Classes currently on the registration form (choir, harmonica, STOMP removed;
-// Vocal Pro + arts classes added; two-column layout).
+// Program list = original form (Ukulele, Guitar, Keyboard) with Cathy's edits:
+// choir / harmonica / STOMP removed; Vocal Pro + arts classes added; two columns.
 const classes = [
   "Ukulele",
   "Guitar",
@@ -23,13 +23,13 @@ const classes = [
   "Games Drop-in Program",
 ];
 
-// Questions repeated for each parent/guardian block.
+// Fields repeated for each parent/guardian block (from the original form).
 const guardianFields = [
-  { name: "name", label: "Full name", type: "text" },
-  { name: "relationship", label: "Relationship to student", type: "text" },
-  { name: "phone", label: "Phone", type: "tel" },
-  { name: "email", label: "Email", type: "email" },
-  { name: "address", label: "Home address", type: "text" },
+  { name: "name", label: "Parent / guardian name", type: "text", required: true },
+  { name: "relationship", label: "Relationship to student", type: "text", required: false },
+  { name: "phone", label: "Phone", type: "tel", required: true },
+  { name: "email", label: "Email", type: "email", required: true },
+  { name: "address", label: "Home address", type: "text", required: false },
 ];
 ---
 
@@ -42,8 +42,8 @@ const guardianFields = [
       <p class="text-xs font-semibold uppercase tracking-widest text-mustard">Registration</p>
       <h1 class="mt-2 font-display text-4xl font-semibold">Register &amp; forms</h1>
       <p class="mt-3 max-w-2xl text-cream/75">
-        Fill out and sign every form right here — no printing required. Prefer paper? A
-        print-ready PDF version of each form is available on request.
+        Fill out and sign every form right here — no printing required. A print-ready PDF
+        version of each form is also available on request.
       </p>
       <nav class="mt-6 flex flex-wrap gap-2 text-sm">
         <a href="#registration" class="rounded-full bg-white/10 px-4 py-1.5 font-semibold text-cream ring-1 ring-white/15 hover:bg-white/20">1. Registration</a>
@@ -56,9 +56,8 @@ const guardianFields = [
   <!-- ============================ FORM 1: REGISTRATION ============================ -->
   <Section id="registration" eyebrow="Form 1 of 3" title="Student Registration">
     <p>
-      Complete one registration per student. Fields marked with
-      <span class="font-semibold text-mustard-deep">*</span> are required. All submissions
-      go straight to Harmony — we'll be in touch to confirm your student's spot.
+      Please complete one form per student. Fields marked
+      <span class="font-semibold text-mustard-deep">*</span> are required.
     </p>
 
     <form
@@ -74,12 +73,12 @@ const guardianFields = [
         <label>Don't fill this out if you're human: <input name="bot-field" /></label>
       </p>
 
-      <!-- Student -->
+      <!-- Student information -->
       <fieldset class="space-y-5">
         <legend class={legend}>Student information</legend>
         <div class="grid gap-5 sm:grid-cols-2">
-          <div>
-            <label class={label} for="student-name">Student's full name *</label>
+          <div class="sm:col-span-2">
+            <label class={label} for="student-name">Student full name *</label>
             <input class={input} id="student-name" name="student_name" type="text" required />
           </div>
           <div>
@@ -87,20 +86,24 @@ const guardianFields = [
             <input class={input} id="student-dob" name="student_dob" type="date" required />
           </div>
           <div>
-            <label class={label} for="student-age">Age *</label>
-            <input class={input} id="student-age" name="student_age" type="number" min="0" max="30" required />
+            <label class={label} for="student-age">Age</label>
+            <input class={input} id="student-age" name="student_age" type="number" min="0" max="30" />
           </div>
           <div>
-            <label class={label} for="student-grade">Grade / school (optional)</label>
+            <label class={label} for="student-school">School (optional)</label>
+            <input class={input} id="student-school" name="student_school" type="text" />
+          </div>
+          <div>
+            <label class={label} for="student-grade">Grade</label>
             <input class={input} id="student-grade" name="student_grade" type="text" />
           </div>
         </div>
       </fieldset>
 
-      <!-- Program selection: two columns + Other write-in -->
+      <!-- Program(s): two columns + Other write-in -->
       <fieldset class="space-y-4">
-        <legend class={legend}>Which program(s) would you like to register for? *</legend>
-        <p class={help}>Choose one or more.</p>
+        <legend class={legend}>Program(s) registering for *</legend>
+        <p class={help}>Check all that apply.</p>
         <div class="grid gap-x-8 gap-y-3 sm:grid-cols-2">
           {
             classes.map((c) => (
@@ -120,7 +123,7 @@ const guardianFields = [
         </div>
       </fieldset>
 
-      <!-- Background questions -->
+      <!-- Background questions (added by Cathy) -->
       <fieldset class="space-y-5">
         <legend class={legend}>A little more about your student</legend>
         <div>
@@ -134,6 +137,12 @@ const guardianFields = [
             Does your student have any allergies that program staff should know about?
           </label>
           <textarea class={`${input} mt-1`} id="q-allergies" name="allergies" rows="2"></textarea>
+        </div>
+        <div>
+          <label class={label} for="q-medical">
+            Any other medical conditions or accommodations we should be aware of?
+          </label>
+          <textarea class={`${input} mt-1`} id="q-medical" name="medical" rows="2"></textarea>
         </div>
         <div>
           <label class={label} for="q-learning">
@@ -156,17 +165,11 @@ const guardianFields = [
         <div class="grid gap-5 sm:grid-cols-2">
           {
             guardianFields.map((f) => (
-              <div class={f.name === "address" ? "sm:col-span-2" : ""}>
+              <div class={f.name === "address" || f.name === "email" ? "sm:col-span-2" : ""}>
                 <label class={label} for={`g1-${f.name}`}>
-                  {f.label}{f.name === "name" || f.name === "phone" || f.name === "email" ? " *" : ""}
+                  {f.label}{f.required ? " *" : ""}
                 </label>
-                <input
-                  class={input}
-                  id={`g1-${f.name}`}
-                  name={`guardian1_${f.name}`}
-                  type={f.type}
-                  required={f.name === "name" || f.name === "phone" || f.name === "email"}
-                />
+                <input class={input} id={`g1-${f.name}`} name={`guardian1_${f.name}`} type={f.type} required={f.required} />
               </div>
             ))
           }
@@ -181,13 +184,13 @@ const guardianFields = [
         </div>
       </fieldset>
 
-      <!-- Additional parent / guardian (optional) -->
+      <!-- Additional parent / guardian (optional) — added by Cathy -->
       <fieldset class="space-y-5">
         <legend class={legend}>Additional parent / guardian information <span class="text-base font-normal text-navy/55">(optional)</span></legend>
         <div class="grid gap-5 sm:grid-cols-2">
           {
             guardianFields.map((f) => (
-              <div class={f.name === "address" ? "sm:col-span-2" : ""}>
+              <div class={f.name === "address" || f.name === "email" ? "sm:col-span-2" : ""}>
                 <label class={label} for={`g2-${f.name}`}>{f.label}</label>
                 <input class={input} id={`g2-${f.name}`} name={`guardian2_${f.name}`} type={f.type} />
               </div>
@@ -204,7 +207,45 @@ const guardianFields = [
         </div>
       </fieldset>
 
-      <!-- Privacy consent -->
+      <!-- Emergency contact (from original form) -->
+      <fieldset class="space-y-5">
+        <legend class={legend}>Emergency contact</legend>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label class={label} for="ec-name">Name *</label>
+            <input class={input} id="ec-name" name="emergency_name" type="text" required />
+          </div>
+          <div>
+            <label class={label} for="ec-phone">Phone *</label>
+            <input class={input} id="ec-phone" name="emergency_phone" type="tel" required />
+          </div>
+          <div class="sm:col-span-2">
+            <label class={label} for="ec-rel">Relationship to student</label>
+            <input class={input} id="ec-rel" name="emergency_relationship" type="text" />
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Photo / media consent (from original form) -->
+      <fieldset class="space-y-3">
+        <legend class={legend}>Photo / media consent</legend>
+        <p class="text-sm text-navy/75">
+          Harmony for Youth may photograph or record students during programs and events for
+          promotional use (website, social media, newsletters).
+        </p>
+        <div class="space-y-2 text-navy">
+          <label class="flex items-center gap-3"><input type="radio" name="photo_consent" value="Give permission" class="h-4 w-4 accent-mustard-deep" /> I GIVE permission for my child to appear in photos / video.</label>
+          <label class="flex items-center gap-3"><input type="radio" name="photo_consent" value="Do not give permission" class="h-4 w-4 accent-mustard-deep" /> I DO NOT give permission for my child to appear in photos / video.</label>
+        </div>
+      </fieldset>
+
+      <!-- How did you hear about us (from original form) -->
+      <fieldset>
+        <label class={legend} for="hear">How did you hear about us?</label>
+        <input class={`${input} mt-3`} id="hear" name="how_heard" type="text" />
+      </fieldset>
+
+      <!-- Privacy consent (added by Cathy — exact wording) -->
       <fieldset class="rounded-xl border border-navy/15 bg-white p-5">
         <label class="flex items-start gap-3 text-sm leading-relaxed text-navy/80">
           <input type="checkbox" name="privacy_consent" value="agreed" required class="mt-1 h-4 w-4 shrink-0 accent-mustard-deep" />
@@ -217,16 +258,23 @@ const guardianFields = [
         </label>
       </fieldset>
 
-      <!-- Signature + date -->
-      <fieldset class="grid gap-5 sm:grid-cols-2">
-        <div>
-          <label class={label} for="reg-signature">Signature (type your full name) *</label>
-          <input class={`${input} font-display text-lg`} id="reg-signature" name="signature" type="text" required />
-          <p class={help}>Typing your name here acts as your electronic signature.</p>
-        </div>
-        <div>
-          <label class={label} for="reg-date">Date signed *</label>
-          <input class={input} id="reg-date" name="date_signed" type="date" required />
+      <!-- Signature (from original) + Date signed -->
+      <fieldset class="space-y-5">
+        <legend class={legend}>Signature</legend>
+        <p class="text-sm text-navy/75">
+          I confirm the information above is accurate and I consent to my child's
+          participation in Harmony for Youth programs.
+        </p>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label class={label} for="reg-signature">Parent / guardian signature (type your full name) *</label>
+            <input class={`${input} font-display text-lg`} id="reg-signature" name="signature" type="text" required />
+            <p class={help}>Typing your name here acts as your electronic signature.</p>
+          </div>
+          <div>
+            <label class={label} for="reg-date">Date signed *</label>
+            <input class={input} id="reg-date" name="date_signed" type="date" required />
+          </div>
         </div>
       </fieldset>
 
@@ -238,20 +286,23 @@ const guardianFields = [
 
   <!-- ========================= FORM 2: ANTI-BULLYING PLEDGE ========================= -->
   <Section id="anti-bullying" eyebrow="Form 2 of 3" title="Anti-Bullying Pledge">
-    <p class="text-navy/60">
-      <em>Draft pledge wording below — Cathy to confirm the final text. Cathy's edit
-      applied: the "Parent/guardian acknowledgement (optional)" line has been removed.</em>
+    <p>
+      At Harmony for Youth, everyone deserves to feel safe, welcome, and respected. By
+      signing this pledge, I promise to help make that true.
     </p>
 
     <div class="mt-6 rounded-2xl border border-navy/12 bg-white p-6 sm:p-8">
-      <p class="font-display text-lg font-semibold text-navy">My pledge</p>
+      <p class="font-display text-lg font-semibold text-navy">My promise</p>
       <ul class="mt-4 space-y-3 text-navy/80">
-        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will treat everyone at Harmony with kindness and respect.</li>
-        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will not bully, tease, or exclude others — in person or online.</li>
-        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will speak up or tell an adult if I see someone being bullied.</li>
-        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will help make Harmony a safe and welcoming place for everyone.</li>
+        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will treat everyone with kindness and respect — in person and online.</li>
+        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will not bully, tease, or leave others out on purpose.</li>
+        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will include others and welcome new friends.</li>
+        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will speak up in a kind way if I see someone being treated unfairly.</li>
+        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will tell a teacher, volunteer, or trusted adult if I see bullying.</li>
+        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will help make Harmony for Youth a safe and happy place for everyone.</li>
       </ul>
 
+      <!-- Per Cathy: the optional "Parent / guardian acknowledgment" block has been removed. -->
       <form
         name="anti-bullying"
         method="POST"
@@ -263,17 +314,18 @@ const guardianFields = [
         <input type="hidden" name="form-name" value="anti-bullying" />
         <p class="hidden"><label>Don't fill this out: <input name="bot-field" /></label></p>
 
-        <div>
-          <label class={label} for="ab-student">Student's name *</label>
-          <input class={input} id="ab-student" name="student_name" type="text" required />
-        </div>
+        <p class="font-display text-lg font-semibold text-navy">Signed by</p>
         <div class="grid gap-5 sm:grid-cols-2">
+          <div class="sm:col-span-2">
+            <label class={label} for="ab-student">Student name *</label>
+            <input class={input} id="ab-student" name="student_name" type="text" required />
+          </div>
           <div>
-            <label class={label} for="ab-signature">Signature (type your full name) *</label>
+            <label class={label} for="ab-signature">Student signature (type full name) *</label>
             <input class={`${input} font-display text-lg`} id="ab-signature" name="signature" type="text" required />
           </div>
           <div>
-            <label class={label} for="ab-date">Date signed *</label>
+            <label class={label} for="ab-date">Date *</label>
             <input class={input} id="ab-date" name="date_signed" type="date" required />
           </div>
         </div>
@@ -286,23 +338,26 @@ const guardianFields = [
 
   <!-- ========================= FORM 3: PAY IT FORWARD ========================= -->
   <Section id="pay-it-forward" eyebrow="Form 3 of 3" title="Pay It Forward Agreement">
-    <p class="text-navy/60">
-      <em>Draft wording below — Cathy to confirm. Cathy's edits applied: opening reworded
-      to fit all classes, the community-service line moved to the top, and the "how will you
-      pay it forward" question removed.</em>
+    <p>
+      Harmony for Youth gives kids the chance to learn music and the arts — often free or at
+      low cost — thanks to the kindness of donors, sponsors, and volunteers. "Pay It Forward"
+      means passing that kindness on to someone else.
     </p>
 
     <div class="mt-6 rounded-2xl border border-navy/12 bg-white p-6 sm:p-8">
-      <p class="text-navy/80">
-        Because someone took the time to teach me, I want to give back to my community.
-        In return for what I receive at Harmony, I agree to:
+      <p class="font-display text-lg font-semibold text-navy">My Pay It Forward promise</p>
+      <p class="mt-3 text-navy/80">
+        Because someone took the time to teach me, I promise to "pay it forward" by doing
+        something kind for others. I will:
       </p>
       <ul class="mt-4 space-y-3 text-navy/80">
         <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> For every hour I receive in Harmony I will give back 1 hour of community service.</li>
-        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will use what I've learned to help and encourage others.</li>
-        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> I will treat my instructors, fellow students, and my community with respect.</li>
+        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> Use what I learn to bring joy to others (for example, performing, helping, or sharing).</li>
+        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> Encourage and support other students at Harmony for Youth.</li>
+        <li class="flex gap-3"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-mustard-deep"></span> Remember that a small act of kindness can make a big difference.</li>
       </ul>
 
+      <!-- Per Cathy: the "How I Plan to Pay It Forward" write-in has been removed. -->
       <form
         name="pay-it-forward"
         method="POST"
@@ -314,18 +369,27 @@ const guardianFields = [
         <input type="hidden" name="form-name" value="pay-it-forward" />
         <p class="hidden"><label>Don't fill this out: <input name="bot-field" /></label></p>
 
-        <div>
-          <label class={label} for="pif-student">Student's name *</label>
-          <input class={input} id="pif-student" name="student_name" type="text" required />
-        </div>
+        <p class="font-display text-lg font-semibold text-navy">Signed by</p>
         <div class="grid gap-5 sm:grid-cols-2">
+          <div class="sm:col-span-2">
+            <label class={label} for="pif-student">Student name *</label>
+            <input class={input} id="pif-student" name="student_name" type="text" required />
+          </div>
           <div>
-            <label class={label} for="pif-signature">Signature (type your full name) *</label>
+            <label class={label} for="pif-signature">Student signature (type full name) *</label>
             <input class={`${input} font-display text-lg`} id="pif-signature" name="signature" type="text" required />
           </div>
           <div>
-            <label class={label} for="pif-date">Date signed *</label>
+            <label class={label} for="pif-date">Date *</label>
             <input class={input} id="pif-date" name="date_signed" type="date" required />
+          </div>
+          <div>
+            <label class={label} for="pif-guardian">Parent / guardian name</label>
+            <input class={input} id="pif-guardian" name="guardian_name" type="text" />
+          </div>
+          <div>
+            <label class={label} for="pif-guardian-date">Date</label>
+            <input class={input} id="pif-guardian-date" name="guardian_date" type="date" />
           </div>
         </div>
         <button type="submit" class="rounded-full bg-navy px-8 py-3 text-sm font-bold uppercase tracking-wide text-cream shadow-md hover:bg-navy-soft">

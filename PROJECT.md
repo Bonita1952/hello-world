@@ -59,11 +59,23 @@ Homepage + all five section pages are now built with real content (not stubs):
   confirms each class's sponsor.
 - **Register** (`/register`) — all **three forms** built as **Netlify Forms**
   (`data-netlify`, honeypot, hidden `form-name`), online-signable (typed signature +
-  date). Registration form has Cathy's full edits: new two-column class list with
-  "Other" write-in, the four added background questions, primary + optional additional
-  guardian blocks, the volunteer question, and the exact **privacy-consent** checkbox.
-  Anti-Bullying Pledge and Pay It Forward have Cathy's edits applied. *(Pledge / Pay It
-  Forward body wording is a clearly-marked DRAFT — Cathy to confirm the exact text.)*
+  date). **Now built on the real originals** in `reference/Harmony_Forms_Printable.pdf`
+  (Kate's print-ready base), with Cathy's "Form updates" edits applied on top:
+  - **Registration** keeps every original section (Student info incl. School/Grade,
+    Programs, Parent/Guardian, **Emergency Contact**, **Photo/Media Consent**, **"How did
+    you hear about us?"**, Signature + confirmation statement) and applies Cathy's edits:
+    two-column class list (choir/harmonica/STOMP out; Vocal Pro + arts classes + "Other"
+    in), the added questions (experience, allergies, learning disabilities, concerns),
+    the parent volunteer question, an optional **Additional Parent/Guardian** block, the
+    exact **privacy-consent** checkbox, and a **Date signed** field.
+  - **Anti-Bullying Pledge** — original 6-bullet pledge verbatim; per Cathy the optional
+    "Parent/guardian acknowledgment" block is removed. *(Interpretation: removed the whole
+    optional parent block, not just its label line — confirm with Cathy.)*
+  - **Pay It Forward** — original bullets with Cathy's edits: opening reworded to
+    "Because someone took the time to teach me…", the community-service line added at the
+    top, the original 2nd point removed, and the "How I Plan to Pay It Forward" write-in
+    removed. *(Also softened the intro's "learn music" → "learn music and the arts" so it
+    fits all classes — confirm with Cathy.)*
 - **How to Help** (`/how-to-help`) — Zeffy donate block (embed placeholder), volunteer
   sign-up form (Netlify), Sponsor a Programme, Sponsor an Event.
 - **About** (`/about`) — mission written; Beginning / Board / Sponsors structured with
