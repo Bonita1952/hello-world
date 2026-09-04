@@ -225,10 +225,25 @@ Harmony's bank account. Embed/test the button once she shares the form link.
 
 ## Sponsors (footer, site-wide)
 
-Logos supplied by Cathy — to be added to `src/components/Footer.astro`:
-- Optimist International
-- Jackpot Time
-- UNIFOR Local 914
+Logos supplied by Cathy (Aug 26 "Website sponsors" email) and now **live** on the site —
+in the footer of every page and in About → Our Sponsors. Files live in
+`public/img/sponsors/`:
+- Optimist International — `optimist-international.jpg`
+- Jackpot Time — `jackpot-time.jpg`
+- UNIFOR Local 914 — `unifor.jpg`
+
+**These are phone photos, used as placeholders.** They're full-resolution camera JPEGs
+(up to 3759 px, ~580 KB total) shown on white tiles so the black-background Jackpot Time
+image reads on the navy footer. **Action for Cathy:** ask each organization for an
+official press-ready logo. What to request from them:
+- **Format:** vector **SVG** or **EPS** ideal; otherwise a high-res **PNG with a
+  transparent background** (not a photo/screenshot).
+- **Background:** transparent preferred. If not, note whether it's a light- or
+  dark-background version — we may need both for the navy footer.
+- **Size:** at least **600 px** on the longest side (bigger is fine for vectors).
+- **Colour:** the standard full-colour logo; a white/reversed version too if they have one.
+- **Usage:** confirm Harmony has permission to display the logo as a sponsor on its website.
+Then drop the new files into `public/img/sponsors/` and update the paths above.
 
 ---
 
@@ -258,7 +273,9 @@ location, hours, theme, sponsors, link back to the main site. SEO for terms like
 
 - [ ] Zeffy donation form link (once bank account is linked).
 - [ ] Board member names, roles, and the "The Beginning" founding story.
-- [ ] Sponsor logo image files.
+- [ ] **Official sponsor logos** — Cathy to request press-ready files from Optimist
+      International, Jackpot Time, and UNIFOR Local 914 (specs in the Sponsors section
+      above). Phone-photo placeholders are live in the meantime.
 - [ ] (Optional) Screenshot(s) of the Big Sisters site for design reference — the live
       site can't be reached from this environment (egress blocked).
 - [x] Proposal confirmed: Essentials, $2,147 (one phase).
