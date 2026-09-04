@@ -2,53 +2,175 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Section from "../components/Section.astro";
 
+// Currently offered classes, with full descriptions from Cathy.
+// `open` gates the Register button; `sponsor` shows the backing partner when Cathy
+// confirms it (null for now → "Sponsorship available").
 const current = [
-  { name: "Ukulele", when: "Mondays 6:30–7:30pm", open: true },
-  { name: "Guitar", when: "Schedule TBC", open: true },
-  { name: "Keyboarding", when: "Schedule TBC", open: false },
-  { name: "Vocal Pro", when: "Schedule TBC", open: true },
+  {
+    name: "Ukulele",
+    when: "Mondays 6:30–7:30pm",
+    open: true,
+    sponsor: null,
+    desc:
+      "Beginner basics: how to hold the ukulele, tune the G-C-E-A strings, read simple chord diagrams, learn your first open chords, and get comfortable with basic down-and-up strumming.",
+  },
+  {
+    name: "Guitar",
+    when: "Schedule to be confirmed",
+    open: true,
+    sponsor: null,
+    desc:
+      "Posture and tuning, basic open chords, simple strumming, reading chord charts and tabs — building up to playing a first song.",
+  },
+  {
+    name: "Keyboarding",
+    when: "Schedule to be confirmed",
+    open: false,
+    sponsor: null,
+    desc:
+      "Keyboard layout, posture, finger numbering, and basic theory. Students build hand coordination and black-key landmarks, then play their first melodies and chords — and pick a song of their own.",
+  },
+  {
+    name: "Vocal Pro",
+    when: "Schedule to be confirmed",
+    open: true,
+    sponsor: null,
+    desc:
+      "Our vocal lessons are focused on building healthy technique, improving breath control, posture and body awareness, and performance quality — then applying those skills to specific songs.",
+  },
+];
+
+// Classes Harmony has offered / offers across the arts (beyond the music classes).
+const past = [
+  "Cooking / Baking",
+  "Sewing",
+  "Drawing",
+  "Watercolour Painting",
+  "Games Drop-in Program",
 ];
 ---
 
-<BaseLayout title="Programs — Harmony for Youth">
+<BaseLayout
+  title="Programs — Harmony for Youth"
+  description="Music and arts classes for kids and teens in Sarnia–Lambton: ukulele, guitar, keyboarding, Vocal Pro, and more."
+>
   <div class="border-b border-navy/10 bg-navy text-cream">
     <div class="mx-auto max-w-content px-5 py-14">
       <p class="text-xs font-semibold uppercase tracking-widest text-mustard">Programs</p>
       <h1 class="mt-2 font-display text-4xl font-semibold">Classes &amp; lessons</h1>
-      <p class="mt-3 max-w-xl text-cream/75">Music and arts for kids and teens.</p>
+      <p class="mt-3 max-w-2xl text-cream/75">
+        Music and arts for kids and teens across Sarnia–Lambton — taught by caring
+        volunteers, and kept affordable for every family.
+      </p>
     </div>
   </div>
 
   <Section id="current" eyebrow="Sign up now" title="Current Classes">
-    <p>[Placeholder] Each class shows its sponsor and a "Register" button when spots are
-    open. Full descriptions from Cathy go here.</p>
-    <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+    <p>
+      Here's what's running right now. When spots are open you can register online in
+      minutes; classes that are full are marked so.
+    </p>
+
+    <div class="mt-8 grid gap-6 sm:grid-cols-2">
       {
         current.map((c) => (
-          <li class="flex items-center justify-between rounded-xl border border-navy/12 bg-white px-4 py-3">
-            <span>
-              <span class="font-semibold text-navy">{c.name}</span>
-              <span class="block text-sm text-navy/60">{c.when}</span>
-            </span>
-            {c.open ? (
-              <a href="/register" class="rounded-full bg-mustard px-4 py-1.5 text-sm font-semibold text-navy-deep hover:bg-mustard-deep hover:text-white">
-                Register
-              </a>
-            ) : (
-              <span class="rounded-full bg-navy/5 px-4 py-1.5 text-sm font-medium text-navy/50">Full</span>
-            )}
+          <article class="flex flex-col rounded-2xl border border-navy/12 bg-white p-6 shadow-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <h3 class="font-display text-2xl font-semibold text-navy">{c.name}</h3>
+                <p class="mt-1 text-sm font-medium text-navy/60">{c.when}</p>
+              </div>
+              {c.open ? (
+                <span class="rounded-full bg-green-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-green-800">
+                  Open
+                </span>
+              ) : (
+                <span class="rounded-full bg-navy/5 px-3 py-1 text-xs font-bold uppercase tracking-wide text-navy/50">
+                  Full
+                </span>
+              )}
+            </div>
+            <p class="mt-4 flex-1 text-sm leading-relaxed text-navy/75">{c.desc}</p>
+            <div class="mt-5 flex items-center justify-between gap-4 border-t border-navy/10 pt-4">
+              <span class="text-xs font-medium uppercase tracking-wide text-navy/45">
+                {c.sponsor ? `Sponsored by ${c.sponsor}` : "Sponsorship available"}
+              </span>
+              {c.open ? (
+                <a
+                  href="/register#registration"
+                  class="rounded-full bg-mustard px-5 py-2 text-sm font-bold uppercase tracking-wide text-navy-deep shadow-sm hover:bg-mustard-deep hover:text-white"
+                >
+                  Register
+                </a>
+              ) : (
+                <span class="rounded-full bg-navy/5 px-5 py-2 text-sm font-semibold text-navy/50">
+                  Waitlist
+                </span>
+              )}
+            </div>
+          </article>
+        ))
+      }
+    </div>
+
+    <p class="mt-6 text-sm text-navy/55">
+      Interested in something not listed? Add it under "Other" on the
+      <a href="/register#registration" class="font-semibold text-mustard-deep hover:underline">registration form</a>
+      and we'll see what we can do.
+    </p>
+  </Section>
+
+  <Section id="past" eyebrow="Our range" title="Classes We've Offered">
+    <p>
+      Harmony is about more than music. Alongside our instrument and voice classes, we've
+      run creative and life-skill programs like these:
+    </p>
+    <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        past.map((p) => (
+          <li class="rounded-xl border border-navy/12 bg-white px-4 py-3 text-sm font-medium text-navy/80">
+            {p}
           </li>
         ))
       }
     </ul>
   </Section>
 
-  <Section id="past" eyebrow="Our range" title="Classes We've Offered">
-    <p>[Placeholder] A list of classes Harmony has run before — cooking/baking, sewing,
-    drawing, watercolour painting, games drop-in, and more.</p>
-  </Section>
-
   <Section id="calendar" eyebrow="What's on" title="Calendar of Programs">
-    <p>[Placeholder] A simple calendar / schedule of program dates and times.</p>
+    <p>
+      Class days and times are set each season. Here's the current schedule at a glance —
+      check back as new sessions are added.
+    </p>
+    <div class="mt-6 overflow-x-auto">
+      <table class="w-full min-w-[420px] border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-b border-navy/15 text-xs font-semibold uppercase tracking-wide text-navy/55">
+            <th class="py-3 pr-4">Program</th>
+            <th class="py-3 pr-4">Day &amp; time</th>
+            <th class="py-3">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            current.map((c) => (
+              <tr class="border-b border-navy/10">
+                <td class="py-3 pr-4 font-semibold text-navy">{c.name}</td>
+                <td class="py-3 pr-4 text-navy/70">{c.when}</td>
+                <td class="py-3">
+                  {c.open ? (
+                    <span class="text-green-700">Open</span>
+                  ) : (
+                    <span class="text-navy/50">Full</span>
+                  )}
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-4 text-xs text-navy/50">
+      Schedules for Guitar, Keyboarding, and Vocal Pro will be confirmed with Cathy before launch.
+    </p>
   </Section>
 </BaseLayout>

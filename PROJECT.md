@@ -47,6 +47,35 @@ copy. Get `Harmony_Forms_Printable.pdf` into Drive to extract exact form fields.
 
 ---
 
+## Build progress (as of Sept 4, 2026)
+
+Homepage + all five section pages are now built with real content (not stubs):
+
+- **Home** (`/`) — rotating hero, mission, stories, news, get-involved. *(Photos/stories
+  still placeholders until Cathy confirms.)*
+- **Programs** (`/programs`) — full class descriptions (Ukulele, Guitar, Keyboarding,
+  Vocal Pro) with Open/Full + Register buttons; arts classes under "Classes We've
+  Offered"; schedule table. Sponsor line reads "Sponsorship available" until Cathy
+  confirms each class's sponsor.
+- **Register** (`/register`) — all **three forms** built as **Netlify Forms**
+  (`data-netlify`, honeypot, hidden `form-name`), online-signable (typed signature +
+  date). Registration form has Cathy's full edits: new two-column class list with
+  "Other" write-in, the four added background questions, primary + optional additional
+  guardian blocks, the volunteer question, and the exact **privacy-consent** checkbox.
+  Anti-Bullying Pledge and Pay It Forward have Cathy's edits applied. *(Pledge / Pay It
+  Forward body wording is a clearly-marked DRAFT — Cathy to confirm the exact text.)*
+- **How to Help** (`/how-to-help`) — Zeffy donate block (embed placeholder), volunteer
+  sign-up form (Netlify), Sponsor a Programme, Sponsor an Event.
+- **About** (`/about`) — mission written; Beginning / Board / Sponsors structured with
+  clear "pending Cathy" markers; working **contact form** (Netlify).
+- **Events** (`/events`) — Fright Night event card linking to the microsite.
+
+**Still to wire up (needs input):** real photos/logos, board names + founding story, the
+Zeffy form link, per-class sponsors, confirmed schedules, and the final Pledge / Pay It
+Forward wording. Netlify Forms need the site connected to Netlify to actually deliver.
+
+---
+
 ## Tech stack
 
 - **Framework:** Astro 4 + Tailwind CSS 3 (fast, static, mobile-first).
