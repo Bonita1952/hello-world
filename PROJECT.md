@@ -199,6 +199,10 @@ optionally saved to a Google Drive folder. Paper forms can be added to the same 
 - **Add** an "Additional Parent/Guardian information (optional)" section — same questions
   as the primary parent/guardian info.
 - **Add** a "Date Signed" field.
+- **Photo / Media release** (added Sept 11, at Cathy's request after testing — was *not*
+  in her original form-updates list): a short statement plus Yes/No permission to use
+  photos/video of the child in Harmony's materials, website, and social media. Add this to
+  the website registration form too, to match.
 
 ### 2. Anti-Bullying Pledge — Cathy's requested edits
 

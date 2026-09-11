@@ -298,6 +298,15 @@ d.section("Emergency Contact")
 d.two_fields("Name", "Reg - Emergency contact - Name", "Phone", "Reg - Emergency contact - Phone",
              req_a=True, req_b=True)
 
+d.section("Photo / Media Release")
+d.para("From time to time Harmony for Youth takes photos and video at classes and events, which "
+       "may be used in Harmony's promotional materials, website, and social media. Please choose one:",
+       fs=10, gap=6)
+d.checkbox_grid([
+    ("Yes - I give permission for Harmony to use photos/video of my child.", "Reg - Photo consent - Yes"),
+    ("No - I do not give permission.", "Reg - Photo consent - No"),
+], cols=1, row_h=22)
+
 d.section("Consent & Signature")
 d.consent("By checking this box, you have read, agreed to, and understand our privacy policy, in "
           "accordance with The Personal Information Protection and Electronic Documents Act, and agree "
