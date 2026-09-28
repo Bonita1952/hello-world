@@ -112,7 +112,7 @@ Use these across every platform so brands see the same story.
 
 | Platform | Applied (date) | Approved | Rates set | Deals offered | $ |
 |---|---|---|---|---|---|
-| Passionfroot | ✅ | ✅ | ? | eCom Managers $500 (open), For Good AI $500 (cancelled) | 0 |
+| Passionfroot | ✅ | ✅ | ? | Airtable/Figma/Viktor pool (awaiting Emelie, emailed Sep 28); eCom Managers $500 (open), For Good AI $500 (cancelled) | 0 |
 | CreatorMatch | | | | | |
 | Obvious.ly | | | | | |
 | From The Lobby | | | | | |

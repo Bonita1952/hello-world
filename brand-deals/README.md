@@ -46,7 +46,7 @@ Legend: 🤖 = I do it · 🟥 KATE = only you can do it · 🤝 = I draft, you 
 
 ### Week 1 (Sep 28 – Oct 4): Be findable
 - [ ] 🟥 KATE: Create **partnerships@katecommerce.com** as a free alias on your domain and put it in every bio (Courtney's "very first step"). Forward a copy to kate.humphreys7@gmail.com and add it as a Gmail "Send mail as" address, so I can track replies and write pitches that send from it.
-- [ ] 🟥 KATE: Connect LinkedIn in Passionfroot (from the Sept 22 email "Get matched to Airtable, Figma & Viktor…"). **Do this first.**
+- [x] 🟥 KATE: Connect LinkedIn in Passionfroot. Kate believes it's connected; confirmation email sent to Emelie Sep 28. 🤖 Watch for her reply.
 - [ ] 🟥 KATE: Screenshot LinkedIn analytics for the last 90 days (followers, impressions, top-post reach, audience job titles/industries) and IG/YouTube stats. Drop them in a Drive folder and tell me where.
 - [ ] 🤖 Build a 1-page media kit from those stats (Canva) → 🟥 KATE approves.
 - [ ] 🤝 Reply to eCom Managers on Passionfroot with the media kit plus 3 package options (draft in `pitch-templates.md`).
