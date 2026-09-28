@@ -3,7 +3,7 @@
 **Goal:** $5,000 USD in signed brand deals by **Oct 28, 2026** (30 days from Sept 28).
 **Agent:** Claude (drafts, research, tracking, follow-ups). **Talent:** Kate (logins, filming, posting, final sends, signing).
 
-Built from the expert advice of Courtney Johnson: the Built in Public episode "How To Get Brand Deals" (Sep 22) and her follow-up gift email, your June 2025 1:1 call notes, and her Creator Spotlight episode with Lara Acosta. It also uses what's already in your inbox.
+Built from the expert advice of Courtney Johnson: the full transcript of her Built in Public episode "Your No-BS Guide to Your First Brand Deal" (Sep 22), its companion brand deal guide, her gift email, your June 2025 1:1 call notes, and her Creator Spotlight episode with Lara Acosta. It also uses what's already in your inbox.
 
 | File | What it is |
 |---|---|
@@ -45,6 +45,7 @@ Rule of thumb: close about 1 in 4 proposals, so keep **$20K of proposals in moti
 Legend: 🤖 = I do it · 🟥 KATE = only you can do it · 🤝 = I draft, you approve and send
 
 ### Week 1 (Sep 28 – Oct 4): Be findable
+- [ ] 🟥 KATE: Create a partnerships email and put it in every bio (Courtney's "very first step").
 - [ ] 🟥 KATE: Connect LinkedIn in Passionfroot (from the Sept 22 email "Get matched to Airtable, Figma & Viktor…"). **Do this first.**
 - [ ] 🟥 KATE: Screenshot LinkedIn analytics for the last 90 days (followers, impressions, top-post reach, audience job titles/industries) and IG/YouTube stats. Drop them in a Drive folder and tell me where.
 - [ ] 🤖 Build a 1-page media kit from those stats (Canva) → 🟥 KATE approves.
@@ -54,6 +55,8 @@ Legend: 🤖 = I do it · 🟥 KATE = only you can do it · 🤝 = I draft, you 
 - [ ] 🟥 KATE: Post 3x this week (drafts ready).
 
 ### Week 2 (Oct 5 – 11): Get in front of buyers
+- [ ] 🟥 KATE: **Apply to Smooth Media first.** It's Courtney's current agency and 100% B2B/tech/career, which matches your niche. Then Grail (non-exclusive).
+- [ ] 🟥 KATE: Ask 3 creator friends which agency they use and ask for intros (her shortcut).
 - [ ] 🤖 Build a list of 20 influencer agencies in AI/B2B/e-commerce (Courtney: *"Apply to 20 influencer agencies in your niche… Agencies take 20% AND I made 10x more the year I signed with one."*)
 - [ ] 🤝 Agency application emails (template ready). 🟥 KATE sends, then follows up on LinkedIn.
 - [ ] 🟥 KATE: Connect with 25 people/day on LinkedIn with titles *influencer marketing manager*, *creator partnerships manager*, *brand partnerships manager*, prioritizing AI/SaaS/e-com/fintech companies (Courtney: *"Add hundreds of them."*). I'll give you the search URLs and a connection note.
@@ -95,7 +98,7 @@ Kate: 8–9am posting and engagement block. Claude: drafts ready the night befor
 
 ## What I still need from you
 
-1. ~~Marketplace list~~ ✅ Found in Courtney's brand deal guide (linked from her Sep 22 YouTube video). The full episode transcript is optional now, but it would add her agency names and what each platform paid her. Easiest way to get it: open the YouTube version → "...more" under the video → **Show transcript** → copy it all and paste it to me.
+1. ~~Transcript and marketplace list~~ ✅ Both received and built in.
 2. **The rest of the gift email's links:** Side Hustle School, 6-Figure Job, 100-Day Content Challenge, LinkedIn Profile Optimization, Taplio trial. The paste came through without URLs, and the email isn't in kate.humphreys7@gmail.com. The Profile Optimization checklist and 100-Day prompts will feed straight into `linkedin-strategy.md`.
 3. **Your stats** (Week 1 item above). These unlock the media kit, the rates, and the eCom Managers reply.
 4. **Rates sign-off.** Proposed in `pitch-templates.md`.

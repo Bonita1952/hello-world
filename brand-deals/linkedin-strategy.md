@@ -25,12 +25,18 @@ You asked: **AI for moms**, or **AI solutions for e-commerce**?
 1. **Build it with me (40%):** AI skills/agents/workflows for e-com, shown live. Screenshots, Loom clips, "here's the prompt". *This is the sponsorable pillar: tool brands pay to be the tool in the build.*
 2. **Operator truth (25%):** lessons from Amazon/Walmart, wholesale, agency ops, EOS. Numbers, mistakes, what AI can't fix.
 3. **80% not 100% (25%):** working-mom life, travel with kids, negotiating flexibility, and how AI buys the time back. Personal stories.
+**Software over CPG.** Courtney: *"There's so much more money in software than consumer packaged goods brands… tech brands pay the most. They have the most funding."* The people who make the most are *"finance creators or niche tech creators."* Your AI + e-com + cross-border money niche is both.
+
+**Your "wake to sleep" brand list** (her exercise: list every brand you touch in a day, then mention and tag them organically, because brands' social-listening tools surface creators who already talk about them). From your Drive, what you already use: Claude/Cowork · Descript · Riverside · Transistor · Gamma · Google Drive · Canva · Discord · Notion (if used) · Amazon Seller Central · Walmart Marketplace · vidIQ · Calendly. 🟥 Add the rest: your bank, phone, laptop, mic, travel gear, kids' stuff. Her example: *"the best brand I could be pitching is actually Riverside, the tool I'm recording this on."*
+
 4. **Industry takes (10%):** react to AI/e-com news and big brands. Courtney's note: *"Add in more posts talking about notable brands, people, celebrities, news."* Tag the brands (Strategy 04: brands run social-listening reports on who mentions them).
 
 ### The content series (Courtney's Strategy 06: this is what you sell)
 > *"'A video in a content series' is a completely different sales pitch than 'a one-off post.'"*
 
-**Series: "The 80% Stack": one AI build per week that removes a task from an e-commerce operator's week.**
+⚠️ **Courtney's caveat from the episode:** *"Don't set out to do a content series because you might be wasting your time. Just look at what's already performing well and then turn that into part two, part three."* So **The 80% Stack is a hypothesis.** Run it for 3 weeks. If a different post outperforms it, make *that* the series (Part 2, Part 3…). 🤖 Each Friday I'll compare post performance from the stats you share.
+
+**Proposed series: "The 80% Stack": one AI build per week that removes a task from an e-commerce operator's week.**
 - Same format every Tuesday: the task → time it took before → the build (tools named) → time now → the skill/prompt to steal.
 - Built-in sponsor slot: *"This week's build is powered by [Brand]."*
 - Pitch line: *"Sponsor 4 episodes of The 80% Stack"* (see pitch-templates).

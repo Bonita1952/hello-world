@@ -1,6 +1,11 @@
 # Marketplaces & Agencies: Application Tracker
 
-Source: Courtney Johnson's **"Your No-BS Guide to Brand Deals"** (the outreach-templates doc linked from her Sep 22 video), her gift email, and your June 2025 1:1 notes.
+Source: Courtney Johnson's Built in Public episode "Your No-BS Guide to Your First Brand Deal" (Sep 22, full transcript), her companion brand deal guide, her gift email, and your June 2025 1:1 notes.
+
+> *"If you go apply for 20 brand deal marketplaces… you're going to have a brand deal by next week. Period. You're at least going to get emails with opportunities."*
+
+## Step 0: before any application (🟥 KATE, 5 min)
+Courtney's "very first step": **a partnerships email in every bio.** Create a new Gmail such as `kate.partnerships@gmail.com` or `collabwithkate@gmail.com`. Put it on LinkedIn, IG, YouTube and every marketplace profile. Keeping it separate means brand mail doesn't get lost among daycare and newsletter emails.
 
 > Courtney: *"Don't pick one and wait. Sign up for all of them in a single sitting."* Her 1-hour target: **20 marketplaces this week**.
 
@@ -12,12 +17,14 @@ Source: Courtney Johnson's **"Your No-BS Guide to Brand Deals"** (the outreach-t
 
 | # | Platform | Why (Courtney's words / fit for you) | Status | Action |
 |---|---|---|---|---|
-| 1 | **Passionfroot** (passionfroot.me) | Named in your 1:1. B2B/LinkedIn-first; Airtable, Figma, Viktor live now | ✅ Approved; ❌ LinkedIn not connected | 🟥 Connect LinkedIn (Sept 22 email). Reply to eCom Managers. |
-| 2 | **CreatorMatch** | *"Especially great if you're a LinkedIn creator. You need at least 1,000 LinkedIn followers… quick form… no exclusivity."* | Not applied | 🟥 Google Form: docs.google.com/forms/d/e/1FAIpQLSf1WEXSB7KFpX_elfb738Cu8DrY4V6wd1lq1SWM53QuLBB6KA/viewform |
+| 1 | **Passionfroot** (passionfroot.me) | *"They mainly work with brands that do B2B, tech, career."* She's doing a $7,000 post there now. It just raised $15M. You list a rate **per platform** (LinkedIn, IG, newsletter) and brands assign you campaigns | ✅ Approved; ❌ LinkedIn not connected | 🟥 Connect LinkedIn (Sept 22 email). Set separate rates for LinkedIn / IG / YouTube. Reply to eCom Managers. |
+| 2 | **CreatorMatch** | *"Great if you are a LinkedIn creator… at least a thousand followers… I have gotten quite a few LinkedIn brand deals."* No exclusivity, no contracts. Their CEO told her: *"There's too many brand deals and too much money and not enough creators."* | Not applied | 🟥 Google Form: docs.google.com/forms/d/e/1FAIpQLSf1WEXSB7KFpX_elfb738Cu8DrY4V6wd1lq1SWM53QuLBB6KA/viewform |
 | 3 | **Obvious.ly** | *"Personal favorite… they'll email you brand partnership opportunities directly."* | Not applied | 🟥 obvious.ly (creator sign-up) |
-| 4 | **From The Lobby** (Creator Closet) | *"Order products for free in exchange for a post… build your sponsorship portfolio."* Gifted, but it builds the "past brand work" section of your media kit | Not applied | 🟥 fromthelobby.com/creator-application/new |
+| 4 | **From The Lobby** (Creator Closet) | Add products to a cart in exchange for a story/UGC. Her Kanna partnership started gifted there and became paid. Approval bar is low. Builds the "past brand work" section of your media kit | Not applied | 🟥 fromthelobby.com/creator-application/new |
 
-## Tier 2: Courtney's "worth bookmarking" list
+**Free gifting trick (her transcript):** search **#gifted** on Instagram/TikTok to see which brands are actively gifting, then ask them for gifting. For you, search `#gifted` alongside `#amazonseller`, `#ecommerce`, `#workingmom` and `#travelwithkids`.
+
+## Tier 2: platforms her community recommends (she hasn't used these herself)
 
 | # | Platform | Courtney's note | Fit for you | Status |
 |---|---|---|---|---|
@@ -47,19 +54,29 @@ These are well-known creator platforms, and I haven't vetted each one for 2026. 
 
 ---
 
-## Agencies (Courtney's Strategy 02)
+## Agencies: Courtney's biggest lever
 
-> *"Agencies take about 20% of what you make, and yes, it's 100% worth it… reach out to at least 25 of them."* Her first agency: **Grail Talent** (grail-talent.com).
+> *"First year… seven or $8,000. The second year I made almost $100,000, and the big change that happened was I started working with an agency."*
 
-Search strings from her guide, adapted for you:
-- `influencer marketing agency b2b`
-- `influencer agency applications AI creators`
-- `LinkedIn creator talent agency`
-- `B2B creator agency SaaS`
-- `influencer marketing agency ecommerce`
-- `creator agency Toronto` / `creator agency Canada`
+### Her three agencies
 
-🤖 Week 2: I'll build the list of 25 with application URLs and contact names, and draft each application. 🟥 You send them and follow up on LinkedIn.
+| Agency | Focus | Terms | Fit for you |
+|---|---|---|---|
+| **Smooth Media** (her current agency. Her show notes list courtney@smoothmedia.co, which is *her* managed inbox, not an applications address; I'll find their creator application page) | *"100% of their creators do tech, career, business-type stuff"* | Standard 20% + exclusivity | ⭐ **Best fit. Apply first.** You're exactly their category (AI/B2B). Mention you came from Courtney's episode |
+| **Grail Talent** (grail-talent.com) | Large, general | **Non-exclusive**: no cut of deals you find yourself | Good second. Low risk, but *"they're not going to give you a ton of attention"* |
+| **Elizabeth Talent** | Austin, lifestyle, ~10 creators | Exclusive, 20% | ❌ Skip. Lifestyle and Austin-based |
+
+### How agencies work (so you can negotiate)
+- Industry standard: **20% of all brand deals plus exclusivity** (they take 20% even on deals you land yourself).
+- *"There are people that negotiate on exclusivity… on the 20%."* **Your leverage:** existing relationships (Passionfroot, Cohley/iHerb, the e-com community, your network from Sellers United/The Wholesale Network). Ask to **carve out existing and self-sourced relationships** from exclusivity.
+- They negotiate, handle contracts and billing, bring in deals you couldn't get, and split big brand budgets across their roster.
+
+### Her process (my week-2 job, with you on the sends)
+1. 🤖 Google `influencer marketing agency` + your niche. My searches: `B2B creator agency`, `LinkedIn creator talent agency`, `tech creator management agency`, `influencer marketing agency ecommerce`, `creator agency Canada`. Build a list of **20**.
+2. 🟥 Apply to all 20 (applications drafted in `pitch-templates.md`).
+3. 🟥 **Then DM someone at each agency on LinkedIn:** *"Hey, I just applied to your agency. I think I'm a great fit because…"* (drafted).
+4. 🟥 **Ask your creator friends which agency they use, and ask for an intro.** *"Boom, you got an agency."* Start with Corey Ganim and your Sunrise Content Club / cohort peers.
+5. Longer term: in-person events. Cannes Lions had *"a ton of agencies… actively recruiting creators."*
 
 ---
 
@@ -82,6 +99,8 @@ Use these across every platform so brands see the same story.
 **Audience:** 🟥 fill from LinkedIn analytics: top job titles, industries, locations (likely US/Canada), seniority.
 
 **Platforms:** LinkedIn (primary) · Instagram @kate.ecommerce · YouTube @kateecommerce · Facebook · X @kateecommerce
+
+**Affiliate rule (Courtney):** only accept affiliate-only deals paying **$100–$500 per sign-up**. Otherwise quote a flat fee.
 
 **Content formats offered:** LinkedIn text post · LinkedIn carousel · short-form video/Reel · YouTube integration · tool walkthrough/tutorial (Courtney's 1:1: *"Platforms will send people for tutorials!!"*)
 

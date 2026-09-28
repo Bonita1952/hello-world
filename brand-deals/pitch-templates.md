@@ -1,6 +1,6 @@
 # Pitch Templates, Follow-ups & Rate Card
 
-Adapted from Courtney Johnson's outreach templates ("Your No-BS Guide to Brand Deals") for your niche. 🤝 = I draft each one personalized in your Gmail drafts, and you review and hit send.
+Adapted from Courtney Johnson's outreach templates (the brand deal guide linked from her Sep 22 episode) and the episode itself for your niche. 🤝 = I draft each one personalized in your Gmail drafts, and you review and hit send.
 
 ---
 
@@ -26,6 +26,9 @@ B2B/AI niche on LinkedIn sits at the **top** of each band, because the audience 
 | **Video/Reel** | 1 short-form video (IG/LinkedIn/YouTube Short) | $500 |
 | **Usage rights** | Brand runs your content as an ad, 30 days | +30% |
 | **Paid test** | 1 post, for new brands unsure of fit | $500 floor |
+| **Affiliate-only** | Only if the payout is $100–$500 per sign-up (Courtney's rule) | n/a |
+
+Courtney on money: at 3K–10K followers she charged "a few hundred per post", but *"B2B and tech, you're going to get paid more"*, and a 3,000-follower niche creator has landed $50K deals. Also: *"One-off posts just aren't as helpful for brands. I would much rather do a long-term partnership."* **So lead every pitch with the series or multi-channel package, and offer the single post as the fallback.**
 
 Floor: **no paid deliverable under $500.** Gifted collabs only through From The Lobby, for portfolio.
 
@@ -113,7 +116,7 @@ Target: Wise, Payoneer, RBC/TD cross-border, Mercury, Airwallex, Revolut Busines
 
 ---
 
-## 8. Agency application (Strategy 02)
+## 8. Agency application
 
 **Subject:** Creator application: Kate Humphreys (AI × e-commerce, LinkedIn)
 
@@ -130,9 +133,26 @@ Target: Wise, Payoneer, RBC/TD cross-border, Mercury, Airwallex, Revolut Busines
 >
 > Kate Humphreys · linkedin.com/in/kate-humphreys
 
+**For Smooth Media specifically,** add: *"I found you through Courtney Johnson's Built in Public episode on brand deals. My niche (AI for e-commerce operators) sits right in your B2B/tech roster."*
+
+**If you negotiate terms:** *"I have a few existing brand relationships (Passionfroot, Cohley). Would you consider carving those out of exclusivity?"*
+
+### 8b. LinkedIn DM to someone at the agency, sent the same day you apply (Courtney's step)
+
+> Hey [Name], I just applied to [Agency]'s creator roster. I think I'm a strong fit because I create for e-commerce operators adopting AI, a B2B audience your tech clients pay a premium to reach, and I publish a weekly sponsor-ready series. Would love to be on your radar!
+
+---
+
+## 9. Who sends these?
+Courtney: *"Get a virtual assistant to do your brand outreach… reach out to five of these types of companies every single day using these templates, and I promise you're going to get brand deals."*
+
+That's me for drafting. 🤖 I write 5 personalized pitches a day and put them in your Gmail drafts. Your EA or you do a 5-minute review and send.
+
 ---
 
 ## Media kit outline (Courtney's 8 sections, built from your data)
+
+From the episode: make it in Canva (search "influencer marketing portfolio"). Brands mostly ask for **average reach, engagement rate, follower size, demographics and topics**. For a model of a professional but personal kit, Google **Jade Powell**.
 
 1. **Bio**: one-liner + 2 sentences (see `marketplaces.md`)
 2. **Audience stats**: 🟥 followers per platform, avg reach, engagement rate
