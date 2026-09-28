@@ -45,7 +45,39 @@ You asked: **AI for moms**, or **AI solutions for e-commerce**?
 
 ## 2. Profile rewrite (Courtney's "3-second test")
 
-🟥 KATE updates these. If you have Courtney's **LinkedIn Profile Optimization checklist** (from the gift email), send it and I'll check this against it.
+🟥 KATE updates these. Checked against Courtney's **LinkedIn Profile Checklist** from the gift email. Her framing: *"Your LinkedIn profile is not a resume. It's a landing page"*, optimized for **buyers and inbound opportunities, not recruiters.**
+
+### Must-dos (her Part 2, about 10 min)
+- [ ] Profile **and posts** set to public for everyone (Me → Settings & Privacy → Visibility). Brand managers can't vet a private feed.
+- [ ] Custom URL: yours is already clean (`/in/kate-humphreys`) ✅
+- [ ] Website/booking link at the top → **your media kit or a "Work with me" page on katecommerce.com**
+- [ ] LinkedIn verification (linkedin.com/help/linkedin/answer/a1359065). Verified profiles read as legitimate to brands
+
+### Completeness = reach (her Part 3: "more gold stars = more visibility")
+- [ ] Experience updated, bulleted, companies tagged, links to work (Build with AI podcast, katecommerce.com)
+- [ ] **50 skills** (use variations: AI automation, AI workflows, AI agents, e-commerce operations, Amazon FBA, Walmart Marketplace, marketplace management, EOS implementation…). 🤖 I'll write the list of 50
+- [ ] **2 recommendations received + 2 given.** Ask Corey and a Brand Together or Wholesale Network colleague; give two back
+- [ ] Certifications, volunteer experience, honors: fill whatever applies
+
+### Visual brand (her Part 4)
+- [ ] 2–3 brand colors + 1–2 fonts in a Canva Brand Kit, used everywhere
+- [ ] Profile photo: current, warm, background removed and replaced with a solid brand color
+- [ ] Banner: value prop + CTA + credibility (e.g. "Producer, Build with AI" / logos). Design the photo and banner as one frame
+- [ ] Matching custom thumbnails for every Featured tile. 🤖 I can build these in Canva
+
+### The 3-second test (her Part 6)
+Ask 5 people to look at your profile for 3 seconds and answer: *What do I do? Who do I help? What problem do I solve? Would you know how to refer someone to me?* If they say "something with AI", the headline needs sharpening.
+
+### Your master message (her Part 8, Step 8, filled in)
+> I help **e-commerce operators** achieve **a business that runs without them being the bottleneck** by **building AI systems that take real tasks off their plate** so they can **work 80%, not 100%, and still grow.**
+
+### The "Pick My Brain" button (her Part 9)
+This connects to your 1:1 with Courtney, where you priced a "0 to 1 side hustle discovery call" at $250. Set up three Calendly links and pin them in Featured and your booking link:
+- 15 min: free (community)
+- 30 min: $125 (half-rate)
+- 60 min: $250 (full rate)
+
+**Name field:** she allows emojis and descriptors, e.g. `Kate Humphreys 🤖 AI for E-com Operators`.
 
 **Headline:**
 > AI systems for e-commerce operators · Building The 80% Stack · Producer, Build with AI podcast · Working mom who uses AI to work 80%, not 100%
@@ -94,6 +126,23 @@ Then do what Courtney says: *"Engage with their content before pitching."* That 
 ---
 
 ## 4. 30-day calendar: 3 posts/week (Courtney's minimum)
+
+Hooks for the calendar come from Courtney's **100-Day Content Challenge** (gift email). Here are the ones best suited to your niche, adapted:
+
+| Day # | Her hook | Your version |
+|---|---|---|
+| 2 | I probably shouldn't be telling you this but… | …most "AI agents" sold to Amazon sellers are a ChatGPT prompt with a logo |
+| 11 | Icon case study (topic × famous company) | How Amazon uses AI in its own warehouses, and the version a 3-person brand can copy |
+| 15 | Give me 90 seconds and I'll show you… | …how I turn a podcast transcript into show notes, a YouTube description and an intro script |
+| 22 | Steal my ___ | Steal my Claude skill that writes Amazon listing bullets in my brand voice |
+| 29 | Roundup: my tool stack | My $50/month AI stack for running an e-com business at 80% *(tag every tool = organic mentions)* |
+| 32 | This is going to sound extremely rude, but… | …if your e-com team isn't using AI by 2027, your competitor's 3-person team will outsell you |
+| 36 | I usually charge $X for this, but… | I usually charge $250 for this AI audit. Here's the checklist for free |
+| 50 | The obvious tutorial | How to install a Claude skill (the thing everyone asks me) |
+| 61 | I tested ___ for 30 days | I let AI run my podcast production for 30 days. Here's what happened |
+| 90 | I tested every popular ___, here's my honest ranking | I tested every AI listing tool for Amazon sellers: honest ranking *(the perfect sponsor slot)* |
+
+🤖 The full 100 prompts live in her doc (linked in `resources.md`). I'll draft from them each week.
 
 | Week | Tue: The 80% Stack | Thu: Operator truth / Industry | Sat or Sun: 80% not 100% |
 |---|---|---|---|
