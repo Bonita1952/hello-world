@@ -5,7 +5,7 @@ Source: Courtney Johnson's Built in Public episode "Your No-BS Guide to Your Fir
 > *"If you go apply for 20 brand deal marketplaces… you're going to have a brand deal by next week. Period. You're at least going to get emails with opportunities."*
 
 ## Step 0: before any application (🟥 KATE, 5 min)
-Courtney's "very first step": **a partnerships email in every bio.** Create a new Gmail such as `kate.partnerships@gmail.com` or `collabwithkate@gmail.com`. Put it on LinkedIn, IG, YouTube and every marketplace profile. Keeping it separate means brand mail doesn't get lost among daycare and newsletter emails.
+Courtney's "very first step": **a partnerships email in every bio.** Use **`partnerships@katecommerce.com`**, a free alias that forwards to you. Put it on LinkedIn, IG, YouTube and every marketplace profile. Keeping it separate means brand mail doesn't get lost among daycare and newsletter emails.
 
 > Courtney: *"Don't pick one and wait. Sign up for all of them in a single sitting."* Her 1-hour target: **20 marketplaces this week**.
 
