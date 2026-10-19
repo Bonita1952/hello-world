@@ -31,13 +31,50 @@ const {
     />
   </head>
   <body class="min-h-screen bg-cream font-sans text-navy antialiased">
+    <a href="#main" class="skip-link">Skip to content</a>
     <Header />
-    <main>
+    <main id="main">
       <slot />
     </main>
     <Footer />
 
     <style is:global>
+      /* Accessibility (AODA / WCAG 2.0 AA) ----------------------------------
+         Cathy's board asked for bigger, darker, easier-to-read text. */
+
+      /* Larger base type across the whole site (everything scales from rem). */
+      html {
+        font-size: 112.5%; /* ~18px base */
+      }
+      @media (max-width: 480px) {
+        html {
+          font-size: 106.25%; /* ~17px on small phones so the header stays tidy */
+        }
+      }
+
+      /* Clear keyboard focus indicator on every interactive element. */
+      :focus-visible {
+        outline: 3px solid #c88f16;
+        outline-offset: 2px;
+        border-radius: 3px;
+      }
+
+      /* Skip-to-content link: hidden until focused by keyboard/screen-reader. */
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: 0;
+        z-index: 100;
+        padding: 0.75rem 1.25rem;
+        background: #1b2a4a;
+        color: #f7f4ec;
+        font-weight: 600;
+        border-radius: 0 0 0.5rem 0;
+      }
+      .skip-link:focus {
+        left: 0;
+      }
+
       /* Anchor navigation: smooth scroll + offset for the sticky header + a brief
          highlight on the section you land on. */
       html {

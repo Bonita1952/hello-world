@@ -2,11 +2,11 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 // Fright Night lives here as a themed page on the main site (no separate microsite).
-// Details are To Be Determined until Cathy confirms date + location.
+// Details confirmed by Cathy (Sep 2026).
 const details = [
-  { label: "When", value: "To be announced", sub: "October 2026" },
-  { label: "Where", value: "To be announced", sub: "Sarnia, Ontario" },
-  { label: "Who", value: "All ages welcome", sub: "A community fundraiser" },
+  { label: "When", value: "Every weekend in October", sub: "Fri & Sat 7–10pm · Sun 6–9pm" },
+  { label: "Where", value: "UNIFOR Building", sub: "900 Devine Street, Sarnia" },
+  { label: "Admission", value: "$15", sub: "All proceeds support Harmony" },
 ];
 ---
 
@@ -52,7 +52,7 @@ const details = [
     </div>
   </section>
 
-  <!-- Details: date / location TBD -->
+  <!-- Details -->
   <section class="bg-navy text-cream">
     <div class="mx-auto max-w-content px-5 py-12">
       <dl class="grid gap-6 sm:grid-cols-3">
@@ -61,14 +61,14 @@ const details = [
             <div class="rounded-2xl bg-white/5 p-6 text-center ring-1 ring-white/10">
               <dt class="text-xs font-semibold uppercase tracking-widest text-mustard">{d.label}</dt>
               <dd class="mt-2 font-display text-xl font-semibold text-cream">{d.value}</dd>
-              <dd class="mt-1 text-sm text-cream/60">{d.sub}</dd>
+              <dd class="mt-1 text-sm text-cream/80">{d.sub}</dd>
             </div>
           ))
         }
       </dl>
-      <p class="mt-6 text-center text-sm text-cream/60">
-        Dates and location will be posted here as soon as they're confirmed. Follow Harmony
-        for Youth on Facebook for the latest Fright Night news.
+      <p class="mt-6 text-center text-sm text-cream/80">
+        Come find us at the UNIFOR Building, 900 Devine Street, Sarnia, every weekend this
+        October. Follow Harmony for Youth on Facebook for the latest Fright Night news.
       </p>
     </div>
   </section>
@@ -111,7 +111,7 @@ const details = [
           </a>
         </div>
 
-        <p class="mt-8 text-sm text-navy/55">
+        <p class="mt-8 text-sm text-navy/70">
           Looking for our other events? Visit the
           <a href="/events" class="font-semibold text-mustard-deep hover:underline">Events page</a>.
         </p>

@@ -2,51 +2,67 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Section from "../components/Section.astro";
 
-// Currently offered classes, with full descriptions from Cathy.
-// `open` gates the Register button; `sponsor` shows the backing partner when Cathy
-// confirms it (null for now → "Sponsorship available").
+// Currently offered classes, with full descriptions confirmed by Cathy (Sep 2026).
+// `open` gates the Register button; `full` marks a class that's at capacity.
+// `sponsor` shows the backing partner when Cathy confirms it (null for now).
 const current = [
   {
     name: "Ukulele",
-    when: "Mondays 6:30–7:30pm",
+    when: "Monday nights 6:30–7:30pm",
     open: true,
     sponsor: null,
     desc:
-      "Beginner basics: how to hold the ukulele, tune the G-C-E-A strings, read simple chord diagrams, learn your first open chords, and get comfortable with basic down-and-up strumming.",
+      "In our beginner ukulele lessons you learn the core basics of the instrument: how to hold it, tune the G-C-E-A strings, read simple chord diagrams, and play your very first open chords. You'll also practise basic down-and-up strumming rhythms to play simple songs.",
   },
   {
     name: "Guitar",
-    when: "Schedule to be confirmed",
+    when: "Tuesday nights 6:00–8:00pm",
     open: true,
     sponsor: null,
     desc:
-      "Posture and tuning, basic open chords, simple strumming, reading chord charts and tabs, building up to playing a first song.",
+      "During beginner guitar lessons you learn foundational skills like proper posture, tuning the instrument, and playing basic open chords. You'll also practise simple strumming patterns, read basic chord charts and tablature (tabs), and apply these skills to play your very first song.",
   },
   {
     name: "Keyboarding",
-    when: "Schedule to be confirmed",
-    open: false,
-    sponsor: null,
-    desc:
-      "Keyboard layout, posture, finger numbering, and basic theory. Students build hand coordination and black-key landmarks, then play their first melodies and chords, and pick a song of their own.",
-  },
-  {
-    name: "Vocal Pro",
-    when: "Schedule to be confirmed",
+    when: "Wednesday nights 4:30–7:00pm",
     open: true,
     sponsor: null,
     desc:
-      "Our vocal lessons are focused on building healthy technique, improving breath control, posture and body awareness, and performance quality, then applying those skills to specific songs.",
+      "Beginner keyboarding lessons introduce the basics of the instrument: keyboard layout, proper posture, finger numbering, basic music theory, and simple hand coordination. You'll learn to find notes using black-key landmarks, read simple sheet music or chord charts, and even choose your own song to learn.",
+  },
+  {
+    name: "Vocal Pro",
+    when: "Thursday nights 6:00–7:00pm",
+    open: true,
+    sponsor: null,
+    desc:
+      "Our vocal lessons focus on building healthy technique, improving breath control, posture and body awareness, and performance quality, then applying those skills to specific songs.",
+  },
+  {
+    name: "Games Night",
+    when: "Monday nights 6:30–8:30pm · drop-in",
+    open: true,
+    sponsor: null,
+    desc:
+      "A drop-in program that runs throughout the school year. Register your youth once, then they can come any Monday night they like. We've got board games, puzzles, cards, chess, and so much more, stop by for a fun night playing games and meeting new people.",
+  },
+  {
+    name: "Cooking Program",
+    when: "Sep 24 – Oct 22 · 5 weeks",
+    open: false,
+    full: true,
+    sponsor: null,
+    desc:
+      "Cook step-by-step alongside an instructor with real-time guidance. Create simple, delicious dishes from scratch and leave with printed recipe cards to practise at home. Introduces beginners to essential kitchen tools, fundamental knife skills, and core heat techniques to build everyday culinary confidence.",
   },
 ];
 
-// Classes Harmony has offered / offers across the arts (beyond the music classes).
+// Other programs Harmony has offered across the arts (beyond the classes running now).
 const past = [
-  "Cooking / Baking",
   "Sewing",
   "Drawing",
   "Watercolour Painting",
-  "Games Drop-in Program",
+  "Baking",
 ];
 ---
 
@@ -78,21 +94,21 @@ const past = [
             <div class="flex items-start justify-between gap-4">
               <div>
                 <h3 class="font-display text-2xl font-semibold text-navy">{c.name}</h3>
-                <p class="mt-1 text-sm font-medium text-navy/60">{c.when}</p>
+                <p class="mt-1 text-sm font-medium text-navy/70">{c.when}</p>
               </div>
               {c.open ? (
                 <span class="rounded-full bg-green-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-green-800">
                   Open
                 </span>
               ) : (
-                <span class="rounded-full bg-navy/5 px-3 py-1 text-xs font-bold uppercase tracking-wide text-navy/50">
+                <span class="rounded-full bg-navy/5 px-3 py-1 text-xs font-bold uppercase tracking-wide text-navy/70">
                   Full
                 </span>
               )}
             </div>
             <p class="mt-4 flex-1 text-sm leading-relaxed text-navy/75">{c.desc}</p>
             <div class="mt-5 flex items-center justify-between gap-4 border-t border-navy/10 pt-4">
-              <span class="text-xs font-medium uppercase tracking-wide text-navy/45">
+              <span class="text-xs font-medium uppercase tracking-wide text-navy/70">
                 {c.sponsor ? `Sponsored by ${c.sponsor}` : "Sponsorship available"}
               </span>
               {c.open ? (
@@ -103,8 +119,8 @@ const past = [
                   Register
                 </a>
               ) : (
-                <span class="rounded-full bg-navy/5 px-5 py-2 text-sm font-semibold text-navy/50">
-                  Waitlist
+                <span class="rounded-full bg-navy/5 px-5 py-2 text-sm font-semibold text-navy/70">
+                  Registration closed
                 </span>
               )}
             </div>
@@ -113,7 +129,7 @@ const past = [
       }
     </div>
 
-    <p class="mt-6 text-sm text-navy/55">
+    <p class="mt-6 text-sm text-navy/70">
       Interested in something not listed? Add it under "Other" on the
       <a href="/register#registration" class="font-semibold text-mustard-deep hover:underline">registration form</a>
       and we'll see what we can do.
@@ -144,7 +160,7 @@ const past = [
     <div class="mt-6 overflow-x-auto">
       <table class="w-full min-w-[420px] border-collapse text-left text-sm">
         <thead>
-          <tr class="border-b border-navy/15 text-xs font-semibold uppercase tracking-wide text-navy/55">
+          <tr class="border-b border-navy/15 text-xs font-semibold uppercase tracking-wide text-navy/70">
             <th class="py-3 pr-4">Program</th>
             <th class="py-3 pr-4">Day &amp; time</th>
             <th class="py-3">Status</th>
@@ -160,7 +176,7 @@ const past = [
                   {c.open ? (
                     <span class="text-green-700">Open</span>
                   ) : (
-                    <span class="text-navy/50">Full</span>
+                    <span class="text-navy/70">Full</span>
                   )}
                 </td>
               </tr>
@@ -169,8 +185,9 @@ const past = [
         </tbody>
       </table>
     </div>
-    <p class="mt-4 text-xs text-navy/50">
-      Schedules for Guitar, Keyboarding, and Vocal Pro will be confirmed with Cathy before launch.
+    <p class="mt-4 text-xs text-navy/70">
+      All classes run at Harmony's Sarnia location during the school year. Check back as new
+      sessions and seasonal programs are added.
     </p>
   </Section>
 </BaseLayout>

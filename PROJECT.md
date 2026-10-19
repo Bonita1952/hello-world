@@ -82,9 +82,56 @@ Homepage + all five section pages are now built with real content (not stubs):
   clear "pending Cathy" markers; working **contact form** (Netlify).
 - **Events** (`/events`) — Fright Night event card linking to the microsite.
 
-**Still to wire up (needs input):** real photos/logos, board names + founding story, the
-Zeffy form link, per-class sponsors, confirmed schedules, and the final Pledge / Pay It
-Forward wording. Netlify Forms need the site connected to Netlify to actually deliver.
+**Still to wire up (needs input):** real photos, official sponsor logo files, board
+names, the Zeffy form link, per-class sponsors, and the final Pledge / Pay It Forward
+wording. Netlify Forms need the site connected to Netlify to actually deliver.
+
+---
+
+## Update — Sept 25 content + AODA pass (built Oct 19, 2026)
+
+Cathy sent a batch of content on Sept 25 and asked for an accessibility pass. All of the
+following is now **built and live in the repo** (for the Sept 30 / meeting preview):
+
+**Accessibility (AODA / WCAG 2.0 AA)** — Cathy's board found the text hard to read and
+asked for it "bigger and darker."
+- Base font size bumped site-wide to ~18px (`html { font-size: 112.5% }`; ~17px on small
+  phones) in `BaseLayout.astro`.
+- All low-contrast muted text (`text-navy/45–60`) darkened to `text-navy/70`, which clears
+  the 4.5:1 AA ratio on the cream ground (verified ~5.2:1). Lighter tints no longer used
+  for body copy.
+- Added a visible keyboard **focus ring** (`:focus-visible`) and a **"Skip to content"**
+  link for screen-reader / keyboard users.
+
+**Founding story** (`/about#beginning`) — now written from Cathy's own words. Founder
+**Joanne Klauke-LaBelle**; a teen who came to talk was asked to wait, never returned, and
+died by suicide; Joanne vowed never to turn anyone away and created Harmony so every youth
+would have a place to belong. Handled with dignity. *Cathy is sourcing a photo to go with
+it.*
+
+**Logo on the homepage** (Cathy's request to "see our logo when you first get on the
+site") — a placeholder **logo mark** (`public/img/logo-mark.svg`) now sits in the header on
+every page **and** front-and-centre at the top of the homepage. **Still need Harmony's
+official logo file** to swap in.
+
+**Confirmed recognitions** (Cathy approved posting these) — shown as badges on the Home and
+About pages: **Programs always free · 2026 OBAA Nominee · Chamber of Commerce Member**.
+Pay-It-Forward reword ("Because someone took the time to teach me…") also confirmed.
+
+**Class schedules + two new programs** — all confirmed (see Programs below): Ukulele Mon,
+Guitar Tue, Keyboarding Wed, Vocal Pro Thu, plus **Games Night** (Mon drop-in) and the
+**Cooking Program** (Sep 24–Oct 22, currently **full**).
+
+**Fright Night** — real details now on `/fright-night` and `/events` (see below).
+
+**Photos Cathy emailed (Sept 25) — NOT yet usable.** Three emails carry images: "Picture"
+(1 jpeg), "Pictures" (a thread of ~20 jpegs), and "Fright Night" (a ChatGPT-generated
+flyer PNG from Adrian D'Angela). The Gmail connector only returns attachment **metadata**,
+not the image bytes, and the files are too large to inline — so I **cannot see the actual
+photos** to judge quality/content or place them. Filenames are Outlook-sanitised
+(`pro-XXXX.jpeg`) and give no hint. **Action:** Kate to drop the photos into the chat or
+save them to Drive so they can be assessed and added; the round "story" images on the
+homepage remain placeholders until then.
 
 ---
 
@@ -151,12 +198,21 @@ so the sticky header doesn't cover them, and a brief `:target` highlight on arri
 
 ## Programs
 
-**Currently offered:** Ukulele (Mondays 6:30–7:30pm), Guitar, Keyboarding, Vocal Pro.
-**Also on the registration form:** cooking/baking, sewing, drawing, watercolour
-painting, games drop-in program.
+**Currently offered (schedules confirmed by Cathy, Sept 25):**
+- **Ukulele** — Monday nights 6:30–7:30pm *(open)*
+- **Guitar** — Tuesday nights 6:00–8:00pm *(open)*
+- **Keyboarding** — Wednesday nights 4:30–7:00pm *(open)*
+- **Vocal Pro** — Thursday nights 6:00–7:00pm *(open)*
+- **Games Night** — Monday nights 6:30–8:30pm, **drop-in** (register once, then any
+  Monday); board games, puzzles, cards, chess. Runs through the school year.
+- **Cooking Program** — Sep 24 – Oct 22 (5 weeks), **currently FULL**. Cook step-by-step
+  with an instructor; leave with printed recipe cards; knife skills + heat basics.
+
+**Classes We've Offered (not running right now):** sewing, drawing, watercolour
+painting, baking.
 **Dropped** (were in older materials): choir, harmonica, STOMP.
 
-Class descriptions (from Cathy):
+Class descriptions (verbatim source — Cathy's Sept 25 "Classes" + "Vocal Pro" emails):
 - **Ukulele** — beginner basics: how to hold it, tune the G-C-E-A strings, read
   simple chord diagrams, first open chords, basic down-and-up strumming.
 - **Guitar** — posture, tuning, basic open chords, simple strumming, reading chord
@@ -232,9 +288,9 @@ Harmony's bank account. Embed/test the button once she shares the form link.
 Logos supplied by Cathy (Aug 26 "Website sponsors" email) and now **live** on the site —
 in the footer of every page and in About → Our Sponsors. Files live in
 `public/img/sponsors/`:
-- Optimist International — `optimist-international.jpg`
-- Jackpot Time — `jackpot-time.jpg`
-- UNIFOR Local 914 — `unifor.jpg`
+- Optimist International — `optimist-international.png`
+- Jackpot Time — `jackpot-time.png`
+- UNIFOR Local 914 — `unifor.png`
 
 **These are phone photos, used as placeholders.** They're full-resolution camera JPEGs
 (up to 3759 px, ~580 KB total) shown on white tiles so the black-background Jackpot Time
@@ -256,6 +312,15 @@ Then drop the new files into `public/img/sponsors/` and update the paths above.
 Standalone searchable one-pager for Harmony's annual haunted-house fundraiser:
 location, hours, theme, sponsors, link back to the main site. SEO for terms like
 "Sarnia Fright Night." Harmony buys and owns the domain (e.g. frightnightsarnia.ca).
+*(Currently built as a themed page on the main site, `/fright-night`; can be split to its
+own domain at launch.)*
+
+**Details confirmed by Cathy (Sept 25):**
+- **When:** every weekend in October — Fri & Sat 7–10pm, Sun 6–9pm.
+- **Where:** UNIFOR Building, 900 Devine Street, Sarnia.
+- **Admission:** $15 (all proceeds support Harmony).
+- A flyer (ChatGPT-generated, from Adrian D'Angela) was emailed; not yet added to the page
+  because the image bytes aren't retrievable via the Gmail connector (see photo note above).
 
 ---
 
@@ -276,7 +341,13 @@ location, hours, theme, sponsors, link back to the main site. SEO for terms like
 ## Open items / still needed from Cathy
 
 - [ ] Zeffy donation form link (once bank account is linked).
-- [ ] Board member names, roles, and the "The Beginning" founding story.
+- [ ] Board member names and roles. *(Founding story — received & built.)*
+- [ ] **Real photos** — Cathy emailed ~22 images + a Fright Night flyer on Sept 25, but
+      the Gmail connector returns only metadata (no image bytes), so they can't be viewed
+      or placed yet. Kate to drop them into chat or Drive. Homepage story photos stay as
+      placeholders until then.
+- [ ] **Official Harmony logo file** — placeholder logo mark is live in the header + on the
+      homepage; swap in the real file when received.
 - [ ] **Official sponsor logos** — Cathy to request press-ready files from Optimist
       International, Jackpot Time, and UNIFOR Local 914 (specs in the Sponsors section
       above). Phone-photo placeholders are live in the meantime.
@@ -293,6 +364,12 @@ location, hours, theme, sponsors, link back to the main site. SEO for terms like
 - [x] Full Vocal Pro class description — received (see Programs).
 - [x] Domain confirmed: harmony4youth.ca.
 - [x] Persistent bold Donate button (frozen in the sticky header).
+- [x] **AODA pass** — bigger + darker text, focus ring, skip link (Oct 19).
+- [x] **Founding story** written from Cathy's words (`/about#beginning`).
+- [x] **Class schedules** confirmed + built; Games Night & Cooking (full) added.
+- [x] **Fright Night** real details built (`/fright-night`, `/events`).
+- [x] **Recognitions** approved + shown: free · 2026 OBAA nominee · Chamber member.
+- [x] **Logo on homepage** (placeholder mark; awaiting official file).
 
 ---
 

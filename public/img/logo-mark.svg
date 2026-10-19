@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Harmony for Youth logo mark">
+  <circle cx="60" cy="60" r="58" fill="#1B2A4A"/>
+  <circle cx="60" cy="60" r="58" fill="none" stroke="#E0A526" stroke-width="3"/>
+  <!-- stylised musical note + rising figure, a youth reaching up -->
+  <path d="M74 34v38.5a12 12 0 1 1-7-10.9V46.5l-20 5.2v26.3a12 12 0 1 1-7-10.9V40.5a3 3 0 0 1 2.3-2.9l29-7.5A3 3 0 0 1 74 33z"
+        fill="#E0A526"/>
+</svg>
