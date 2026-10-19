@@ -2,20 +2,19 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Hero from "../components/Hero.astro";
 
-// PLACEHOLDER content, swap for Harmony's real stories/news + photos.
-// Circular "stories" (mirrors what Cathy liked, in Harmony's identity).
+// Circular "stories" — real photos from Harmony (provided by Cathy, Sep 2026).
 const stories = [
-  { title: "First chords, big smiles", img: "/img/story-1.svg" },
-  { title: "A stage of their own", img: "/img/story-2.svg" },
-  { title: "Where friendships grow", img: "/img/story-3.svg" },
-  { title: "Giving back through music", img: "/img/story-4.svg" },
+  { title: "A stage of their own", img: "/img/story-1.jpg", alt: "A Harmony performer playing acoustic guitar on stage." },
+  { title: "Growing together", img: "/img/story-2.jpg", alt: "A Harmony youth holding fresh greens from the community garden." },
+  { title: "Where everyone belongs", img: "/img/story-3.jpg", alt: "A young Harmony member smiling with the Happy mascot." },
+  { title: "In the kitchen", img: "/img/story-4.jpg", alt: "Youth cooking together in Harmony's kitchen program." },
 ];
 
 // News cards.
 const news = [
-  { title: "Fright Night runs every weekend this October", date: "October 2026", tag: "Events", img: "/img/news-3.svg", href: "/fright-night" },
-  { title: "Guitar, Keyboarding and Vocal Pro are now running", date: "Fall 2026", tag: "Programs", img: "/img/news-2.svg", href: "/programs#current" },
-  { title: "Games Night — drop in any Monday evening", date: "Fall 2026", tag: "Programs", img: "/img/news-1.svg", href: "/programs#current" },
+  { title: "Fright Night runs every weekend this October", date: "October 2026", tag: "Events", img: "/img/news-3.jpg", href: "/fright-night" },
+  { title: "Guitar, Keyboarding and Vocal Pro are now running", date: "Fall 2026", tag: "Programs", img: "/img/news-2.jpg", href: "/programs#current" },
+  { title: "Games Night — drop in any Monday evening", date: "Fall 2026", tag: "Programs", img: "/img/news-1.jpg", href: "/programs#current" },
 ];
 ---
 
@@ -79,7 +78,7 @@ const news = [
                 class="aspect-square w-full max-w-[180px] rounded-full ring-4 ring-mustard/70 shadow-md"
                 style={`background:url('${s.img}') center/cover`}
                 role="img"
-                aria-label="Placeholder story photo"
+                aria-label={s.alt}
               />
               <p class="mt-4 font-display text-lg font-semibold text-navy">{s.title}</p>
             </li>
@@ -151,9 +150,4 @@ const news = [
     </div>
   </section>
 
-  <!-- Note: the circular "Stories" photos are still placeholders until Harmony's real
-       photos are added. Remove this note before launch. -->
-  <div class="mx-auto max-w-content px-5 py-6 text-center text-xs text-navy/70">
-    The round story photos above are placeholders, we'll drop in Harmony's own photos once they're ready.
-  </div>
 </BaseLayout>
