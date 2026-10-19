@@ -44,12 +44,22 @@ const {
 
       /* Larger base type across the whole site (everything scales from rem). */
       html {
-        font-size: 112.5%; /* ~18px base */
+        font-size: 118.75%; /* ~19px base for easier reading */
       }
       @media (max-width: 480px) {
         html {
-          font-size: 106.25%; /* ~17px on small phones so the header stays tidy */
+          font-size: 112.5%; /* ~18px on small phones so the header stays tidy */
         }
+      }
+
+      /* Translucent hero caption box — lets the photo/faces show through while a
+         text shadow keeps the headline readable (AODA contrast). */
+      .hero-card {
+        background-color: rgba(20, 31, 56, 0.42);
+      }
+      .hero-card h1,
+      .hero-card p {
+        text-shadow: 0 1px 12px rgba(10, 15, 30, 0.7), 0 1px 2px rgba(10, 15, 30, 0.6);
       }
 
       /* Clear keyboard focus indicator on every interactive element. */

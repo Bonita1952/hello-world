@@ -28,16 +28,16 @@ const news = [
       <div class="flex flex-col items-center">
         <img src="/img/logo-mark.svg" alt="Harmony for Youth logo" class="h-24 w-24 sm:h-28 sm:w-28" width="112" height="112" />
         <p class="mt-4 font-display text-3xl font-semibold leading-none text-navy sm:text-4xl">
-          Harmony <span class="text-mustard-deep">for Youth</span>
+          Harmony <span class="text-mustard-text">for Youth</span>
         </p>
       </div>
 
-      <p class="mt-8 text-xs font-semibold uppercase tracking-widest text-mustard-deep">Welcome</p>
+      <p class="mt-8 text-xs font-semibold uppercase tracking-widest text-mustard-text">Welcome</p>
       <h2 class="mx-auto mt-3 max-w-3xl font-display text-3xl font-semibold leading-tight text-navy sm:text-4xl">
         Harmony for Youth helps Sarnia–Lambton kids and teens learn music and the arts,
         in a place where everyone belongs.
       </h2>
-      <p class="mx-auto mt-4 max-w-2xl text-navy/80">
+      <p class="mx-auto mt-4 max-w-2xl text-navy/90">
         Our classes are completely free for local youth. Through caring volunteers and the
         generosity of our community, we give every young person a welcoming place to create,
         perform, make friends, and grow, no matter their family's means.
@@ -110,9 +110,9 @@ const news = [
                 </span>
               </div>
               <div class="p-5">
-                <p class="text-xs font-medium uppercase tracking-wide text-navy/70">{n.date}</p>
+                <p class="text-xs font-medium uppercase tracking-wide text-navy/90">{n.date}</p>
                 <h3 class="mt-1 font-display text-xl font-semibold leading-snug text-navy">{n.title}</h3>
-                <p class="mt-3 text-sm font-semibold text-mustard-deep group-hover:underline">Read more →</p>
+                <p class="mt-3 text-sm font-semibold text-mustard-text group-hover:underline">Read more →</p>
               </div>
             </a>
           ))
@@ -139,7 +139,7 @@ const news = [
           ].map((c) => (
             <div class="rounded-2xl bg-white/5 p-6 ring-1 ring-white/10">
               <h3 class="font-display text-xl font-semibold text-mustard">{c.t}</h3>
-              <p class="mt-2 text-sm text-cream/75">{c.d}</p>
+              <p class="mt-2 text-sm text-cream/90">{c.d}</p>
               <a href={c.href} class="mt-4 inline-block text-sm font-bold uppercase tracking-wide text-cream hover:text-mustard">
                 {c.cta} →
               </a>

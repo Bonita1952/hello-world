@@ -41,24 +41,24 @@ const nav = [
 ---
 
 <header class="sticky top-0 z-40 border-b border-navy/10 bg-cream/95 backdrop-blur">
-  <div class="mx-auto flex max-w-content items-center justify-between gap-4 px-5 py-3">
+  <div class="mx-auto flex max-w-content items-center justify-between gap-3 px-5 py-3">
     <!-- Logo lockup (placeholder mark until Harmony's official logo file arrives) -->
-    <a href="/" class="flex items-center gap-2.5" aria-label="Harmony for Youth — home">
+    <a href="/" class="flex shrink-0 items-center gap-2.5" aria-label="Harmony for Youth — home">
       <img src="/img/logo-mark.svg" alt="" aria-hidden="true" class="h-10 w-10" width="40" height="40" />
-      <span class="font-display text-xl font-semibold leading-none text-navy">
-        Harmony <span class="text-mustard-deep">for Youth</span>
+      <span class="whitespace-nowrap font-display text-lg font-semibold leading-none text-navy">
+        Harmony <span class="text-mustard-text">for Youth</span>
       </span>
     </a>
 
     <!-- Desktop nav -->
-    <nav aria-label="Primary" class="hidden items-center gap-0.5 lg:flex">
+    <nav aria-label="Primary" class="hidden items-center gap-0.5 xl:flex">
       {
         nav.map((item) =>
           item.children ? (
             <div class="group relative">
               <a
                 href={item.href}
-                class="flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium text-navy/80 transition-colors hover:bg-navy/5 hover:text-navy"
+                class="flex items-center gap-1 rounded-md px-2.5 py-2 text-sm font-medium text-navy/90 transition-colors hover:bg-navy/5 hover:text-navy"
               >
                 {item.label}
                 <svg class="h-3 w-3 opacity-60" viewBox="0 0 12 12" fill="none" aria-hidden="true">
@@ -69,7 +69,7 @@ const nav = [
                 {item.children.map((child) => (
                   <a
                     href={`${item.href}${child.hash}`}
-                    class="block rounded-lg px-3 py-2 text-sm text-navy/75 transition-colors hover:bg-cream hover:text-navy"
+                    class="block rounded-lg px-3 py-2 text-sm text-navy/90 transition-colors hover:bg-cream hover:text-navy"
                   >
                     {child.label}
                   </a>
@@ -79,7 +79,7 @@ const nav = [
           ) : (
             <a
               href={item.href}
-              class="rounded-md px-3 py-2 text-sm font-medium text-navy/80 transition-colors hover:bg-navy/5 hover:text-navy"
+              class="rounded-md px-2.5 py-2 text-sm font-medium text-navy/90 transition-colors hover:bg-navy/5 hover:text-navy"
             >
               {item.label}
             </a>
@@ -88,7 +88,7 @@ const nav = [
       }
       <a
         href="/how-to-help#donate"
-        class="ml-2 inline-flex items-center gap-1.5 rounded-full bg-mustard px-6 py-2.5 text-sm font-bold uppercase tracking-wide text-navy-deep shadow-md ring-1 ring-mustard-deep/25 transition-all hover:bg-mustard-deep hover:text-white hover:shadow-lg"
+        class="ml-1 inline-flex items-center gap-1.5 rounded-full bg-mustard px-5 py-2.5 text-sm font-bold uppercase tracking-wide text-navy-deep shadow-md ring-1 ring-mustard-deep/25 transition-all hover:bg-mustard-deep hover:text-white hover:shadow-lg"
       >
         <svg class="h-4 w-4" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
           <path d="M8 14.25s-5.2-3.36-5.2-7A3 3 0 0 1 8 5.06 3 3 0 0 1 13.2 7.2c0 3.64-5.2 7.05-5.2 7.05Z" />
@@ -98,7 +98,7 @@ const nav = [
     </nav>
 
     <!-- Mobile: persistent bold Donate + disclosure menu (no JS) -->
-    <div class="flex items-center gap-2 lg:hidden">
+    <div class="flex items-center gap-2 xl:hidden">
     <a
       href="/how-to-help#donate"
       class="inline-flex items-center gap-1.5 rounded-full bg-mustard px-4 py-2 text-sm font-bold uppercase tracking-wide text-navy-deep shadow-md ring-1 ring-mustard-deep/25"
@@ -124,7 +124,7 @@ const nav = [
                   {item.children.map((child) => (
                     <a
                       href={`${item.href}${child.hash}`}
-                      class="block rounded-lg px-3 py-1.5 text-sm text-navy/70 hover:bg-cream hover:text-navy"
+                      class="block rounded-lg px-3 py-1.5 text-sm text-navy/90 hover:bg-cream hover:text-navy"
                     >
                       {child.label}
                     </a>

@@ -25,7 +25,7 @@ const events = [
     <div class="mx-auto max-w-content px-5 py-14">
       <p class="text-xs font-semibold uppercase tracking-widest text-mustard">Events</p>
       <h1 class="mt-2 font-display text-4xl font-semibold">Events &amp; fundraisers</h1>
-      <p class="mt-3 max-w-2xl text-cream/75">
+      <p class="mt-3 max-w-2xl text-cream/90">
         Concerts, community events, and fundraisers that bring Sarnia–Lambton together,
         and keep Harmony's classes going.
       </p>
@@ -35,7 +35,7 @@ const events = [
   <Section id="upcoming" eyebrow="Coming up" title="Upcoming Events">
     <p>
       Here's what's on the horizon. Check back as new events are added, or
-      <a href="/about#contact" class="font-semibold text-mustard-deep hover:underline">get in touch</a>
+      <a href="/about#contact" class="font-semibold text-mustard-text hover:underline">get in touch</a>
       to help out.
     </p>
 
@@ -48,10 +48,10 @@ const events = [
                 {e.tag}
               </span>
               <h3 class="mt-3 font-display text-2xl font-semibold text-navy">{e.title}</h3>
-              <p class="mt-1 text-sm font-medium text-navy/70">
+              <p class="mt-1 text-sm font-medium text-navy/90">
                 {e.when} · {e.where}
               </p>
-              <p class="mt-3 max-w-xl text-sm leading-relaxed text-navy/75">{e.blurb}</p>
+              <p class="mt-3 max-w-xl text-sm leading-relaxed text-navy/90">{e.blurb}</p>
             </div>
             <a
               href={e.href}
@@ -64,9 +64,9 @@ const events = [
       }
     </div>
 
-    <p class="mt-8 text-sm text-navy/70">
+    <p class="mt-8 text-sm text-navy/90">
       Want to sponsor or volunteer at an event?
-      <a href="/how-to-help#sponsor-event" class="font-semibold text-mustard-deep hover:underline">See how to help →</a>
+      <a href="/how-to-help#sponsor-event" class="font-semibold text-mustard-text hover:underline">See how to help →</a>
     </p>
   </Section>
 </BaseLayout>

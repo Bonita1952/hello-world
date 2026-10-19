@@ -13,6 +13,9 @@ export default {
         mustard: {
           DEFAULT: "#E0A526",
           deep: "#C88F16",
+          // Darker gold reserved for TEXT on light backgrounds so it clears
+          // WCAG 2.0 AA contrast (4.5:1). #C88F16 only reaches 2.58:1.
+          text: "#7A5A0F",
         },
         cream: "#F7F4EC",
       },
