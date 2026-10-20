@@ -292,6 +292,9 @@ in the footer of every page and in About → Our Sponsors. Files live in
 - Jackpot Time — `jackpot-time.png`
 - UNIFOR Local 914 — `unifor.png`
 
+> **DECISION (Oct 20, 2026):** Cathy is **not** sourcing press-ready logo files — the
+> current images stay on the site as-is. The request-specs below are kept for reference only.
+
 **These are phone photos, used as placeholders.** They're full-resolution camera JPEGs
 (up to 3759 px, ~580 KB total) shown on white tiles so the black-background Jackpot Time
 image reads on the navy footer. **Action for Cathy:** ask each organization for an
@@ -324,52 +327,57 @@ own domain at launch.)*
 
 ---
 
-## Domain & email
+## Domain & email — DECISION UPDATE (Oct 20, 2026)
 
-- **Website domain:** `harmony4youth.ca` (confirmed with Kate; register in Harmony's
-  name). Also grab `harmony4youth.com` to redirect. *(Note: the formal proposal had
-  written `harmony4youthsarnia.com`; `harmony4youth.ca` is the agreed choice.)*
-- **Email:** the final (revised Aug 18) proposal scope includes **one** business email
-  address — `admin@harmony4youth.ca` — on Google Workspace (~$8.40 CAD/mo, billed directly
-  to Harmony). More addresses (e.g. info@, cathy@, registration@) can be added at the same
-  per-address rate if Harmony wants them.
-- **Old, locked-out assets:** `harmonyforyouth.ca` / `admin@harmonyforyouth.ca`. If
-  ever recovered, set up email forwarding + a 301 redirect to the new site.
+**Keeping the original domain `harmonyforyouth.ca` as the live site**, not the new
+`harmony4youth.ca`. Kate + Cathy confirmed they want the established name and the existing
+Harmony email.
+
+- **Website domain:** `harmonyforyouth.ca` (already registered; expiry **Apr 30, 2027**).
+  Currently held by **Sean** (a past helper), registered through **InterNetX / DomainRobot**
+  (a legit B2B registrar). Plan: Sean **unlocks** it and sends the **authorization (EPP)
+  code**, then it transfers into a **Harmony-owned GoDaddy account**. Two draft emails are
+  in Kate's Gmail (one for Cathy's steps, one to copy-paste to Sean).
+- **Email:** use Harmony's **existing** email address. **No** new `admin@harmony4youth.ca`
+  / Google Workspace address is being created.
+- **Dropped:** `harmony4youth.ca` + `harmony4youth.com` (the "4" names) and the proposed
+  `admin@harmony4youth.ca`. No redirect needed since we're using the original domain.
+- **Targets:** transfer + new site **live by Oct 29, 2026**; hosting meeting **Oct 28**.
 
 ---
 
 ## Open items / still needed from Cathy
 
-- [ ] Zeffy donation form link (once bank account is linked).
-- [ ] Board member names and roles. *(Founding story — received & built.)*
-- [ ] **Real photos** — Cathy emailed ~22 images + a Fright Night flyer on Sept 25, but
-      the Gmail connector returns only metadata (no image bytes), so they can't be viewed
-      or placed yet. Kate to drop them into chat or Drive. Homepage story photos stay as
-      placeholders until then.
+**Still open (both on Cathy's list):**
+- [ ] **Zeffy donation link** — once Harmony's bank account is linked, to switch the Donate
+      button from placeholder to live.
 - [ ] **Official Harmony logo file** — placeholder logo mark is live in the header + on the
       homepage; swap in the real file when received.
-- [ ] **Official sponsor logos** — Cathy to request press-ready files from Optimist
-      International, Jackpot Time, and UNIFOR Local 914 (specs in the Sponsors section
-      above). Phone-photo placeholders are live in the meantime.
-- [ ] **Class pricing wording** — confirm how to describe cost on the site. Harmony's
-      materials say classes are "free or at low cost" and the charity profile says "no
-      financial fees" with free services for those in financial need. Which should the
-      site say: **classes are free**, **free thanks to donors/sponsors**, or
-      **free/low-cost, need-based**? (The site currently states no price.)
-- [ ] (Optional) Screenshot(s) of the Big Sisters site for design reference — the live
-      site can't be reached from this environment (egress blocked).
+- [ ] **Domain transfer** — Sean to unlock `harmonyforyouth.ca` + send the EPP code (see
+      Domain section). Target live by Oct 29.
+
+**Decided / done:**
+- [x] **Domain = `harmonyforyouth.ca`** (original name), existing Harmony email; dropped the
+      "4" domains + the new `admin@` address (Oct 20).
+- [x] **Sponsor logos** — Cathy decided NOT to source press-ready files; keep the current
+      images on the site as-is.
+- [x] **Class pricing** — programs are free (confirmed by Cathy); shown site-wide.
+- [x] **Board** — names, roles, and photos in (`/about#board`); Groot for Glenn per Cathy;
+      face/name matches confirmed by Kate.
+- [x] **Facebook link** added to the footer (facebook.com/harmonyforyouth).
+- [x] **Real photos** — Cathy's photos received (via chat) and placed on Home / About /
+      Programs; Fright Night flyer added.
+- [x] **Class symbols** — Style A icon badges on every class card.
 - [x] Proposal confirmed: Essentials, $2,147 (one phase).
 - [x] Scope of Events/Our Board: lean versions in-scope (see Scope note).
 - [x] Form fields extracted from `Harmony_Forms_Printable.pdf` + Cathy's edits captured.
 - [x] Full Vocal Pro class description — received (see Programs).
-- [x] Domain confirmed: harmony4youth.ca.
 - [x] Persistent bold Donate button (frozen in the sticky header).
-- [x] **AODA pass** — bigger + darker text, focus ring, skip link (Oct 19).
+- [x] **AODA pass** — axe-core WCAG 2.0 AA audit: 56 → 0 violations (Oct 19–20).
 - [x] **Founding story** written from Cathy's words (`/about#beginning`).
 - [x] **Class schedules** confirmed + built; Games Night & Cooking (full) added.
-- [x] **Fright Night** real details built (`/fright-night`, `/events`).
+- [x] **Fright Night** real details + poster built (`/fright-night`, `/events`).
 - [x] **Recognitions** approved + shown: free · 2026 OBAA nominee · Chamber member.
-- [x] **Logo on homepage** (placeholder mark; awaiting official file).
 
 ---
 
