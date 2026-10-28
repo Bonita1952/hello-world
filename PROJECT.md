@@ -327,40 +327,55 @@ own domain at launch.)*
 
 ---
 
-## Domain & email — DECISION UPDATE (Oct 20, 2026)
+## Domain & email — DECISION LOCKED (Oct 28, 2026)
 
-**Keeping the original domain `harmonyforyouth.ca` as the live site**, not the new
-`harmony4youth.ca`. Kate + Cathy confirmed they want the established name and the existing
-Harmony email.
+**The live site is the original `harmonyforyouth.ca`, hosted directly on that domain.**
+Not the "4" version.
 
-- **Website domain:** `harmonyforyouth.ca` (already registered; expiry **Apr 30, 2027**).
-  Currently held by **Sean** (a past helper), registered through **InterNetX / DomainRobot**
-  (a legit B2B registrar). Plan: Sean **unlocks** it and sends the **authorization (EPP)
-  code**, then it transfers into a **Harmony-owned GoDaddy account**. Two draft emails are
-  in Kate's Gmail (one for Cathy's steps, one to copy-paste to Sean).
-- **Email:** use Harmony's **existing** email address. **No** new `admin@harmony4youth.ca`
-  / Google Workspace address is being created.
-- **Dropped:** `harmony4youth.ca` + `harmony4youth.com` (the "4" names) and the proposed
-  `admin@harmony4youth.ca`. No redirect needed since we're using the original domain.
-- **Targets:** transfer + new site **live by Oct 29, 2026**; hosting meeting **Oct 28**.
+- **Website domain:** `harmonyforyouth.ca` (registered; expiry **Apr 30, 2027**), held by
+  **Sean** (Sean | BeeFound, `sean@beefound.ca`) via **InterNetX / DomainRobot**. **Sean has
+  agreed (Oct 28) to unlock it and transfer it.** Harmony pulls it into a Harmony-owned
+  account, then **hosts the new site on it.** Transfer steps given to Kate; two draft emails
+  in Kate's Gmail.
+- **`harmony4youth.ca` — NOT used.** Harmony actually *owns* it (plus a Fright Night domain)
+  at **CanSpace Solutions**, registered by the late Paul Woolley, paid ~5 years. We are
+  **keeping/parking it but NOT hosting on it** — the site goes on `harmonyforyouth.ca`.
+- **Email:** keep **`admin@harmonyforyouth.ca`** (the original), but move it **off the
+  current host (InterNetX/BeeFound) onto Google**. All contact links on the site now use it.
+  - Set up **Google Workspace** for `harmonyforyouth.ca` → apply for **Google for
+    Nonprofits** (charity = Workspace likely **free**).
+  - **Port all mail + contacts** from **`harmony4youthsarnia@gmail.com`** (the inbox Cathy
+    has used for months; parents + form submissions go there) into `admin@harmonyforyouth.ca`.
+  - **Keep `harmony4youthsarnia@gmail.com` running** for parents/forms.
+  - ⚠️ Depends on the domain transfer first (need DNS/MX control). The old
+    `harmonyforyouth.ca` email went down ~June 2026.
+- **Dropped:** the proposed new `admin@harmony4youth.ca` + Google Workspace on the "4" name.
+- **Targets:** build is **done**; go-live follows the domain transfer (hosting meeting was
+  **Oct 28**).
 
 ---
 
 ## Open items / still needed from Cathy
 
-**Still open (both on Cathy's list):**
-- [ ] **Zeffy donation link** — once Harmony's bank account is linked, to switch the Donate
-      button from placeholder to live.
+**Still open:**
+- [ ] **Zeffy donation link** — Bonita just needs to enter the bank info; then send the link
+      and swap the Donate button from placeholder to live.
 - [ ] **Official Harmony logo file** — placeholder logo mark is live in the header + on the
-      homepage; swap in the real file when received.
-- [ ] **Domain transfer** — Sean to unlock `harmonyforyouth.ca` + send the EPP code (see
-      Domain section). Target live by Oct 29.
+      homepage; swap in the real file when Cathy sends it.
+- [ ] **Domain transfer** — Sean (agreed Oct 28) to unlock `harmonyforyouth.ca` + send the
+      EPP code; then pull it into a Harmony account and host the site there.
+- [ ] **Email migration** — set up Google Workspace (apply Google for Nonprofits) for
+      `admin@harmonyforyouth.ca`; port mail + contacts from `harmony4youthsarnia@gmail.com`.
+      Gated on the domain transfer. (See Domain & email section.)
 
 **Decided / done:**
-- [x] **Domain = `harmonyforyouth.ca`** (original name), existing Harmony email; dropped the
-      "4" domains + the new `admin@` address (Oct 20).
-- [x] **Sponsor logos** — Cathy decided NOT to source press-ready files; keep the current
-      images on the site as-is.
+- [x] **Domain = `harmonyforyouth.ca`**, hosted on it; `harmony4youth.ca` (CanSpace) parked,
+      not used; email = `admin@harmonyforyouth.ca` on Google (Oct 28).
+- [x] **Board** — reordered Paul · Bonita · Jeremy · Olivia · Glenn · Cathy, with photos.
+- [x] **Founder photo** — Joanne Klauke-LaBelle added to the About founding story.
+- [x] **Optimist logo** — official clean version swapped in (footer + About sponsors).
+- [x] **Sponsor logos** — Cathy decided NOT to source press-ready files for the others; keep
+      the current images as-is.
 - [x] **Class pricing** — programs are free (confirmed by Cathy); shown site-wide.
 - [x] **Board** — names, roles, and photos in (`/about#board`); Groot for Glenn per Cathy;
       face/name matches confirmed by Kate.
