@@ -1,0 +1,11 @@
+# Netlify build configuration for the Harmony for Youth site.
+# With this file in the repo, Netlify needs no manual build settings:
+# importing the repo and clicking "Deploy" is enough.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Pin a modern Node so builds are reproducible.
+  NODE_VERSION = "20"
