@@ -1,0 +1,24 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+// Success page for every Netlify form on the site (registration, pledge,
+// pay-it-forward, contact, volunteer). Forms POST with action="/thanks/".
+---
+
+<BaseLayout
+  title="Thank you | Harmony for Youth"
+  description="Thanks for your submission to Harmony for Youth."
+>
+  <div class="mx-auto max-w-content px-5 py-24 text-center">
+    <p class="text-xs font-semibold uppercase tracking-widest text-mustard-text">Received</p>
+    <h1 class="mt-2 font-display text-4xl font-semibold text-navy">Thank you!</h1>
+    <p class="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-navy/90">
+      Your form has been submitted. A member of the Harmony for Youth team will be in touch
+      soon. If you have questions in the meantime, email
+      <a href="mailto:admin@harmonyforyouth.ca" class="font-semibold text-mustard-text hover:underline">admin@harmonyforyouth.ca</a>.
+    </p>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href="/register/" class="rounded-full bg-navy px-6 py-2.5 text-sm font-bold uppercase tracking-wide text-cream hover:bg-navy-soft">Back to forms</a>
+      <a href="/" class="rounded-full px-6 py-2.5 text-sm font-bold uppercase tracking-wide text-navy ring-1 ring-navy/20 hover:bg-navy/5">Home</a>
+    </div>
+  </div>
+</BaseLayout>
