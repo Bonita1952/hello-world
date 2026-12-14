@@ -364,6 +364,9 @@ Not the "4" version.
 ## Open items / still needed from Cathy
 
 **Still open:**
+- [ ] **Domain ownership** — the site is live on `harmonyforyouth.ca`; confirm the domain
+      registration itself was moved out of Sean's (BeeFound/InterNetX) account into a
+      Harmony-owned account. Expiry **Apr 30, 2027**.
 - [ ] **Zeffy donation link** — on hold until the charity paperwork clears (new year). The
       Donate section uses Interac e-Transfer to `harmony4youthsarnia@gmail.com` meanwhile.
 - [ ] **Official Harmony logo file** — placeholder logo mark is live in the header + on the
