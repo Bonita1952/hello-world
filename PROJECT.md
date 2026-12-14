@@ -329,6 +329,12 @@ own domain at launch.)*
 
 ## Domain & email — DECISION LOCKED (Oct 28, 2026)
 
+> **Status update (Dec 13, 2026):** the site is **live on `harmonyforyouth.ca`** (Netlify,
+> auto-deploys from `main`); the CMS editor is at `https://harmonyforyouth.ca/admin/`.
+> `admin@harmonyforyouth.ca` is **retired** — the mailbox was deprovisioned and hard-bounces —
+> so every contact link now uses **`harmony4youthsarnia@gmail.com`** (editable in the CMS under
+> Contact details). The notes below are the original Oct 28 plan, kept for history.
+
 **The live site is the original `harmonyforyouth.ca`, hosted directly on that domain.**
 Not the "4" version.
 
@@ -358,17 +364,16 @@ Not the "4" version.
 ## Open items / still needed from Cathy
 
 **Still open:**
-- [ ] **Zeffy donation link** — Bonita just needs to enter the bank info; then send the link
-      and swap the Donate button from placeholder to live.
+- [ ] **Zeffy donation link** — on hold until the charity paperwork clears (new year). The
+      Donate section uses Interac e-Transfer to `harmony4youthsarnia@gmail.com` meanwhile.
 - [ ] **Official Harmony logo file** — placeholder logo mark is live in the header + on the
       homepage; swap in the real file when Cathy sends it.
-- [ ] **Domain transfer** — Sean (agreed Oct 28) to unlock `harmonyforyouth.ca` + send the
-      EPP code; then pull it into a Harmony account and host the site there.
-- [ ] **Email migration** — set up Google Workspace (apply Google for Nonprofits) for
-      `admin@harmonyforyouth.ca`; port mail + contacts from `harmony4youthsarnia@gmail.com`.
-      Gated on the domain transfer. (See Domain & email section.)
+- [ ] **Email migration** — *(Oct 28 plan; confirm it's still wanted)* set up Google Workspace
+      for `admin@harmonyforyouth.ca` and port mail from `harmony4youthsarnia@gmail.com`. Until
+      then the site uses the Gmail address everywhere.
 
 **Decided / done:**
+- [x] **Site live on `harmonyforyouth.ca`** (confirmed Dec 13, 2026).
 - [x] **Domain = `harmonyforyouth.ca`**, hosted on it; `harmony4youth.ca` (CanSpace) parked,
       not used; email = `admin@harmonyforyouth.ca` on Google (Oct 28).
 - [x] **Board** — reordered Paul · Bonita · Jeremy · Olivia · Glenn · Cathy, with photos.
