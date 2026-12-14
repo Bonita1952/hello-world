@@ -1,4 +1,5 @@
 ---
+import { settings, telHref } from "../lib/site.js";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Section from "../components/Section.astro";
 
@@ -165,9 +166,9 @@ const initials = (n) => (n ? n.split(" ").map((w) => w[0]).slice(0, 2).join("") 
     <p>
       Questions about classes, registration, volunteering, or sponsorship? Send us a
       message and we'll get back to you. You can also call
-      <a href="tel:+15193360344" class="font-semibold text-mustard-text hover:underline">519-336-0344</a>
+      <a href={telHref(settings.phone)} class="font-semibold text-mustard-text hover:underline">{settings.phone}</a>
       or email
-      <a href="mailto:harmony4youthsarnia@gmail.com" class="font-semibold text-mustard-text hover:underline">harmony4youthsarnia@gmail.com</a>.
+      <a href={`mailto:${settings.email}`} class="font-semibold text-mustard-text hover:underline">{settings.email}</a>.
     </p>
 
     <form

@@ -1,4 +1,5 @@
 ---
+import { settings, telHref } from "../lib/site.js";
 import BaseLayout from "../layouts/BaseLayout.astro";
 // Success page for every Netlify form on the site (registration, pledge,
 // pay-it-forward, contact, volunteer). Forms POST with action="/thanks/".
@@ -14,7 +15,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     <p class="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-navy/90">
       Your form has been submitted. A member of the Harmony for Youth team will be in touch
       soon. If you have questions in the meantime, email
-      <a href="mailto:harmony4youthsarnia@gmail.com" class="font-semibold text-mustard-text hover:underline">harmony4youthsarnia@gmail.com</a>.
+      <a href={`mailto:${settings.email}`} class="font-semibold text-mustard-text hover:underline">{settings.email}</a>.
     </p>
     <div class="mt-8 flex flex-wrap justify-center gap-3">
       <a href="/register/" class="rounded-full bg-navy px-6 py-2.5 text-sm font-bold uppercase tracking-wide text-cream hover:bg-navy-soft">Back to forms</a>

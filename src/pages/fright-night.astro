@@ -1,12 +1,13 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { frightNight as fn, telHref } from "../lib/site.js";
 
 // Fright Night lives here as a themed page on the main site (no separate microsite).
-// Details confirmed by Cathy (Sep 2026).
+// Poster + event details are edited in Sveltia CMS (/admin → Fright Night).
 const details = [
-  { label: "When", value: "Every weekend in October", sub: "Fri & Sat 7–10pm · Sun 6–9pm" },
-  { label: "Where", value: "UNIFOR Building", sub: "900 Devine Street, Sarnia" },
-  { label: "Admission", value: "$15", sub: "All proceeds support Harmony" },
+  { label: "When", value: fn.dates, sub: fn.times },
+  { label: "Where", value: fn.venue, sub: fn.address },
+  { label: "Admission", value: fn.price, sub: fn.price_note },
 ];
 ---
 
@@ -32,15 +33,17 @@ const details = [
 
       <!-- Official poster, front and centre so it's visible as the page opens -->
       <img
-        src="/img/fright-night-flyer.webp"
-        alt="Fright Night Haunted House flyer — every weekend in October, 900 Devine Street, Sarnia. $15. Friday and Saturday 7:00–10:00pm, Sunday 6:00–9:00pm. All proceeds to Harmony for Youth. Questions? Call or text 519-330-8118."
+        src={fn.poster}
+        alt={fn.poster_alt}
         width="760"
         height="1013"
         class="mx-auto mt-6 w-full max-w-xl rounded-2xl shadow-2xl ring-1 ring-white/10"
       />
-      <p class="mx-auto mt-4 max-w-md text-cream/90">
-        Questions? Call or text <a href="tel:+15193308118" class="font-semibold text-mustard hover:underline">519-330-8118</a>.
-      </p>
+      {fn.phone && (
+        <p class="mx-auto mt-4 max-w-md text-cream/90">
+          Questions? Call or text <a href={telHref(fn.phone)} class="font-semibold text-mustard hover:underline">{fn.phone}</a>.
+        </p>
+      )}
 
       <div class="mt-7 flex flex-wrap justify-center gap-3">
         <a
@@ -73,10 +76,7 @@ const details = [
           ))
         }
       </dl>
-      <p class="mt-6 text-center text-sm text-cream/90">
-        Come find us at the UNIFOR Building, 900 Devine Street, Sarnia, every weekend this
-        October. Follow Harmony for Youth on Facebook for the latest Fright Night news.
-      </p>
+      {fn.note && <p class="mt-6 text-center text-sm text-cream/90">{fn.note}</p>}
     </div>
   </section>
 

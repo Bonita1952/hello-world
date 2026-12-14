@@ -401,3 +401,20 @@ Not the "4" version.
 - Deploy to Harmony's own hosting + domain; set up Google Workspace email.
 - Record Loom training videos so Cathy can manage the site independently.
 - Two rounds of revisions included. Collect balance on completion.
+
+---
+
+## Content editing — Sveltia CMS (added Dec 13, 2026)
+
+Cathy edits content at **`/admin/`** (Sveltia CMS, GitHub backend). Every save is a commit
+to `main` → Netlify redeploys in ~1–2 min.
+
+- **Classes** → `src/content/classes/*.yml` (Astro data collection, schema in
+  `src/content/config.ts`; blank icon → `/img/icons/default.svg`; `order` sets display order).
+- **Fright Night** → `src/data/fright-night.json` (poster + event details).
+- **Contact details** → `src/data/settings.json` (address/phone/email used site-wide via
+  `src/lib/site.js`).
+- **Uploads** → `public/img/uploads/`.
+- **Auth:** Netlify's built-in GitHub OAuth provider (GitHub OAuth App → Netlify Access &
+  security → OAuth). *Not* Netlify Identity/Git Gateway. Only GitHub accounts with
+  write access to `Bonita1952/hello-world` can sign in/save.

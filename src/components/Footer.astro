@@ -1,4 +1,5 @@
 ---
+import { settings, telHref } from "../lib/site.js";
 // Sponsors shown site-wide. Logos supplied by Cathy (phone photos, placeholders
 // until official press-ready files arrive; see PROJECT.md open items).
 const sponsors = [
@@ -37,12 +38,12 @@ const year = new Date().getFullYear();
       </div>
       <div class="text-sm text-cream/90">
         <p class="font-semibold text-cream">Contact</p>
-        <p class="mt-2">Sarnia, Ontario</p>
+        <p class="mt-2">{settings.address}</p>
         <p class="mt-1">
-          <a href="tel:+15193360344" class="hover:text-mustard">519-336-0344</a>
+          <a href={telHref(settings.phone)} class="hover:text-mustard">{settings.phone}</a>
         </p>
         <p>
-          <a href="mailto:harmony4youthsarnia@gmail.com" class="hover:text-mustard">harmony4youthsarnia@gmail.com</a>
+          <a href={`mailto:${settings.email}`} class="hover:text-mustard">{settings.email}</a>
         </p>
         <p class="mt-1">
           <a href="/about#contact" class="hover:text-mustard">Send us a message →</a>

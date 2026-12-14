@@ -1,0 +1,137 @@
+# Sveltia CMS configuration for the Harmony for Youth site.
+# Editors sign in with GitHub at /admin. Only GitHub accounts with write access to the
+# repo can sign in, and every save is a commit to `main`, which Netlify then deploys.
+# Sign-in uses Netlify's built-in GitHub OAuth provider (Netlify → Project configuration →
+# Access & security → OAuth), so no base_url is set. This is NOT Netlify Identity / Git Gateway.
+
+backend:
+  name: github
+  repo: Bonita1952/hello-world
+  branch: main
+  commit_messages:
+    create: "CMS: add {{collection}} “{{slug}}”"
+    update: "CMS: update {{collection}} “{{slug}}”"
+    delete: "CMS: delete {{collection}} “{{slug}}”"
+    uploadMedia: "CMS: upload “{{path}}”"
+    deleteMedia: "CMS: delete “{{path}}”"
+
+# Uploaded images are committed into the repo here and served from /img/uploads/.
+media_folder: public/img/uploads
+public_folder: /img/uploads
+
+# Don't write empty optional fields into the data files.
+output:
+  omit_empty_optional_fields: true
+
+logo_url: /img/harmony-logo.png
+
+collections:
+  - name: classes
+    label: Classes
+    label_singular: Class
+    description: The classes shown on the Programs page, as cards and in the schedule table.
+    folder: src/content/classes
+    extension: yml
+    format: yml
+    create: true
+    delete: true
+    identifier_field: name
+    slug: "{{name}}"
+    summary: "{{name}} · {{when}}"
+    sortable_fields: [order, name]
+    fields:
+      - { name: name, label: Class name, widget: string }
+      - name: when
+        label: Day & time
+        widget: string
+        hint: "Plain text, e.g. “Monday nights 6:30–7:30pm”."
+      - name: open
+        label: Registration open
+        widget: boolean
+        default: true
+        hint: On = shows “Open” and a Register button.
+      - name: full
+        label: Class is full
+        widget: boolean
+        default: false
+        hint: On = shows “Full” and closes registration (overrides “Registration open”).
+      - name: sponsor
+        label: Sponsor
+        widget: string
+        required: false
+        hint: Leave blank to show “Sponsorship available”.
+      - { name: description, label: Description, widget: text }
+      - name: icon
+        label: Icon
+        widget: select
+        required: false
+        hint: Optional. If left blank, a music-note icon is used.
+        options:
+          - { label: Music note (default), value: /img/icons/default.svg }
+          - { label: Ukulele, value: /img/icons/ukulele.svg }
+          - { label: Guitar, value: /img/icons/guitar.svg }
+          - { label: Keyboard, value: /img/icons/keyboarding.svg }
+          - { label: Vocal / microphone, value: /img/icons/vocal-pro.svg }
+          - { label: Games, value: /img/icons/games-night.svg }
+          - { label: Cooking, value: /img/icons/cooking.svg }
+          - { label: Baking, value: /img/icons/baking.svg }
+          - { label: Sewing, value: /img/icons/sewing.svg }
+          - { label: Drawing, value: /img/icons/drawing.svg }
+          - { label: Watercolour, value: /img/icons/watercolour.svg }
+      - name: order
+        label: Display order
+        widget: number
+        value_type: int
+        required: false
+        hint: Optional. Lower numbers show first (1, 2, 3…). Blank = after the numbered ones.
+
+  - name: pages
+    label: Site content
+    files:
+      - name: fright_night
+        label: Fright Night
+        file: src/data/fright-night.json
+        format: json
+        fields:
+          - name: poster
+            label: Poster / flyer image
+            widget: image
+            hint: Upload a new poster (JPG, PNG or WebP). Shown at the top of the Fright Night page.
+          - name: poster_alt
+            label: Poster description (for screen readers)
+            widget: text
+            hint: Describe what the poster says, in a sentence or two.
+          - { name: dates, label: Dates, widget: string, hint: "e.g. “Every weekend in October”" }
+          - { name: times, label: Times, widget: string, hint: "e.g. “Fri & Sat 7–10pm · Sun 6–9pm”" }
+          - { name: venue, label: Venue name, widget: string }
+          - { name: address, label: Venue address, widget: string }
+          - { name: price, label: Admission price, widget: string, hint: "e.g. “$15”" }
+          - { name: price_note, label: Price note, widget: string, required: false }
+          - name: phone
+            label: Questions phone (call or text)
+            widget: string
+            required: false
+            hint: Leave blank to hide the “Questions?” line.
+          - name: note
+            label: Note under the details
+            widget: text
+            required: false
+            hint: Leave blank to hide it.
+
+      - name: settings
+        label: Contact details (whole site)
+        file: src/data/settings.json
+        format: json
+        fields:
+          - name: address
+            label: Address
+            widget: string
+            hint: Shown in the footer on every page.
+          - name: phone
+            label: Phone
+            widget: string
+            hint: Format like 519-336-0344. Used in the footer, About, and Register pages.
+          - name: email
+            label: Email
+            widget: string
+            hint: Used for every email link and the Interac e-Transfer address on the Donate page.
